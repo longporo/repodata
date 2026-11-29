@@ -1,6 +1,6 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
-I_kwDOAbI7X88AAAABjObzdQ,71815,Couldn't use git commit command with node latest version,OPEN,2026-11-28T03:58:45Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjObzdQ,71815,Couldn't use git commit command with node latest version,CLOSED,2026-11-28T03:58:45Z,2026-11-28T11:23:39Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABieQ1sQ,71783,Build a Campus Directory Normalizer - Step 47 - Step 50,OPEN,2026-11-25T15:55:31Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,OPEN,2026-11-26T19:09:49Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABisH-6A,71793,Fix typo in CSS Grid quiz question regarding explicit and implicit grids,CLOSED,2026-11-26T08:49:32Z,2026-11-27T12:00:16Z,gaeloro,freeCodeCamp,freeCodeCamp
@@ -628,8 +628,3 @@ I_kwDOAbI7X86Av942,53914,Missing CSV Files in released branch of Relational Data
 I_kwDOAbI7X88AAAABDWxZLw,67605,RDB: Build Five Programs workshop gives an invalid hint,CLOSED,2026-05-25T23:48:06Z,2026-08-29T09:03:32Z,harshlm15;majestic-owl448,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABIYmYQg,68694,Replace regex-based test cases in Binary Search Workshop,CLOSED,2026-07-10T18:24:38Z,2026-08-29T08:07:20Z,jeffrinkdev,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87Q-b0C,62733,Python visualization tool 'memory_graph',CLOSED,2025-10-11T15:50:49Z,2026-08-29T07:43:08Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABOdjEiw,69767,center trending guides menu in footer at 500px width or less,CLOSED,2026-08-27T08:23:51Z,2026-08-28T12:12:24Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABJdCMBQ,68948,Tests on the last Front-End Dev certification project take three minutes to execute,OPEN,2026-07-20T13:25:51Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABNqBpfQ,69661,"Run Tests fails in ""Learn Node.js REPL"" lab even when terminal command is correct (Backend JS v9, Codespaces)",CLOSED,2026-08-21T07:05:05Z,2026-08-28T08:34:16Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnFZVg,69326,"Add Section Headers to Lecture: What Is Responsive Web Design, and What Is Its Relationship to Tools Like CSS Grid and Flexbox?",CLOSED,2026-08-05T18:47:06Z,2026-08-28T07:25:01Z,Aman739-code,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDrcQ,69311,"Add Section Headers to Lecture: What Are the Roles of the HTML Audio and Video Elements, and How Do They Work?",CLOSED,2026-08-05T18:43:43Z,2026-08-28T07:24:42Z,d4-dhiraj,freeCodeCamp,freeCodeCamp
