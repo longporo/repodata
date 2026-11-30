@@ -1,5 +1,8 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjlTdCg,71822,Deprecated Power Mode extension recommended in Relational Databases curriculum,OPEN,2026-11-29T19:08:10Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjhIWog,71820,"Logical AND lecture: the 'hello' example says both operands are true, but 'hello' is not true",OPEN,2026-11-29T12:08:32Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjObzdQ,71815,Couldn't use git commit command with node latest version,CLOSED,2026-11-28T03:58:45Z,2026-11-28T11:23:39Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABieQ1sQ,71783,Build a Campus Directory Normalizer - Step 47 - Step 50,OPEN,2026-11-25T15:55:31Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,OPEN,2026-11-26T19:09:49Z,,,freeCodeCamp,freeCodeCamp
@@ -622,9 +625,3 @@ I_kwDOAbI7X88AAAABLnFlyQ,69329,"Add Section Headers to Lecture: What Are Boolean
 I_kwDOAbI7X88AAAABIYmcAw,68701,Replace regex-based test cases in Decimal To Binary Converter Workshop,CLOSED,2026-07-10T18:24:48Z,2026-08-31T06:26:27Z,SanthoshBalagur,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABOCU9fw,69724,Use semantic keyboard markup in Responsive Web Design V9,CLOSED,2026-08-24T16:11:59Z,2026-08-30T17:39:11Z,Naman-bh,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABLnD75A,69316,Add Section Headers to Lecture: What Are Some Ways to Validate Forms Using JavaScript?,CLOSED,2026-08-05T18:44:12Z,2026-08-30T10:15:13Z,ManuelOrji2,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABOsEcNA,69794,Unclear instruction for daily challenge no.18 (Second Best),CLOSED,2026-08-28T17:32:30Z,2026-08-29T17:53:31Z,noctis-coder,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABJR_02g,68924,Mandatory tags for Curriculum help category on FCC forum,OPEN,2026-07-18T10:11:04Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X86Av942,53914,Missing CSV Files in released branch of Relational Database Courses,CLOSED,2024-02-28T23:35:22Z,2026-08-29T09:26:59Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABDWxZLw,67605,RDB: Build Five Programs workshop gives an invalid hint,CLOSED,2026-05-25T23:48:06Z,2026-08-29T09:03:32Z,harshlm15;majestic-owl448,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABIYmYQg,68694,Replace regex-based test cases in Binary Search Workshop,CLOSED,2026-07-10T18:24:38Z,2026-08-29T08:07:20Z,jeffrinkdev,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87Q-b0C,62733,Python visualization tool 'memory_graph',CLOSED,2025-10-11T15:50:49Z,2026-08-29T07:43:08Z,,freeCodeCamp,freeCodeCamp
