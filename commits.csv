@@ -1,4 +1,13 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+e00d34507790738e999804175752a8a0652326b5,fix(curriculum): change true to truthy in logical AND explanation (#7…,2026-12-01T14:52:34Z,1,2,lolheheidk,freeCodeCamp,freeCodeCamp
+51d5e8e2694e60921932cde5771f5dd91252e254,fix(curriculum): clarify JS data structures review (#71847),2026-12-01T14:35:58Z,1,47,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
+2fedced3fab971eb3cf8d18982427fdbedf8cb69,fix(curriculum): update full stack cert coming soon note (#71833),2026-12-01T01:42:11Z,1,2,moT01,freeCodeCamp,freeCodeCamp
+29e6f4371c30cf28548c1ef2f7cbdd25e57674e0,fix(curriculum): add Number.isInteger to debugging review (#71803),2026-11-30T21:08:04Z,1,14,EulenisT,freeCodeCamp,freeCodeCamp
+e810f494053aa273826ff76d07bf75ddb3c6bcb4,fix(client): don't repeat the title in the page title when block and …,2026-11-30T20:54:22Z,14,136,NikolaKrtinic,freeCodeCamp,freeCodeCamp
+a67f4edb6f4cfdadf082bac6a38e346ca353dd67,feat(curriculum): Add backtracking lesson  (#71656),2026-11-30T20:48:58Z,4,219,jdwilkin4,freeCodeCamp,freeCodeCamp
+2da828bd2a5123c3cfa2dcc24fbd57d85fc994a8,feat(curriculum): add fstring formatting to discount calc workshop (#…,2026-11-30T20:48:36Z,29,89,Ksound22,freeCodeCamp,freeCodeCamp
+eac0bb82d96419ee0e70129ee1d46d88c834f38e,feat(curriculum): add dictionary workshop to python fundamentals (#71…,2026-11-30T15:28:15Z,48,3520,Dario-DC,freeCodeCamp,freeCodeCamp
+f8df601203484746a98a6bcb9ec2508a9dcc8d3d,feat(curriculum): add subheadings to string lesson (#71784),2026-11-30T08:23:24Z,1,20,Dario-DC,freeCodeCamp,freeCodeCamp
 0ecad898e64b4553ff625f9c9d7d14d642cf296b,fix(curriculum): correct wording in CSS Grid quiz question (#71802),2026-11-27T12:00:12Z,1,8,gaeloro,freeCodeCamp,freeCodeCamp
 ce1f73a933022982fdcc7e57b5455b62c0b80e73,test(e2e): verify Escape closes the completion modal (#71794),2026-11-27T11:17:45Z,1,46,Sembauke,freeCodeCamp,freeCodeCamp
 ed384f0f4a3f2e43f396df49e0e9c71a534e635f,fix(curriculum): clarify frame sizing in Rothko painting (#71778),2026-11-27T11:12:09Z,1,4,Supravisor,freeCodeCamp,freeCodeCamp
@@ -1004,18 +1013,3 @@ e79b5ba2126c53f24ef6267294ceba1f65676607,"chore(i18n,learn): update i18n-curricu
 c8e64e20096eb8d8d5c7f7064f8750ececeb9d34,fix(curriculum): add section headers to flex properties lecture (#69823),2026-09-01T19:00:44Z,1,10,TEE0207,freeCodeCamp,freeCodeCamp
 fd4689521843f9baa3b102b91abea6332bfcd67d,refactor(curriculum): add section headers html role on web lecture (#…,2026-09-01T19:00:22Z,1,10,Aman739-code,freeCodeCamp,freeCodeCamp
 5338320e20cb6a12d7defc044f5d8750d23623fc,refactor(curriculum): add section headers variables lecture (#69801),2026-09-01T17:51:44Z,1,18,Aman739-code,freeCodeCamp,freeCodeCamp
-306730924492492c81a87e3710ee03244b393344,fix(client): fall back to english curriculum intros (#69831),2026-09-01T13:26:37Z,2,185,raisedadead,freeCodeCamp,freeCodeCamp
-ef3056c2a03e237520380224be72366d41079b54,test(client): freeze clock in dcc archive test (#69832),2026-09-01T12:36:05Z,1,27,raisedadead,freeCodeCamp,freeCodeCamp
-07595da61b4359950078cb1a4b21809facb3bb32,feat(gha): enable arabic client deploys (#69829),2026-09-01T08:37:00Z,1,4,raisedadead,freeCodeCamp,freeCodeCamp
-f2f0265ccdf6a29cb796032ac6f8173ac799f0c0,test(api): harden DELETE /users/:userId coverage (#69461),2026-09-01T07:44:03Z,1,54,Sembauke,freeCodeCamp,freeCodeCamp
-a0ae8e2890144ce89820bbb99981edc3b3d934c4,fix(curriculum): Mark F2 key in learn-how-to-use-conditionals (#69825),2026-08-31T22:21:56Z,1,2,zxlinw,freeCodeCamp,freeCodeCamp
-8febb6d36dc1843180b18f81931d55e5bcf8821c,fix(curriculum): remove undefined multi-column-layout term from CSS G…,2026-08-31T22:02:28Z,1,2,Archita-kale,freeCodeCamp,freeCodeCamp
-aadc28df492384077b22eb10428bd477f450bf11,fix(curriculum): clarify donation form input checks (#69815),2026-08-31T11:07:22Z,1,30,majestic-owl448,freeCodeCamp,freeCodeCamp
-80e992735b9b10db01c56689aaecd4243c1e935c,fix(curriculum): complete Countup workshop (#69818),2026-08-31T10:05:41Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
-4dbb5527a5f4d5a66cb467239899958542a0c5f5,feat(curriculum): add Python recursion module (#69788),2026-08-31T10:02:18Z,16,987,majestic-owl448,freeCodeCamp,freeCodeCamp
-83857e62e6c78963c7698dbf06823c6dd92184bc,fix(curriculum): add section headers to booleans & operators lecture …,2026-08-31T08:32:30Z,1,12,eva-lng,freeCodeCamp,freeCodeCamp
-861551a6c392184e625231ebee8072f59f9a2b5b,fix(curriculum): reword cert projects text intros (#69781),2026-08-31T08:02:12Z,5,10,Ksound22,freeCodeCamp,freeCodeCamp
-d0ce360a0f8786c3f3731bafd664bba9cdf2d8ff,fix(curriculum): replace regex tests with Explorer AST in Decimal to …,2026-08-31T06:26:25Z,14,233,SanthoshBalagur,freeCodeCamp,freeCodeCamp
-319d848e25e45a07a5abff34ebb6552d56921ba1,fix(curriculum): replace ampersand in Review React Basics (#69810),2026-08-31T02:19:52Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
-1b7c804844874d8dbd3d70fc4445997ea84a2562,chore(a11y): use semantic keyboard markup in Responsive Web Design V9…,2026-08-30T17:39:08Z,9,24,Naman-bh,freeCodeCamp,freeCodeCamp
-e078c25cc7949b8025871dcabad4924f8e869a9c,fix(curriculum): add section headers to form validation lecture (#69793),2026-08-30T10:15:11Z,1,12,TEE0207,freeCodeCamp,freeCodeCamp
