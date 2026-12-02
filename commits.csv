@@ -1,4 +1,13 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+6c4bd0f2ed6069e66c2d8c6ad83550822e070aec,chore(deps): update dependency eslint-plugin-testing-library to v7.16…,2026-12-02T16:51:56Z,2,12,renovate[bot],freeCodeCamp,freeCodeCamp
+e6a90e170a4a3129335110a0296aba1a08054ed2,chore(deps): update dependency @types/react to v18.3.32 (#71854),2026-12-02T16:14:39Z,2,190,renovate[bot],freeCodeCamp,freeCodeCamp
+fa8c7591654ef63ab0240a0bb42c5e518788eb23,fix(deps): update dependency assert to v2.1.0 (#71676),2026-12-02T16:08:16Z,2,20,renovate[bot],freeCodeCamp,freeCodeCamp
+415b699223cf668ffc4de364feb6fb97df4a4d84,fix(curriculum): this keyword missing from argument hints in Fortune …,2026-12-02T16:07:15Z,1,4,Supravisor,freeCodeCamp,freeCodeCamp
+f1435f6723f0dc7ac60198605d9e9b3af1ddc994,chore(deps): update dependency @testing-library/user-event to v14.6.1…,2026-12-02T16:05:24Z,2,12,renovate[bot],freeCodeCamp,freeCodeCamp
+1d07423dc7b7df575f7c50b763d43dc537a33a5d,feat(client): confirm before leaving a certification project (#68906),2026-12-02T16:01:35Z,8,347,SubaashNair,freeCodeCamp,freeCodeCamp
+3e03d4cd22ef404c09b6afd21e1355b7c59d7183,fix(curriculum): accept valid enums in digital pet game tests (#71851),2026-12-02T15:30:23Z,1,46,SachinKumar-York,freeCodeCamp,freeCodeCamp
+be0d672c8febe9b15cc5930828e802cd270c9274,fix(curriculum): cleanup employee profile generator workshop (#71829),2026-12-02T08:14:36Z,9,86,Ksound22,freeCodeCamp,freeCodeCamp
+552803d157ff2e0c4af69e8768ac0f1ba348be8d,fix(curriculum): clarify object meaning in python lesson (#71839),2026-12-01T16:19:53Z,2,4,Dario-DC,freeCodeCamp,freeCodeCamp
 e00d34507790738e999804175752a8a0652326b5,fix(curriculum): change true to truthy in logical AND explanation (#7…,2026-12-01T14:52:34Z,1,2,lolheheidk,freeCodeCamp,freeCodeCamp
 51d5e8e2694e60921932cde5771f5dd91252e254,fix(curriculum): clarify JS data structures review (#71847),2026-12-01T14:35:58Z,1,47,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
 2fedced3fab971eb3cf8d18982427fdbedf8cb69,fix(curriculum): update full stack cert coming soon note (#71833),2026-12-01T01:42:11Z,1,2,moT01,freeCodeCamp,freeCodeCamp
@@ -675,7 +684,7 @@ ba04abb1026c49eb39b3e47c5251df9f7fa980c9,fix(curriculum): use `const` whenever n
 67447894302d85ffad222871b2579d17325bfe94,fix(curriculum): add section headers to python special methods lectur…,2026-10-02T09:04:15Z,1,10,laypatel13,freeCodeCamp,freeCodeCamp
 673becd01f9d8af6746c859fff88e67a17344498,fix(a11y): include all python terminal output lines for screen reader…,2026-10-01T20:07:10Z,2,24,bassem-krayem,freeCodeCamp,freeCodeCamp
 e51bacde7c482deee6a993d3d8ddb58bb666cdf4,fix(curriculum): correct outdated SSL statement (#70551),2026-10-01T19:46:59Z,1,2,Lorevdh,freeCodeCamp,freeCodeCamp
-c4bbe0ce82ae2e79e864ea8d26b2b96a5a4ff4d3,fix(curriculum): clarify writeFile overwrite behavior in fs lesson (#…,2026-10-01T16:10:54Z,1,10,awss1i,freeCodeCamp,freeCodeCamp
+c4bbe0ce82ae2e79e864ea8d26b2b96a5a4ff4d3,fix(curriculum): clarify writeFile overwrite behavior in fs lesson (#…,2026-10-01T16:10:54Z,1,10,awss,freeCodeCamp,freeCodeCamp
 b7380a81a02043722547c36fbac1c944f4d3508b,fix(curriculum): comma usage and grammar in RPG character lab hints (…,2026-10-01T16:10:46Z,1,28,hussnainahmedd,freeCodeCamp,freeCodeCamp
 70293ac40cb5f9b8044c69548f5ace6564976fd0,fix(curriculum): use standard JavaScript MIME type (#70541),2026-10-01T16:03:23Z,1,2,BosenY,freeCodeCamp,freeCodeCamp
 694161c817165ebaf41f5e8b3bc0972c17e0e170,fix(curriculum): clarify medication tuple description (#70440),2026-10-01T14:16:49Z,2,4,aashish254,freeCodeCamp,freeCodeCamp
@@ -1003,13 +1012,3 @@ b6dd7ecf60c2ceb2f2f243088d57c772f5027168,feat(curriculum): add rest API web serv
 2bfd557bc78477a57d3a25e201c0074dd14cb494,fix: Fix envelope budget selector (#69806),2026-09-03T08:04:58Z,89,332,MkhalFadel,freeCodeCamp,freeCodeCamp
 9a83bc2b41f28c1b0eca390d012df754c65610ea,fix(curriculum): resolve rpg creature search fetch stub from a timer …,2026-09-03T07:21:33Z,1,35,majestic-owl448,freeCodeCamp,freeCodeCamp
 e79b5ba2126c53f24ef6267294ceba1f65676607,"chore(i18n,learn): update i18n-curriculum submodule (#69848)",2026-09-03T02:05:42Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
-86345872d9c4a78e0852f4f99ed6c0a5e2b99328,fix(curriculum): resolve ambiguous questions in CSS Grid Quiz (#69762),2026-09-02T17:35:13Z,1,6,ansaftab-1,freeCodeCamp,freeCodeCamp
-8ed7680cad5ad3888746aabb815fbafc5b088ce6,fix(curriculum): add section headers to best practice for designing s…,2026-09-02T17:01:17Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-62797842b28cdca3fa8a4e7dda8603b7dec34a71,fix(curriculum): isolate Euler 13 test fixtures (#69824),2026-09-02T09:47:25Z,1,19,majestic-owl448,freeCodeCamp,freeCodeCamp
-2c2333772440e1b1b653e6fd4c40d1d15a52f6f4,fix(curriculum): add section headers to bitwise operators lecture (#6…,2026-09-02T08:00:05Z,1,20,jaykumar14921,freeCodeCamp,freeCodeCamp
-1971d12d38975597669c2bfbc219a6b196e36811,refactor(curriculum): add section headers css reset lecture (#69804),2026-09-02T07:03:12Z,1,14,Aman739-code,freeCodeCamp,freeCodeCamp
-61b5776827ae03f7cd84ee542fa214b213643da9,fix(gha): harden ssh preflight in deploys (#69836),2026-09-02T02:57:25Z,2,30,raisedadead,freeCodeCamp,freeCodeCamp
-819a342c7dcb9dd7f08e786a7959a84ddc088901,"feat(i18n, learn): Add Arabic to workflow (#69764)",2026-09-02T02:57:03Z,2,5,DanielRosa74,freeCodeCamp,freeCodeCamp
-c8e64e20096eb8d8d5c7f7064f8750ececeb9d34,fix(curriculum): add section headers to flex properties lecture (#69823),2026-09-01T19:00:44Z,1,10,TEE0207,freeCodeCamp,freeCodeCamp
-fd4689521843f9baa3b102b91abea6332bfcd67d,refactor(curriculum): add section headers html role on web lecture (#…,2026-09-01T19:00:22Z,1,10,Aman739-code,freeCodeCamp,freeCodeCamp
-5338320e20cb6a12d7defc044f5d8750d23623fc,refactor(curriculum): add section headers variables lecture (#69801),2026-09-01T17:51:44Z,1,18,Aman739-code,freeCodeCamp,freeCodeCamp
