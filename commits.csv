@@ -1,4 +1,12 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+c70ec5f3d2c61d7805b168eb99dac0decbcfdbcb,fix(curriculum): replace block scope question in comparisons quiz (#7…,2026-12-03T22:10:34Z,1,26,naomi-freecodecamp,freeCodeCamp,freeCodeCamp
+a7621ebfde99f2233d0962ef9370bd6f1b638571,chore(deps): update pnpm to v12.24.0 (#71873),2026-12-03T16:21:26Z,2,142,renovate[bot],freeCodeCamp,freeCodeCamp
+1c0f04ab502a5eab07e94d0e8d633216aaf31c97,fix(deps): update babel monorepo to v7.29.15 (#71866),2026-12-03T10:17:18Z,3,24,renovate[bot],freeCodeCamp,freeCodeCamp
+a7748e9e67d53ba581eb78cd23df183d742e36bd,fix(curriculum): update code examples in python loops review page (#7…,2026-12-03T10:14:37Z,1,35,jdwilkin4,freeCodeCamp,freeCodeCamp
+d6dc67d5ac12e4b300988a73159e95243a0ad3ea,fix(curriculum): clarify nullish coalescing returns 0 and false (#71853),2026-12-03T09:28:21Z,1,23,Subham-531,freeCodeCamp,freeCodeCamp
+a7bacc23ae2468a685ce3d57ad8c1ae91059c748,chore(deps): update dependency oxlint to v1.95.0 (#71867),2026-12-03T09:24:34Z,3,178,renovate[bot],freeCodeCamp,freeCodeCamp
+7e61c589ed90d9f5d9bc67782c50cc4d044f5011,chore(deps): update dependency oxlint-tsgolint to v7.0.2008 (#71864),2026-12-03T05:21:48Z,2,76,renovate[bot],freeCodeCamp,freeCodeCamp
+9a5a76efcea820b1b0397d03bab1022b73fdfe97,chore(deps): update dependency i18next-fs-backend to v2.7.3 (#71862),2026-12-03T05:20:02Z,2,12,renovate[bot],freeCodeCamp,freeCodeCamp
 6c4bd0f2ed6069e66c2d8c6ad83550822e070aec,chore(deps): update dependency eslint-plugin-testing-library to v7.16…,2026-12-02T16:51:56Z,2,12,renovate[bot],freeCodeCamp,freeCodeCamp
 e6a90e170a4a3129335110a0296aba1a08054ed2,chore(deps): update dependency @types/react to v18.3.32 (#71854),2026-12-02T16:14:39Z,2,190,renovate[bot],freeCodeCamp,freeCodeCamp
 fa8c7591654ef63ab0240a0bb42c5e518788eb23,fix(deps): update dependency assert to v2.1.0 (#71676),2026-12-02T16:08:16Z,2,20,renovate[bot],freeCodeCamp,freeCodeCamp
@@ -684,7 +692,7 @@ ba04abb1026c49eb39b3e47c5251df9f7fa980c9,fix(curriculum): use `const` whenever n
 67447894302d85ffad222871b2579d17325bfe94,fix(curriculum): add section headers to python special methods lectur…,2026-10-02T09:04:15Z,1,10,laypatel13,freeCodeCamp,freeCodeCamp
 673becd01f9d8af6746c859fff88e67a17344498,fix(a11y): include all python terminal output lines for screen reader…,2026-10-01T20:07:10Z,2,24,bassem-krayem,freeCodeCamp,freeCodeCamp
 e51bacde7c482deee6a993d3d8ddb58bb666cdf4,fix(curriculum): correct outdated SSL statement (#70551),2026-10-01T19:46:59Z,1,2,Lorevdh,freeCodeCamp,freeCodeCamp
-c4bbe0ce82ae2e79e864ea8d26b2b96a5a4ff4d3,fix(curriculum): clarify writeFile overwrite behavior in fs lesson (#…,2026-10-01T16:10:54Z,1,10,awss,freeCodeCamp,freeCodeCamp
+c4bbe0ce82ae2e79e864ea8d26b2b96a5a4ff4d3,fix(curriculum): clarify writeFile overwrite behavior in fs lesson (#…,2026-10-01T16:10:54Z,1,10,awss1i,freeCodeCamp,freeCodeCamp
 b7380a81a02043722547c36fbac1c944f4d3508b,fix(curriculum): comma usage and grammar in RPG character lab hints (…,2026-10-01T16:10:46Z,1,28,hussnainahmedd,freeCodeCamp,freeCodeCamp
 70293ac40cb5f9b8044c69548f5ace6564976fd0,fix(curriculum): use standard JavaScript MIME type (#70541),2026-10-01T16:03:23Z,1,2,BosenY,freeCodeCamp,freeCodeCamp
 694161c817165ebaf41f5e8b3bc0972c17e0e170,fix(curriculum): clarify medication tuple description (#70440),2026-10-01T14:16:49Z,2,4,aashish254,freeCodeCamp,freeCodeCamp
@@ -1001,14 +1009,3 @@ ce82692be48eb54f881845b276c273e1ea75670a,fix(curriculum): add section headers to
 7a3c350b9979c7992063c9c0bed91a9932a43c42,fix(curriculum): audited --editable-region-- for the workshop envelop…,2026-09-04T08:48:24Z,98,1434,MkhalFadel,freeCodeCamp,freeCodeCamp
 0041c544ca935f196deafcb34227b2c53fd63758,fix(curriculum): added section headers to regex lecture (#69861),2026-09-04T06:55:11Z,1,6,TEE0207,freeCodeCamp,freeCodeCamp
 554e976e732a22fe440b5e845ce2d92c21cd36a8,fix(client): clear flash messages after signout (#69859),2026-09-04T05:51:39Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
-6848dddb410f7fe08cddeb96522ab06cd17530bd,fix: add section headers to media queries lecture (#69786),2026-09-03T19:35:08Z,1,12,Fabian-m17,freeCodeCamp,freeCodeCamp
-caf96c31bc12de9c30cb2c105d594b0175a6f725,fix(curriculum): separate view-category section toggling and no bookm…,2026-09-03T19:17:37Z,1,23,Kunal241207,freeCodeCamp,freeCodeCamp
-2a23ea315301f40d285cebb551c0b390e7201197,fix(curriculum): replace regex tests in Festival Crowd Flow Simulator…,2026-09-03T18:57:11Z,32,550,Sembauke,freeCodeCamp,freeCodeCamp
-c1230e65d60341837e15d787c82c72e6fb705f82,fix(curriculum): make daily challenge content year agnostic (#69759),2026-09-03T15:20:21Z,38,144,moT01,freeCodeCamp,freeCodeCamp
-6acdc5c44e4124f12d6dbddaaa548b0840e99885,fix(curriculum): remove extra code in envelope budget app - step 47 (…,2026-09-03T14:16:16Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
-f204935ae9a0f28c4c8532049f2b54e88f01c467,fix(client): drop the stray closing paren from formatted Map output (…,2026-09-03T12:40:40Z,3,19,rajanpanth,freeCodeCamp,freeCodeCamp
-9714d029ea4ba899c69e4bdfb5b661b64fbfd690,refactor(curriculum): add section headers to attributes lecture (#69842),2026-09-03T08:24:34Z,1,10,Aman739-code,freeCodeCamp,freeCodeCamp
-b6dd7ecf60c2ceb2f2f243088d57c772f5027168,feat(curriculum): add rest API web services quiz (#69844),2026-09-03T08:17:13Z,4,256,Webmekanic,freeCodeCamp,freeCodeCamp
-2bfd557bc78477a57d3a25e201c0074dd14cb494,fix: Fix envelope budget selector (#69806),2026-09-03T08:04:58Z,89,332,MkhalFadel,freeCodeCamp,freeCodeCamp
-9a83bc2b41f28c1b0eca390d012df754c65610ea,fix(curriculum): resolve rpg creature search fetch stub from a timer …,2026-09-03T07:21:33Z,1,35,majestic-owl448,freeCodeCamp,freeCodeCamp
-e79b5ba2126c53f24ef6267294ceba1f65676607,"chore(i18n,learn): update i18n-curriculum submodule (#69848)",2026-09-03T02:05:42Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
