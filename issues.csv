@@ -1,14 +1,17 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
+I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABkmP0vg,71856,Make colspan visible in the Book Catalog Table footer,OPEN,2026-12-02T17:38:53Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABieQ1sQ,71783,Count missing rooms consistently in Build a Campus Directory Normalizer,OPEN,2026-11-25T15:55:31Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,OPEN,2025-11-17T22:57:47Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABkqjtqw,71860,Feature: Add Workflow for Manual Version Bumps,CLOSED,2026-12-02T22:05:47Z,2026-12-03T12:42:31Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABk23d8A,71869,manmmanm034@gmail.com,CLOSED,2026-12-03T12:24:39Z,2026-12-03T12:41:32Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,CLOSED,2026-11-26T19:09:49Z,2026-12-03T09:28:25Z,Subham-531,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkmuHZw,71858,Improve UI consistency and usability on the Help page,OPEN,2026-12-02T18:08:56Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,OPEN,2026-11-26T19:09:49Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABibHVGA,71780,Failed challenge submissions navigate away and clear project links,OPEN,2026-11-25T13:03:02Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABkmP0vg,71856,HTML Lab: Building a Book Catalog: Step 7 Unclear,OPEN,2026-12-02T17:38:53Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86I27rX,54796,[Certification Projects] Show a dialog when user leaving the page,CLOSED,2024-05-14T18:29:06Z,2026-12-02T16:03:51Z,SubaashNair;cursoragent,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRySz4w,70139,/settings urls with fragments do not scroll correctly,OPEN,2026-09-17T14:13:20Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,OPEN,2025-11-17T22:57:47Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABNZsUyw,69616,Downloadable PDF of lectures,CLOSED,2026-08-19T15:27:17Z,2026-12-02T15:30:43Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbbzq7A,71494,Digital Pet Game lab: PetMood enum and Record tests reject valid TypeScript,CLOSED,2026-10-31T14:40:19Z,2026-12-02T15:30:27Z,SachinKumar-York,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjlTdCg,71822,Deprecated Power Mode extension recommended in Relational Databases curriculum,CLOSED,2026-11-29T19:08:10Z,2026-12-02T15:27:33Z,,freeCodeCamp,freeCodeCamp
@@ -27,7 +30,6 @@ I_kwDOAbI7X88AAAABIX7mog,68680,Unable to copy text in the code editor.,OPEN,2026
 I_kwDOAbI7X88AAAABIkeYLw,68763,100K graduates on LinkedIn page,CLOSED,2026-07-13T03:22:02Z,2026-11-30T10:10:44Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjObzdQ,71815,Couldn't use git commit command with node latest version,CLOSED,2026-11-28T03:58:45Z,2026-11-28T11:23:39Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABieQ1sQ,71783,Build a Campus Directory Normalizer - Step 47 - Step 50,OPEN,2026-11-25T15:55:31Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABisH-6A,71793,Fix typo in CSS Grid quiz question regarding explicit and implicit grids,CLOSED,2026-11-26T08:49:32Z,2026-11-27T12:00:16Z,gaeloro,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdmiuEA,71627,Inaccurate description of default sizing in Rothko painting #12,CLOSED,2026-11-09T07:02:57Z,2026-11-27T11:12:12Z,Supravisor,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABiOK-VQ,71774,Found typo in Full Stack Certification: Back-end Development & APIs: Working with npm Scripts: What Are npm Scripts?,CLOSED,2026-11-24T21:13:16Z,2026-11-26T14:46:50Z,JoshuaCaba,freeCodeCamp,freeCodeCamp
@@ -403,7 +405,7 @@ I_kwDOAbI7X88AAAABMsWUKQ,69534,Use of `const` vs `let` vs `var` in the Binary Se
 I_kwDOAbI7X88AAAABUJyiOQ,70522,Base Check challenge has description and Python solution issues,CLOSED,2026-09-30T13:41:43Z,2026-10-02T09:15:40Z,aminajao,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABTSrK6w,70412,fix(a11y): Python terminal: screen reader output only contains the last print statement,CLOSED,2026-09-25T23:26:01Z,2026-10-01T20:07:12Z,bassem-krayem,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT5U86w,70481,"Outdated SSL protocol statement in ""What Is HTTPS and Why Is It Important?"" lesson",CLOSED,2026-09-29T11:58:08Z,2026-10-01T19:47:01Z,Lorevdh,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTK3lEA,70390,Ambiguous phrasing in Node `fs` module second quiz question,CLOSED,2026-09-25T10:16:04Z,2026-10-01T16:10:58Z,awss,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABTK3lEA,70390,Ambiguous phrasing in Node `fs` module second quiz question,CLOSED,2026-09-25T10:16:04Z,2026-10-01T16:10:58Z,awss1i,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT6GjSA,70482,Fix comma usage in RPG character lab hints,CLOSED,2026-09-29T13:00:16Z,2026-10-01T16:10:48Z,hussnainahmedd,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT5EdbA,70480,Deprecated Content-Type specified for JavaScript in a lesson,CLOSED,2026-09-29T11:35:47Z,2026-10-01T16:03:25Z,新语,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUaiaQg,70548,basic HTML quiz being unfair,CLOSED,2026-10-01T15:45:40Z,2026-10-01T15:50:32Z,,freeCodeCamp,freeCodeCamp
@@ -605,10 +607,3 @@ I_kwDOAbI7X88AAAABLnDayg,69304,Add Section Headers to Lecture: How Do Block and 
 I_kwDOAbI7X88AAAABLhojUQ,69275,Editable-region audit for workshop-envelope-budget-app,CLOSED,2026-08-05T07:22:54Z,2026-09-04T08:48:26Z,MkhalFadel,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABLnDXMg,69302,"Add Section Headers to Lecture: What Are Regular Expressions, and What Are Some Common Methods?",CLOSED,2026-08-05T18:43:04Z,2026-09-04T06:55:13Z,TEE0207,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87zgfgI,66515,Success message after logging out,CLOSED,2026-03-16T23:47:35Z,2026-09-04T05:51:41Z,majestic-owl448,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABPl_atg,69864,Test failing for Build a Space Mission Roster workshop step 20 despite correct console output and AST PR merge,CLOSED,2026-09-03T21:01:47Z,2026-09-03T21:24:13Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnEDNA,69319,"Add Section Headers to Lecture: How Do Media Queries Work, and What Are Some Common Media Types and Features?",CLOSED,2026-08-05T18:44:25Z,2026-09-03T19:35:10Z,Fabian-m17,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABPZc58w,69845,Build a Bookmark Manager App - Test 17 hidden requirement needs to toggle hidden for sections,CLOSED,2026-09-02T19:28:29Z,2026-09-03T19:17:39Z,Kunal241207,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABIYmdJQ,68703,Replace regex-based test cases in Festival Crowd Flow Simulator Workshop,CLOSED,2026-07-10T18:24:51Z,2026-09-03T18:57:12Z,Sembauke,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDZOg,69303,"Add Section Headers to Lecture: What Are Attributes, and How Do They Work?",CLOSED,2026-08-05T18:43:08Z,2026-09-03T08:24:36Z,Aman739-code,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABMe6LiQ,69504,Add a quiz for the REST API and Web Services module,CLOSED,2026-08-12T15:43:26Z,2026-09-03T08:17:15Z,Webmekanic,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABO2rdWA,69805,Envelope Budget App Add Entry workflow has an invalid option and selector,CLOSED,2026-08-30T11:32:51Z,2026-09-03T08:05:00Z,MkhalFadel,freeCodeCamp,freeCodeCamp
