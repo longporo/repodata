@@ -1,4 +1,14 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+f1200aee00d15594214d67b75472f04617b7e0c8,fix(curriculum): audit Python OOP module (#71841),2026-12-04T21:18:45Z,11,138,Dario-DC,freeCodeCamp,freeCodeCamp
+b94ac3d0c04a872ad0125a0c0f4d2de9bc4acc14,fix(curriculum): remove print calls from within setters in salary tra…,2026-12-04T18:55:18Z,37,857,Dario-DC,freeCodeCamp,freeCodeCamp
+79c0056656726127cd4f8154c8144047e5aeaee9,feat(curriculum): add f-string formatting to media catalogue workshop…,2026-12-04T17:55:01Z,30,176,Ksound22,freeCodeCamp,freeCodeCamp
+a6e31e47c16a9fdff1a53c6db71552a83fcb5bc9,fix(curriculum): description for Daily Challenge 112: AI Detector (#7…,2026-12-04T16:27:24Z,2,4,self-related,freeCodeCamp,freeCodeCamp
+1b49bc8e544a284bdf73fea5e23c4b28a819cd13,feat(curriculum): update Fundamentals Polygon Area Calculator (#71737),2026-12-04T15:52:17Z,4,687,majestic-owl448,freeCodeCamp,freeCodeCamp
+a496c1bb9d4e27a54ca69f544c613442c31ca912,fix(deps): update dependency postcss to v8.5.34 (#71878),2026-12-04T13:54:39Z,2,484,renovate[bot],freeCodeCamp,freeCodeCamp
+d1e682e901fb79716d61e208e86e001b1dc4fe51,fix(curriculum): accept identity check in breadth-first search worksh…,2026-12-04T13:51:57Z,1,5,majestic-owl448,freeCodeCamp,freeCodeCamp
+3f5f698edbff91185bbc1a15f0c2f0d18c1cc5c7,fix(curriculum): handle undefined rooms in campus directory (#71859),2026-12-04T09:30:49Z,4,33,syedryaaan,freeCodeCamp,freeCodeCamp
+69ff0c0aaa622583dccea33a7bd18f3505a6da47,fix(client): align settings hash scroll offset (#71874),2026-12-04T09:22:03Z,3,226,YassineDammak08,freeCodeCamp,freeCodeCamp
+27a49a49fbdda44e4e0007d6f033aeb023e7b21c,chore(deps): update dependency oxlint-tsgolint to v7.0.2009 (#71875),2026-12-04T07:33:01Z,2,76,renovate[bot],freeCodeCamp,freeCodeCamp
 c70ec5f3d2c61d7805b168eb99dac0decbcfdbcb,fix(curriculum): replace block scope question in comparisons quiz (#7…,2026-12-03T22:10:34Z,1,26,naomi-freecodecamp,freeCodeCamp,freeCodeCamp
 a7621ebfde99f2233d0962ef9370bd6f1b638571,chore(deps): update pnpm to v12.24.0 (#71873),2026-12-03T16:21:26Z,2,142,renovate[bot],freeCodeCamp,freeCodeCamp
 1c0f04ab502a5eab07e94d0e8d633216aaf31c97,fix(deps): update babel monorepo to v7.29.15 (#71866),2026-12-03T10:17:18Z,3,24,renovate[bot],freeCodeCamp,freeCodeCamp
@@ -986,26 +996,3 @@ bd9a39f1cb57bbca226972c837a2f1501ebf192c,fix: simplify disclaimers on donate pag
 3b1f8191e48ac026487fa532ec6cbdb4b3fd8592,fix(client): add missing span rtl direction css rule (#69899),2026-09-05T12:07:18Z,1,5,DanielRosa74,freeCodeCamp,freeCodeCamp
 779f3062bb7669a5418b72da95469281660da089,fix(curriculum): correct pinyin for 60 (#69895),2026-09-05T09:01:23Z,1,2,duygri,freeCodeCamp,freeCodeCamp
 c4ffd8cb9d310abb860caf0721ca87104477c3ed,fix(curriculum): correct seed code indentation in linked list worksho…,2026-09-05T08:58:59Z,20,852,Aman739-code,freeCodeCamp,freeCodeCamp
-adb045f09874c3ddf44659036cf7624c3bd1464e,"chore(i18n,learn): update i18n-curriculum submodule (#69890)",2026-09-04T22:41:58Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
-c329bf46bfc7c7bb45dcabecf73e5e5717d261b4,fix(curriculum): remove obsolete back-end-development-and-apis-v9 mod…,2026-09-04T18:31:10Z,1,92,sagarithm,freeCodeCamp,freeCodeCamp
-d730e180082866acf6bf6d1f94cd7e9ba27235cf,fix(curriculum): remove obsolete javascript-v9 module intros (#69887),2026-09-04T18:31:02Z,1,26,sagarithm,freeCodeCamp,freeCodeCamp
-bce5f05bab3bcd5b9b4b84ad667dd8fea9e866e3,fix(curriculum): Add section headers to css specificity lecture (#69883),2026-09-04T18:30:35Z,1,18,Webmekanic,freeCodeCamp,freeCodeCamp
-f4812edecf2faa333f0e6dea48a64f3754a36fed,fix(curriculum): remove obsolete python-v9 module intros (#69884),2026-09-04T18:28:57Z,1,7,sagarithm,freeCodeCamp,freeCodeCamp
-0c0190e4caedc198efa513dcf287e512af9809de,fix(curriculum): remove obsolete front-end-development-libraries-v9 m…,2026-09-04T18:26:48Z,1,12,sagarithm,freeCodeCamp,freeCodeCamp
-535c1cd88b6402aec3d2a6bc60afa1a153008bfb,fix(curriculum): replace regex-based test cases in linked-list worksh…,2026-09-04T17:22:31Z,18,200,jacobptnguyen,freeCodeCamp,freeCodeCamp
-45c12aed2d221cc82b6edc1fe8ee2123197c6e38,fix(curriculum): add headers to javascript date object lecture (#69828),2026-09-04T17:19:22Z,1,12,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
-799b4facbdf2244c3a28cc1311352c8d391fc1de,feat(curriculum): add language settings lesson for RDB workshops (#67…,2026-09-04T16:34:33Z,2,179,Dev1139,freeCodeCamp,freeCodeCamp
-378e6103c9fac24ec92e80d12b9acfff11a3bfb2,fix(curriculum): make digital pet game fetch stub response-like (#69578),2026-09-04T16:13:30Z,1,10,majestic-owl448,freeCodeCamp,freeCodeCamp
-5cfe550348d80382f71d306a0ddf6426d5ae2003,fix(curriculum): stub fetch in Fortune Teller App workshop tests (#69…,2026-09-04T16:10:01Z,12,624,majestic-owl448,freeCodeCamp,freeCodeCamp
-727653feb3248112b77c35cacea47c4665d7f809,test(e2e): verify daily coding challenge completion persists (#69855),2026-09-04T15:59:26Z,2,153,Sembauke,freeCodeCamp,freeCodeCamp
-7ddec9f723b8a383c084f3678d79a310fa59fc3d,fix(tools): generate projects by block type (#69819),2026-09-04T15:39:53Z,12,1129,majestic-owl448,freeCodeCamp,freeCodeCamp
-11583a8e4c661d16e8fe9afc7b4790128d431533,refactor(curriculum): add section headers aria-expanded attribute lec…,2026-09-04T15:38:34Z,1,16,Aman739-code,freeCodeCamp,freeCodeCamp
-eb49ffa9203e43bd82cf02559e099245c9a83532,fix(client): preserve spaces in hint code (#69784),2026-09-04T15:37:46Z,1,5,majestic-owl448,freeCodeCamp,freeCodeCamp
-80030cdd93254eee3c265f3ea96eb265a823af91,fix(curriculum): Add section headers to accessible tables lecture (#6…,2026-09-04T15:32:06Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-f97aeb01e3d28eb9b85691165a69f264284bb26b,test: move landing page coverage to client (#68365),2026-09-04T15:18:47Z,11,544,Sembauke,freeCodeCamp,freeCodeCamp
-e5318b642113c194b8fbf38ea0ca06bbcce9d773,fix: Remove redundant comingSoon flags from superblocks (#69872),2026-09-04T15:10:15Z,2,4,majestic-owl448,freeCodeCamp,freeCodeCamp
-6d847a49e1145b21eef1acb4019bf77a95c2169b,fix(curriculum): move the numbers outside the backticks in the zh-a1 …,2026-09-04T11:38:17Z,1,8,rajanpanth,freeCodeCamp,freeCodeCamp
-ce82692be48eb54f881845b276c273e1ea75670a,fix(curriculum): add section headers to block-inline-quotes lecture (…,2026-09-04T09:59:33Z,1,8,laypatel13,freeCodeCamp,freeCodeCamp
-7a3c350b9979c7992063c9c0bed91a9932a43c42,fix(curriculum): audited --editable-region-- for the workshop envelop…,2026-09-04T08:48:24Z,98,1434,MkhalFadel,freeCodeCamp,freeCodeCamp
-0041c544ca935f196deafcb34227b2c53fd63758,fix(curriculum): added section headers to regex lecture (#69861),2026-09-04T06:55:11Z,1,6,TEE0207,freeCodeCamp,freeCodeCamp
-554e976e732a22fe440b5e845ce2d92c21cd36a8,fix(client): clear flash messages after signout (#69859),2026-09-04T05:51:39Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
