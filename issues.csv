@@ -1,16 +1,19 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
+I_kwDOAbI7X86XrMuS,56267,Adding Education and Experience sections to user profile,CLOSED,2024-09-24T08:11:57Z,2026-12-05T17:02:29Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABkmP0vg,71856,Make colspan visible in the Book Catalog Table footer,CLOSED,2026-12-02T17:38:53Z,2026-12-05T17:00:05Z,jeethgame,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABibHVGA,71780,Failed challenge submissions navigate away and clear project links,OPEN,2026-11-25T13:03:02Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABbmWimA,71509,"Certification page layout is not responsive on mobile (frame, QR code, seal, long URL and exam table)",OPEN,2026-11-01T12:54:40Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,OPEN,2026-11-05T09:19:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkmuHZw,71858,Improve UI consistency and usability on the Help page,CLOSED,2026-12-02T18:08:56Z,2026-12-04T15:39:28Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABhfnGRQ,71760,Build A Player Interface: Type hints invalidating Test No. 9,CLOSED,2026-11-22T13:02:40Z,2026-12-04T15:36:56Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABieQ1sQ,71783,Count missing rooms consistently in Build a Campus Directory Normalizer,CLOSED,2026-11-25T15:55:31Z,2026-12-04T09:30:53Z,syedryaaan,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRySz4w,70139,/settings urls with fragments do not scroll correctly,CLOSED,2026-09-17T14:13:20Z,2026-12-04T09:22:08Z,YassineDammak08,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABkmP0vg,71856,Make colspan visible in the Book Catalog Table footer,OPEN,2026-12-02T17:38:53Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,OPEN,2025-11-17T22:57:47Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkqjtqw,71860,Feature: Add Workflow for Manual Version Bumps,CLOSED,2026-12-02T22:05:47Z,2026-12-03T12:42:31Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABk23d8A,71869,manmmanm034@gmail.com,CLOSED,2026-12-03T12:24:39Z,2026-12-03T12:41:32Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,CLOSED,2026-11-26T19:09:49Z,2026-12-03T09:28:25Z,Subham-531,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABibHVGA,71780,Failed challenge submissions navigate away and clear project links,OPEN,2026-11-25T13:03:02Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86I27rX,54796,[Certification Projects] Show a dialog when user leaving the page,CLOSED,2024-05-14T18:29:06Z,2026-12-02T16:03:51Z,SubaashNair;cursoragent,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABNZsUyw,69616,Downloadable PDF of lectures,CLOSED,2026-08-19T15:27:17Z,2026-12-02T15:30:43Z,,freeCodeCamp,freeCodeCamp
@@ -19,7 +22,6 @@ I_kwDOAbI7X88AAAABjlTdCg,71822,Deprecated Power Mode extension recommended in Re
 I_kwDOAbI7X88AAAABjhIWog,71820,"Logical AND lecture: the 'hello' example says both operands are true, but 'hello' is not true",CLOSED,2026-11-29T12:08:32Z,2026-12-01T14:52:37Z,lolheheidk,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABe9Z8rw,71691,"[JS v9] Data Structures Review: clarify Big O bounds, sorting cases, and auxiliary space",CLOSED,2026-11-13T13:50:54Z,2026-12-01T14:36:02Z,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closing tags in the editor,OPEN,2026-09-13T02:14:19Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,OPEN,2026-11-05T09:19:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABGpWcdA,68228,add Number.isInteger to module review,CLOSED,2026-06-25T05:38:29Z,2026-11-30T21:08:08Z,EulenisT;Sembauke,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABF0oOmg,68028,Don't render same title twice in page title,CLOSED,2026-06-17T17:44:53Z,2026-11-30T20:54:26Z,NikolaKrtinic,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABZ1SJVA,71379,Campfire Mode Spontaneously Turning Off and Changing Volume,CLOSED,2026-10-25T19:48:59Z,2026-11-30T14:59:26Z,,freeCodeCamp,freeCodeCamp
@@ -91,7 +93,6 @@ I_kwDOAbI7X88AAAABbZ7TZg,71477,Python Installation Review has conflicting instal
 I_kwDOAbI7X88AAAABbZ96VA,71479,Weather app labs mishandle missing data and zero measurements,CLOSED,2026-10-31T11:10:17Z,2026-11-03T09:21:47Z,jerome-queck,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABb0mpyg,71524,Fix line break formatting in Talk About Past Experiences,CLOSED,2026-11-02T11:56:04Z,2026-11-03T08:32:58Z,daraakitoyemru,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABb1hePg,71531,"Object Oriented Programming Review has capitalization, punctuation, spacing, and grammar errors",CLOSED,2026-11-02T12:59:39Z,2026-11-03T07:08:00Z,Sidsmartz,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABbmWimA,71509,"Certification page layout is not responsive on mobile (frame, QR code, seal, long URL and exam table)",OPEN,2026-11-01T12:54:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87aPFTT,64126,Lab – Data Sanitizer Sweep,CLOSED,2025-11-25T03:46:02Z,2026-11-02T16:05:04Z,MarkI2;majestic-owl448;moT01,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbZ7alg,71478,Regex matching lesson question rejects valid ways to collect matches,CLOSED,2026-10-31T11:05:07Z,2026-11-02T10:33:45Z,wigsdev,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbaDJQg,71482,Curly apostrophes in JavaScript and Front-End Development lessons,CLOSED,2026-10-31T11:20:27Z,2026-11-02T10:30:15Z,skullboy-david,freeCodeCamp,freeCodeCamp
@@ -588,6 +589,3 @@ I_kwDOAbI7X88AAAABLnC-Aw,69291,Add Section Headers to Lecture: What Are ARIA Rol
 I_kwDOAbI7X88AAAABLnDvAg,69312,Add Section Headers to Lecture: What Are Common Design Terms to Help You Communicate with Designers?,CLOSED,2026-08-05T18:43:48Z,2026-09-08T09:13:45Z,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABLnDUgg,69301,"Add Section Headers to Lecture: What Is the HSL Color Model, and How Does the HSL Function Work in CSS?",CLOSED,2026-08-05T18:42:59Z,2026-09-08T09:11:42Z,jaykumar14921,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABLnC7zw,69290,"Add Section Headers to Lecture: What Is the calc() Function, and How Does It Work?",CLOSED,2026-08-05T18:42:13Z,2026-09-08T09:07:53Z,duygri,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABKTKouQ,69073,Text in multiple languages,CLOSED,2026-07-27T08:54:50Z,2026-09-05T10:19:23Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABPoHybA,69870,Incorrect pinyin in Chinese A1 numbers quiz,CLOSED,2026-09-04T02:56:50Z,2026-09-05T09:01:25Z,duygri,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABPrayzw,69874,Fix JavaScript seed indentation in the Linked List Workshop,CLOSED,2026-09-04T10:45:48Z,2026-09-05T08:59:01Z,Aman739-code,freeCodeCamp,freeCodeCamp
