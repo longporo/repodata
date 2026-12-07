@@ -1,11 +1,12 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
+I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86XrMuS,56267,Adding Education and Experience sections to user profile,CLOSED,2024-09-24T08:11:57Z,2026-12-05T17:02:29Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkmP0vg,71856,Make colspan visible in the Book Catalog Table footer,CLOSED,2026-12-02T17:38:53Z,2026-12-05T17:00:05Z,jeethgame,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABibHVGA,71780,Failed challenge submissions navigate away and clear project links,OPEN,2026-11-25T13:03:02Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbmWimA,71509,"Certification page layout is not responsive on mobile (frame, QR code, seal, long URL and exam table)",OPEN,2026-11-01T12:54:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,OPEN,2026-11-05T09:19:37Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkmuHZw,71858,Improve UI consistency and usability on the Help page,CLOSED,2026-12-02T18:08:56Z,2026-12-04T15:39:28Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABhfnGRQ,71760,Build A Player Interface: Type hints invalidating Test No. 9,CLOSED,2026-11-22T13:02:40Z,2026-12-04T15:36:56Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABieQ1sQ,71783,Count missing rooms consistently in Build a Campus Directory Normalizer,CLOSED,2026-11-25T15:55:31Z,2026-12-04T09:30:53Z,syedryaaan,freeCodeCamp,freeCodeCamp
@@ -14,7 +15,6 @@ I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory conce
 I_kwDOAbI7X88AAAABkqjtqw,71860,Feature: Add Workflow for Manual Version Bumps,CLOSED,2026-12-02T22:05:47Z,2026-12-03T12:42:31Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABk23d8A,71869,manmmanm034@gmail.com,CLOSED,2026-12-03T12:24:39Z,2026-12-03T12:41:32Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,CLOSED,2026-11-26T19:09:49Z,2026-12-03T09:28:25Z,Subham-531,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86I27rX,54796,[Certification Projects] Show a dialog when user leaving the page,CLOSED,2024-05-14T18:29:06Z,2026-12-02T16:03:51Z,SubaashNair;cursoragent,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABNZsUyw,69616,Downloadable PDF of lectures,CLOSED,2026-08-19T15:27:17Z,2026-12-02T15:30:43Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbbzq7A,71494,Digital Pet Game lab: PetMood enum and Record tests reject valid TypeScript,CLOSED,2026-10-31T14:40:19Z,2026-12-02T15:30:27Z,SachinKumar-York,freeCodeCamp,freeCodeCamp
