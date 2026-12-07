@@ -1,4 +1,6 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+f79999694e91e6a48aff7e3d431a187d7477851c,feat(curriculum): add python fundamentals exam challenge (#71834),2026-12-07T04:19:56Z,4,64,moT01,freeCodeCamp,freeCodeCamp
+894301c7f54d9a3154fc7d64969185ec8cb56280,feat(curriculum): add python dsa exam challenge (#71882),2026-12-07T04:19:26Z,4,62,moT01,freeCodeCamp,freeCodeCamp
 f1d6d39de8b85e53b0ec4a3476a3890a68a5c741,"chore(i18n,learn): update i18n-curriculum submodule (#71884)",2026-12-05T20:02:40Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
 5395dc3e5cc23e26a2b8243ac33e10e51ad23e53,fix(curriculum): make colspan visible in Book Catalog Table footer (#…,2026-12-05T17:00:03Z,1,22,jeethgame,freeCodeCamp,freeCodeCamp
 f1200aee00d15594214d67b75472f04617b7e0c8,fix(curriculum): audit Python OOP module (#71841),2026-12-04T21:18:45Z,11,138,Dario-DC,freeCodeCamp,freeCodeCamp
