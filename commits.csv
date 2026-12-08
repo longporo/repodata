@@ -1,4 +1,19 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+5602668e7c6329c03f0bdb01024d65502bf8a758,fix(curriculum): align dynamic programming review with JS module (#71…,2026-12-08T09:52:19Z,1,70,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
+df4ab589906104ba2ba6c96a75e902abd5c5f619,chore(deps): update dependency oxlint to v1.96.0 (#71915),2026-12-08T09:47:03Z,3,176,renovate[bot],freeCodeCamp,freeCodeCamp
+b936adb96050e3fa4ca348737e04cc38fb7f9c1c,chore: add gh actions lockfile (#71911),2026-12-08T09:45:04Z,21,364,raisedadead,freeCodeCamp,freeCodeCamp
+e579f1f5c932352caf141a7c2571f8f90edd1fa9,chore(deps): update dependency autoprefixer to v10.7.1 (#71909),2026-12-08T09:02:19Z,2,38,renovate[bot],freeCodeCamp,freeCodeCamp
+11a340de1c6b9dca7c48b970211a39bf64cfe83b,fix(curriculum): wrap className in backticks for Football Player Card…,2026-12-07T22:49:16Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
+b8837adc455a22bcaefb3a3815592f5e955e429a,fix(curriculum): align dictionaries and sets review (#71898),2026-12-07T22:20:37Z,1,304,majestic-owl448,freeCodeCamp,freeCodeCamp
+a969c28b4d8348484284b42e3c12dae8a0fa4d61,fix(curriculum): improve Python Photo Gallery tests (#71904),2026-12-07T22:19:27Z,7,68,majestic-owl448,freeCodeCamp,freeCodeCamp
+a0b355be5e27378b5fe5533dd285d02c9db999e8,fix(curriculum): correct Python syntax examples (#71908),2026-12-07T22:08:15Z,1,12,majestic-owl448,freeCodeCamp,freeCodeCamp
+017331b95e24fd166f0b1e0ea37ed114e4be3dde,fix(deps): update babel monorepo to v7.29.16 (#71883),2026-12-07T21:52:01Z,5,1051,renovate[bot],freeCodeCamp,freeCodeCamp
+f0ba8450d625ade51aba7f0874c2a334531d9c40,fix(curriculum): move N-Queens after Sudoku (#71906),2026-12-07T21:49:15Z,3,69,majestic-owl448,freeCodeCamp,freeCodeCamp
+3fa250556e31caf92270a4c5753400f59f3185e7,"chore(i18n,learn): update i18n-curriculum submodule (#71907)",2026-12-07T20:31:03Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
+b4b502ad097041f3311cb71778d4433ad71a1e3b,"chore(i18n,learn): update i18n-curriculum submodule (#71902)",2026-12-07T16:18:21Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
+89287944cc9a8aac4d753b0f2e704c17c0544098,feat(curriculum): add linear data structures quiz to python algorithm…,2026-12-07T15:17:05Z,1,249,Dario-DC,freeCodeCamp,freeCodeCamp
+63f2d864cd570f114b55513e7f14c5641f3ac911,feat(curriculum): update employee validator workshop to teach additio…,2026-12-07T14:58:57Z,24,1359,Ksound22,freeCodeCamp,freeCodeCamp
+07e783baa0175bea6f9d9760cd6ddf13dbf5b460,test: reorganize and strengthen profile coverage (#71823),2026-12-07T14:41:40Z,11,611,Sembauke,freeCodeCamp,freeCodeCamp
 f79999694e91e6a48aff7e3d431a187d7477851c,feat(curriculum): add python fundamentals exam challenge (#71834),2026-12-07T04:19:56Z,4,64,moT01,freeCodeCamp,freeCodeCamp
 894301c7f54d9a3154fc7d64969185ec8cb56280,feat(curriculum): add python dsa exam challenge (#71882),2026-12-07T04:19:26Z,4,62,moT01,freeCodeCamp,freeCodeCamp
 f1d6d39de8b85e53b0ec4a3476a3890a68a5c741,"chore(i18n,learn): update i18n-curriculum submodule (#71884)",2026-12-05T20:02:40Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
@@ -990,10 +1005,3 @@ d2efd8273734744eaeec857dd3793b03c8c7fd2e,fix(curriculum): add missing device loa
 83d47517966e87208a87b87c18d94d011ffbfd5f,feat(curriculum): add device loan ledger lab in js objects (#67155),2026-09-08T14:12:03Z,4,404,Jeevankumar-s,freeCodeCamp,freeCodeCamp
 1fd0b8ebe851a2c149f81ae220bca962595e33d3,fix(curriculum): add missing semicolon in JS Functions Quiz (#69866),2026-09-08T10:55:28Z,1,24,MMEI4,freeCodeCamp,freeCodeCamp
 d33c9caf1a24c8a20f4fa7a344521ba04d44afcf,fix(tests): use exact filename matching in external-curriculum superb…,2026-09-08T10:54:33Z,1,16,HarshulAggarwal,freeCodeCamp,freeCodeCamp
-eb24f7eea38a2b14d9a38de3ce2620412fdb8f26,fix(client): update homepage meta title (#69894),2026-09-08T10:06:05Z,2,10,zairahira,freeCodeCamp,freeCodeCamp
-67b6f6f0e8fa2bb13c09bd47d195646a086405dd,fix(curriculum): add section headers to ARIA roles lecture (#69904),2026-09-08T09:16:14Z,1,16,laypatel13,freeCodeCamp,freeCodeCamp
-98ba94d18ea08cf06a255326b3e9893c8d64639b,fix(curriculum): add headers to responsive web design lecture (#69908),2026-09-08T09:13:43Z,1,14,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
-4c7d2b1fc92671a39f5a146d3b81068d5983ab49,fix(curriculum): add section headers to hsl color model lecture (#69878),2026-09-08T09:11:40Z,1,12,jaykumar14921,freeCodeCamp,freeCodeCamp
-f910fc335d47e287989fe28166dcb428e4cf382c,fix(curriculum): add section headers to calc() lecture (#69896),2026-09-08T09:07:51Z,1,8,duygri,freeCodeCamp,freeCodeCamp
-bd9a39f1cb57bbca226972c837a2f1501ebf192c,fix: simplify disclaimers on donate page (#69923),2026-09-08T05:21:29Z,6,46,scissorsneedfoodtoo,freeCodeCamp,freeCodeCamp
-6aecb8d752372692db284bea7faa32153edb5f88,fix(curriculum): typo in todo app workshop (#69921),2026-09-07T21:12:30Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
