@@ -1,4 +1,16 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+9abf0f878998c382efcf8b26741ea550863c2b5d,fix(curriculum): audit classes and objects review for python fundamen…,2026-12-09T09:57:19Z,4,377,Ksound22,freeCodeCamp,freeCodeCamp
+f9a9a1b0ed494e5034703cd44d96a5567085b44d,chore(deps): update pnpm to v12.26.0 (#71925),2026-12-09T09:15:36Z,2,140,renovate[bot],freeCodeCamp,freeCodeCamp
+8c87b09853eea9ffea9abf7764d321d3ed7f77b6,chore(deps): update dependency @playwright/test to v1.65.2 (#71924),2026-12-09T09:13:36Z,2,552,renovate[bot],freeCodeCamp,freeCodeCamp
+0d0fce2daf039284eb03b75364099bf32c040969,ci: harden the PR triage workflows (#71920),2026-12-08T16:35:40Z,14,844,raisedadead,freeCodeCamp,freeCodeCamp
+f1c77a9cfe29ed87d74e7fec8e899c384796e391,fix(scripts): use challenge titles for block challengeOrder in extern…,2026-12-08T16:28:00Z,2,58,huyenltnguyen,freeCodeCamp,freeCodeCamp
+0bc21dcc22064df34896efcf687c6c14ecdf7233,feat(curriculum): add dictionaries and sets quiz to python fundamenta…,2026-12-08T15:11:12Z,4,532,moT01,freeCodeCamp,freeCodeCamp
+20829b21ae09276c6a03739137e0d26cb01b0d01,fix(client): set table at full width and include colspan value (#71832),2026-12-08T14:57:20Z,3,46,JoshuaCaba,freeCodeCamp,freeCodeCamp
+08ba95049efe1e59f162e065a071ef39c5703bc9,feat(curriculum): add tree traversal algorithms lab to python DSA (#7…,2026-12-08T12:40:42Z,4,420,Dario-DC,freeCodeCamp,freeCodeCamp
+07a152d47b3c58a5feec5dfa249554bfcac48e7e,feat(curriculum): add non-repeating permutations lab (#71897),2026-12-08T12:26:32Z,4,171,majestic-owl448,freeCodeCamp,freeCodeCamp
+16d85c2a3c3bb44ce66e78d054ab6c4b46fc8eee,fix(curriculum): clarify user stories in circular queue lab (#71891),2026-12-08T12:12:30Z,1,238,Dario-DC,freeCodeCamp,freeCodeCamp
+394dbaae8414e945331909e5dffa9e5feeed39ab,chore(deps): update pnpm to v12.25.1 (#71916),2026-12-08T11:10:28Z,2,140,renovate[bot],freeCodeCamp,freeCodeCamp
+c44d8cbe582a8fc3da8061ac596ea330b819277a,fix(curriculum): correct report card intro terminology (#71914),2026-12-08T11:07:52Z,1,4,majestic-owl448,freeCodeCamp,freeCodeCamp
 5602668e7c6329c03f0bdb01024d65502bf8a758,fix(curriculum): align dynamic programming review with JS module (#71…,2026-12-08T09:52:19Z,1,70,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
 df4ab589906104ba2ba6c96a75e902abd5c5f619,chore(deps): update dependency oxlint to v1.96.0 (#71915),2026-12-08T09:47:03Z,3,176,renovate[bot],freeCodeCamp,freeCodeCamp
 b936adb96050e3fa4ca348737e04cc38fb7f9c1c,chore: add gh actions lockfile (#71911),2026-12-08T09:45:04Z,21,364,raisedadead,freeCodeCamp,freeCodeCamp
@@ -997,11 +1009,3 @@ bc32341b558eb46938919404859888805c674ad4,fix(curriculum): add section header to 
 6a2edb2d206d2e1b9d6711dbc0555ebd9c1e6f02,fix(client): prevent project-previews affecting parent,2026-09-10T14:37:31Z,6,357,ojeytonwilliams,freeCodeCamp,freeCodeCamp
 ddccb0327db8417575b1bcced856823074d88fae,test(e2e): support isolated seeded users (#69744),2026-09-10T13:39:29Z,6,131,Sembauke,freeCodeCamp,freeCodeCamp
 675dd0621db07ffa3622776749edf0714cffd1a0,fix(curriculum): add section headers to lecture (#69937),2026-09-09T13:15:30Z,1,6,AliaOudjana,freeCodeCamp,freeCodeCamp
-bd6412b85e6239bf549f07b50e638c43ed73ef6c,refactor(curriculum): add section headers to lecture (#69920),2026-09-09T09:52:05Z,1,8,notavailable4u,freeCodeCamp,freeCodeCamp
-395d779350c4ad779c32ab8414fa6ab8e9941dce,fix(i18n): align javascript-v9 intro block order with curriculum stru…,2026-09-09T09:43:26Z,1,12,NormanSMA,freeCodeCamp,freeCodeCamp
-d2efd8273734744eaeec857dd3793b03c8c7fd2e,fix(curriculum): add missing device loan ledger (#69936),2026-09-09T08:57:11Z,2,8,wonganjatan,freeCodeCamp,freeCodeCamp
-6fedd796322cb13ade172ca67e07a1dfc36ba4cc,fix(curriculum): typo in React DevTools lecture (#69941),2026-09-09T08:48:41Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
-7809e582ec7bf73df87632d69d01ac8432a0e4c7,fix(api): handle concurrent/parallel get-hint requests,2026-09-08T17:08:25Z,3,121,ShaunSHamilton,freeCodeCamp,freeCodeCamp
-83d47517966e87208a87b87c18d94d011ffbfd5f,feat(curriculum): add device loan ledger lab in js objects (#67155),2026-09-08T14:12:03Z,4,404,Jeevankumar-s,freeCodeCamp,freeCodeCamp
-1fd0b8ebe851a2c149f81ae220bca962595e33d3,fix(curriculum): add missing semicolon in JS Functions Quiz (#69866),2026-09-08T10:55:28Z,1,24,MMEI4,freeCodeCamp,freeCodeCamp
-d33c9caf1a24c8a20f4fa7a344521ba04d44afcf,fix(tests): use exact filename matching in external-curriculum superb…,2026-09-08T10:54:33Z,1,16,HarshulAggarwal,freeCodeCamp,freeCodeCamp
