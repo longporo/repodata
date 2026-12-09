@@ -1,11 +1,13 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
+I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABmhhJzQ,71922,"Challenge templates for video and theOdinProject types use ""# --question--"", which the parser rejects",CLOSED,2026-12-08T20:19:14Z,2026-12-08T22:48:58Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,OPEN,2026-12-08T13:32:04Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABaTjbfA,71399,Table on certification page doesn't look good.,CLOSED,2026-10-27T13:38:03Z,2026-12-08T14:57:23Z,JoshuaCaba,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,CLOSED,2026-11-05T09:19:37Z,2026-12-08T10:00:30Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaTpBaA,71400,Table on certification page for exams doesn't show a solution.,CLOSED,2026-10-27T13:43:32Z,2026-12-08T09:58:14Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABe9hJgQ,71692,"[JS v9] Dynamic Programming Review: add problem setup, recurrence complexity, and coin change algorithm",CLOSED,2026-11-13T13:57:29Z,2026-12-08T09:52:22Z,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABaTjbfA,71399,Table on certification page doesn't look good.,OPEN,2026-10-27T13:38:03Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdESUOA,71607,Break long closed captions into multiple lines in How to Clarify Misunderstandings,OPEN,2026-11-06T15:36:18Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbmWimA,71509,"Certification page layout is not responsive on mobile (frame, QR code, seal, long URL and exam table)",OPEN,2026-11-01T12:54:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
@@ -580,8 +582,3 @@ I_kwDOAbI7X88AAAABQbUExQ,69942,Vowel Repeater: fix grammar in both language desc
 I_kwDOAbI7X88AAAABQmLsMw,69948,Replace regex-based test cases in Build a String Inverter Lab,CLOSED,2026-09-10T06:43:26Z,2026-09-11T06:44:40Z,jacobptnguyen,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87aPFIx,64124,Workshop – Weather Trend Analyzer,CLOSED,2025-11-25T03:45:33Z,2026-09-10T14:17:41Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABLnDByg,69293,Add Section Headers to Lecture: What Are Some Ways to Make Web Applications Keyboard Accessible?,CLOSED,2026-08-05T18:42:26Z,2026-09-09T13:15:32Z,AliaOudjana,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDRoQ,69300,Add Section Headers to Lecture: What Are Static Properties and Methods in Classes?,CLOSED,2026-08-05T18:42:55Z,2026-09-09T09:52:07Z,notavailable4u,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQSTn_Q,69933,Align JavaScript v9 intro block order with the curriculum structure,CLOSED,2026-09-08T14:20:19Z,2026-09-09T09:43:28Z,NormanSMA,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQSRepA,69932,Add Device Loan Ledger to Introduction to Objects in JavaScript,CLOSED,2026-09-08T14:17:00Z,2026-09-09T08:57:13Z,wonganjatan,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87aPEsi,64118,Lab – Device Loan Ledger,CLOSED,2025-11-25T03:44:12Z,2026-09-08T14:12:05Z,Jeevankumar-s,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABPuHGnw,69877,External curriculum tests misclassify overlapping superblock slugs,CLOSED,2026-09-04T15:27:05Z,2026-09-08T10:54:36Z,HarshulAggarwal,freeCodeCamp,freeCodeCamp
