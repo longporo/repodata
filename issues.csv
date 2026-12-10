@@ -1,7 +1,11 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABmhhJzQ,71922,"Challenge templates for video and theOdinProject types use ""# --question--"", which the parser rejects",CLOSED,2026-12-08T20:19:14Z,2026-12-08T22:48:58Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABmuKeCQ,71926,Bug: Alumni testimonial image is not displaying,OPEN,2026-12-09T10:51:20Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,OPEN,2026-12-09T17:19:46Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABm10jIw,71938,Preview stops updating after the code size warning on Run the Tests,CLOSED,2026-12-09T17:19:41Z,2026-12-09T19:19:27Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABm1gamw,71936,README License Copyright: Add the Year Range?,CLOSED,2026-12-09T17:03:24Z,2026-12-09T19:11:37Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,OPEN,2026-12-08T13:32:04Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABmhhJzQ,71922,"Challenge templates for video and theOdinProject types use ""# --question--"", which the parser rejects",CLOSED,2026-12-08T20:19:14Z,2026-12-08T22:48:58Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaTjbfA,71399,Table on certification page doesn't look good.,CLOSED,2026-10-27T13:38:03Z,2026-12-08T14:57:23Z,JoshuaCaba,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,CLOSED,2026-11-05T09:19:37Z,2026-12-08T10:00:30Z,,freeCodeCamp,freeCodeCamp
@@ -581,4 +585,3 @@ I_kwDOAbI7X88AAAABPp2VVw,69871,HTML Module should be structured better,CLOSED,20
 I_kwDOAbI7X88AAAABQbUExQ,69942,Vowel Repeater: fix grammar in both language descriptions,CLOSED,2026-09-09T09:02:41Z,2026-09-11T07:16:34Z,Rughena,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQmLsMw,69948,Replace regex-based test cases in Build a String Inverter Lab,CLOSED,2026-09-10T06:43:26Z,2026-09-11T06:44:40Z,jacobptnguyen,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87aPFIx,64124,Workshop – Weather Trend Analyzer,CLOSED,2025-11-25T03:45:33Z,2026-09-10T14:17:41Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDByg,69293,Add Section Headers to Lecture: What Are Some Ways to Make Web Applications Keyboard Accessible?,CLOSED,2026-08-05T18:42:26Z,2026-09-09T13:15:32Z,AliaOudjana,freeCodeCamp,freeCodeCamp
