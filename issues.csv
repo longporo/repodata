@@ -1,10 +1,12 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,OPEN,2026-12-08T13:32:04Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABUc3lqg,70552,Salary Tracker - Step 39: Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,CLOSED,2025-11-17T22:57:47Z,2026-12-10T15:34:06Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmuKeCQ,71926,Bug: Alumni testimonial image is not displaying,OPEN,2026-12-09T10:51:20Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,OPEN,2026-12-09T17:19:46Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm10jIw,71938,Preview stops updating after the code size warning on Run the Tests,CLOSED,2026-12-09T17:19:41Z,2026-12-09T19:19:27Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm1gamw,71936,README License Copyright: Add the Year Range?,CLOSED,2026-12-09T17:03:24Z,2026-12-09T19:11:37Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,OPEN,2026-12-08T13:32:04Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmhhJzQ,71922,"Challenge templates for video and theOdinProject types use ""# --question--"", which the parser rejects",CLOSED,2026-12-08T20:19:14Z,2026-12-08T22:48:58Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaTjbfA,71399,Table on certification page doesn't look good.,CLOSED,2026-10-27T13:38:03Z,2026-12-08T14:57:23Z,JoshuaCaba,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
@@ -22,7 +24,6 @@ I_kwDOAbI7X88AAAABkmuHZw,71858,Improve UI consistency and usability on the Help 
 I_kwDOAbI7X88AAAABhfnGRQ,71760,Build A Player Interface: Type hints invalidating Test No. 9,CLOSED,2026-11-22T13:02:40Z,2026-12-04T15:36:56Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABieQ1sQ,71783,Count missing rooms consistently in Build a Campus Directory Normalizer,CLOSED,2026-11-25T15:55:31Z,2026-12-04T09:30:53Z,syedryaaan,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRySz4w,70139,/settings urls with fragments do not scroll correctly,CLOSED,2026-09-17T14:13:20Z,2026-12-04T09:22:08Z,YassineDammak08,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,OPEN,2025-11-17T22:57:47Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkqjtqw,71860,Feature: Add Workflow for Manual Version Bumps,CLOSED,2026-12-02T22:05:47Z,2026-12-03T12:42:31Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABk23d8A,71869,manmmanm034@gmail.com,CLOSED,2026-12-03T12:24:39Z,2026-12-03T12:41:32Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABi2J_QA,71804,JavaScript Math Review misstates when the nullish coalescing operator returns a value,CLOSED,2026-11-26T19:09:49Z,2026-12-03T09:28:25Z,Subham-531,freeCodeCamp,freeCodeCamp
@@ -36,7 +37,6 @@ I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closi
 I_kwDOAbI7X88AAAABGpWcdA,68228,add Number.isInteger to module review,CLOSED,2026-06-25T05:38:29Z,2026-11-30T21:08:08Z,EulenisT;Sembauke,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABF0oOmg,68028,Don't render same title twice in page title,CLOSED,2026-06-17T17:44:53Z,2026-11-30T20:54:26Z,NikolaKrtinic,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABZ1SJVA,71379,Campfire Mode Spontaneously Turning Off and Changing Volume,CLOSED,2026-10-25T19:48:59Z,2026-11-30T14:59:26Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABUc3lqg,70552,Salary Tracker - Step 39: Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABYSlJjA,71104,Lousy lesson questions,CLOSED,2026-10-19T13:46:48Z,2026-11-30T13:42:42Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABJjXlSw,68957,Monaco editor accessibility breaks with NVDA in later HTML lessons and becomes unusable starting with the first CSS lesson,OPEN,2026-07-21T06:24:49Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSHaalw,70200,"""Build a Bookmark Manager App"" Example Project Not Working: `iframe` `sandbox` Missing `allow-same-origin` Flag",OPEN,2026-09-19T14:00:17Z,,,freeCodeCamp,freeCodeCamp
@@ -579,9 +579,3 @@ I_kwDOAbI7X88AAAABLnDAAA,69292,"Add Section Headers to Lecture: What Is Recursio
 I_kwDOAbI7X88AAAABP0pSFQ,69897,Movie Ticket Booking Calculator tests reject valid print calls and an equivalent condition,CLOSED,2026-09-05T08:42:02Z,2026-09-12T08:15:59Z,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQ0wiOw,69993,issue with step 23 of workshop-greeting-card,CLOSED,2026-09-11T11:59:02Z,2026-09-12T07:55:24Z,zxlinw,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABP2w-bg,69902,CSRF plugin tests contain false-positives and routing bug on /signout,CLOSED,2026-09-05T15:41:04Z,2026-09-11T14:15:58Z,mariamanbar,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDxaQ,69313,Add Section Headers to Lecture: How Do You Add and Remove Elements from the Middle of an Array?,CLOSED,2026-08-05T18:43:53Z,2026-09-11T11:39:40Z,tracemycodes,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnD53Q,69315,"Add Section Headers to Lecture: What Is the CSS Transform Property, and How Does It Work?",CLOSED,2026-08-05T18:44:07Z,2026-09-11T08:22:15Z,tracemycodes,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABPp2VVw,69871,HTML Module should be structured better,CLOSED,2026-09-04T07:29:43Z,2026-09-11T07:44:33Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQbUExQ,69942,Vowel Repeater: fix grammar in both language descriptions,CLOSED,2026-09-09T09:02:41Z,2026-09-11T07:16:34Z,Rughena,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQmLsMw,69948,Replace regex-based test cases in Build a String Inverter Lab,CLOSED,2026-09-10T06:43:26Z,2026-09-11T06:44:40Z,jacobptnguyen,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87aPFIx,64124,Workshop – Weather Trend Analyzer,CLOSED,2025-11-25T03:45:33Z,2026-09-10T14:17:41Z,,freeCodeCamp,freeCodeCamp
