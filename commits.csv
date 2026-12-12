@@ -1,4 +1,17 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+0916ba0e7aefd329cffdbd90a541bd1c2529123e,chore(deps): update node.js to v26.14.0 (#71963),2026-12-12T13:52:57Z,2,8,renovate[bot],freeCodeCamp,freeCodeCamp
+295d0ea0b9001a80782bbce8f81232b9a74fd435,fix(ui): directly display output in output.tsx (#63817),2026-12-12T12:23:17Z,1,3,a2937,freeCodeCamp,freeCodeCamp
+9a9955fcf559523f53f8a50c22c529d8174b1673,test(e2e): verify mobile app modal behavior after reload (#71795),2026-12-12T12:19:36Z,1,43,Sembauke,freeCodeCamp,freeCodeCamp
+5b642806e87359d390063c72cede5ec6d263aef7,test(e2e): verify MathJax script absence (#71798),2026-12-12T12:19:11Z,1,4,Sembauke,freeCodeCamp,freeCodeCamp
+224f9b52fe7d060080645afcc3eaf773d8e59748,test(e2e): verify editor shortcut line changes (#71799),2026-12-12T12:18:57Z,1,46,Sembauke,freeCodeCamp,freeCodeCamp
+7c09cca2697b47a80b88de1b2a82f12b1d6bf51a,"chore(i18n,learn): update i18n-curriculum submodule (#71970)",2026-12-12T12:15:57Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
+b05db90ada154bcbbdff689c7fd3aebb41843b1f,"chore(i18n,learn): update i18n-curriculum submodule (#71969)",2026-12-12T10:11:46Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
+3a8571c30e09f83f1bb15266064f068c1537fadf,feat(docker): serve clients with Caddy from R2 (#71771),2026-12-12T09:37:28Z,27,1680,raisedadead,freeCodeCamp,freeCodeCamp
+f41361e028fad43d70563878f30089e2a4eba067,fix(curriculum): add report card printer v2 (#71896),2026-12-12T08:04:11Z,13,489,majestic-owl448,freeCodeCamp,freeCodeCamp
+66e64dfff6093717492e9bd4a8071168fc0632d9,chore(deps): update pnpm to v12.27.0 (#71957),2026-12-11T20:17:05Z,2,140,renovate[bot],freeCodeCamp,freeCodeCamp
+0a4c5c31e355e0306eb6c1afd66cc89f4bb0056f,feat(curriculum): add content for algorithms quiz (#71912),2026-12-11T20:14:26Z,3,470,jdwilkin4,freeCodeCamp,freeCodeCamp
+9c3ddf7ea90d77449dc6689076d553e0bfe3c33b,feat(curriculum): add content to algorithms review page (#71910),2026-12-11T20:14:04Z,3,155,jdwilkin4,freeCodeCamp,freeCodeCamp
+3e7bf019979c64f32c93a8934496a49748ff7bad,feat(curriculum): add max heap lab (#71913),2026-12-11T16:58:27Z,4,341,majestic-owl448,freeCodeCamp,freeCodeCamp
 711a2859af767e7c15b4ee3e09e9ad4d7f65c2c4,fix(curriculum): assign unique IDs to Python reviews and quizzes (#71…,2026-12-11T13:36:42Z,12,24,majestic-owl448,freeCodeCamp,freeCodeCamp
 540292378e8a045df6fb5f79035856625dc34e2d,fix(curriculum): update dfs and bfs lesson (#71893),2026-12-11T13:24:37Z,1,59,Dario-DC,freeCodeCamp,freeCodeCamp
 2ad0ea25f754a948e4ad365545cf80cc4a669fbe,fix(curriculum): remove type hints from discount calculator workshop …,2026-12-11T13:24:13Z,33,1407,Dario-DC,freeCodeCamp,freeCodeCamp
@@ -305,7 +318,7 @@ e7093476eb95376ec1a144ea2b4380fce54bc18e,chore(deps): update pnpm to v12.15.0 (#
 391a4ab8957faf3bcf9174e082130c67bd022482,fix(ci): drop the wrong cleanup time comment (#71442),2026-10-28T22:10:24Z,1,2,raisedadead,freeCodeCamp,freeCodeCamp
 e2201478bf39061f5b3d871fb9a1c9d857423425,fix(curriculum): correct path.dirname() output in Path Module lecture…,2026-10-28T18:23:16Z,1,3,NotAFlightRisk,freeCodeCamp,freeCodeCamp
 af02ebea245d110046ad31d9dc4e5cbc4c680c35,fix(curriculum): clarify Python basics quiz questions (#71433),2026-10-28T16:20:40Z,1,22,Pranitha06sri,freeCodeCamp,freeCodeCamp
-b8b489ee3c8a32a87edd6cc16f2622f57dd5a91f,fix(curriculum): count transfer withdrawals in budget app spend chart…,2026-10-28T13:37:03Z,1,167,rustom-yadav,freeCodeCamp,freeCodeCamp
+b8b489ee3c8a32a87edd6cc16f2622f57dd5a91f,fix(curriculum): count transfer withdrawals in budget app spend chart…,2026-10-28T13:37:03Z,1,167,vijay-yadav-code,freeCodeCamp,freeCodeCamp
 0c5ba4ad0e09d8cebbcade201c2c0c3a1968222a,fix(curriculum): tighten salary tracker tests (#71427),2026-10-28T11:37:50Z,3,9,1cbyc,freeCodeCamp,freeCodeCamp
 41fd37702e257b41fc46c6e50b3a155bb0e13aee,fix(curriculum): clarify name mangling in encapsulation lesson (#71421),2026-10-28T08:45:15Z,1,4,Supravisor,freeCodeCamp,freeCodeCamp
 65df097590ae56a43159b7991b5c11ba613aa437,fix(curriculum): correct class syntax and output examples in oop enca…,2026-10-28T08:42:44Z,2,8,Sidsmartz,freeCodeCamp,freeCodeCamp
@@ -899,7 +912,7 @@ eb03ae1e41885fb8cb650aec966870a2dadf7fbb,fix(curriculum): update section headers
 8913f703137a00865afdfd7cbe45123e017d4fc7,fix(curriculum): add section headers to how do loops work lecture (#7…,2026-09-22T07:46:19Z,1,12,laypatel13,freeCodeCamp,freeCodeCamp
 b3d1924871b67cba6445ad301975ea8659a3add8,fix(curriculum): add section headers to http request-response lesson …,2026-09-22T07:10:08Z,1,6,tem-ctrl,freeCodeCamp,freeCodeCamp
 2affef1d2a3eb7745fb78fc56f542ee5292c0910,fix(curriculum): correct comma splice in employee profile workshop (#…,2026-09-22T06:44:00Z,1,2,cidkagenou198,freeCodeCamp,freeCodeCamp
-30658b8d57715ec8e47a8089addadafab04671e1,feat(curriculum): add workshop python functions (#68279),2026-09-22T06:35:00Z,20,1246,rustom-yadav,freeCodeCamp,freeCodeCamp
+30658b8d57715ec8e47a8089addadafab04671e1,feat(curriculum): add workshop python functions (#68279),2026-09-22T06:35:00Z,20,1246,vijay-yadav-code,freeCodeCamp,freeCodeCamp
 a59c6df00a9328898884a9dea74f453203657aa1,fix(curriculum): clarify movie ticket booking hint (#70267),2026-09-22T06:33:15Z,1,4,abinash2553J,freeCodeCamp,freeCodeCamp
 a1a0e10102719abcb49f514271b4935f8e3f83d8,fix(curriculum): correct step 8 hint article and code indentation (#7…,2026-09-22T06:28:57Z,1,4,jmes2build,freeCodeCamp,freeCodeCamp
 42e6beeed4e925299b568bf7c5b2eaa663f45b5b,fix(curriculum): typo in Reduce Page Loading Times (#70241),2026-09-21T23:11:40Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
@@ -1013,12 +1026,3 @@ b782e64811a0f1d1edd118fad9b10ae4d437b16b,fix(curriculum): clarify requirements i
 7a20c1e1ce05164afa1be8b3d968a4b67ac235d9,fix(curriculum): correct Shape Manager falsy value tests (#70030),2026-09-14T09:55:59Z,1,6,Sidsmartz,freeCodeCamp,freeCodeCamp
 992210ded1cf993f87835a25a88f20cc3aebe95f,fix(curriculum): colour typo for body in Tailwind workshop (#70034),2026-09-14T09:50:39Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
 44c1550ceb2040f53f04aa3d6e955a344436323b,refactor(curriculum): replace regex for parameter count with AST help…,2026-09-14T09:31:58Z,1,4,eva-lng,freeCodeCamp,freeCodeCamp
-252354492d889d925316f689401b2bc4c92df10d,fix(curriculum): correct grammar in JS Date object lecture (#70014),2026-09-12T10:46:05Z,1,4,rasadregmi,freeCodeCamp,freeCodeCamp
-c73aeaa1396c1149aa87d40160fcc87b4e5081d1,fix(curriculum): update hint regex in step 30 of tree traversal (#70009),2026-09-12T09:01:00Z,1,2,Rishiii57,freeCodeCamp,freeCodeCamp
-d5a69b3896342ab5712cc99a0ca58182edda723a,fix(curriculum): Add section headers to common aria states lecture (#…,2026-09-12T08:56:00Z,1,12,Webmekanic,freeCodeCamp,freeCodeCamp
-a92ccb8b83ed5081612af60567a4cfd7c338d626,fix(curriculum): add backticks to lecture section headings (#69995),2026-09-12T08:48:29Z,7,26,laypatel13,freeCodeCamp,freeCodeCamp
-8df357f95cb2ad2a29c340f483b0735217fe993c,fix(curriculum): add section headers to class inheritance lecture (#6…,2026-09-12T08:42:08Z,1,8,jaykumar14921,freeCodeCamp,freeCodeCamp
-1d5715e0f9346ce7ebd029431f694d180a8e2fb9,fix(curriculum): add section headers to recursion lecture (#69926),2026-09-12T08:28:51Z,1,16,duygri,freeCodeCamp,freeCodeCamp
-074a30fd43c189ad119b2c41a354e5ba3a309a3d,fix(curriculum): accept valid answers for movie ticket booking calcul…,2026-09-12T08:15:58Z,4,39,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
-44a088e0acd15582c31660c296ef117abd798405,fix(curriculum): update test to allow 2px solid yellow (#69999),2026-09-12T07:55:22Z,1,4,zxlinw,freeCodeCamp,freeCodeCamp
-b2565781d756e4ba0bc92d3742f398999d115242,fix(e2e): restore certified user after preview test (#69996),2026-09-11T14:37:05Z,1,4,raisedadead,freeCodeCamp,freeCodeCamp
