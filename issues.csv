@@ -1,10 +1,11 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X87q-Cf9,65887,Improve solution download format to ZIP project structure,OPEN,2026-02-14T19:37:50Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,CLOSED,2026-12-09T17:19:46Z,2026-12-12T04:05:28Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABUc3lqg,70552,Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,OPEN,2026-12-08T13:32:04Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABUc3lqg,70552,Salary Tracker - Step 39: Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,CLOSED,2025-11-17T22:57:47Z,2026-12-10T15:34:06Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmuKeCQ,71926,Bug: Alumni testimonial image is not displaying,OPEN,2026-12-09T10:51:20Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,OPEN,2026-12-09T17:19:46Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm10jIw,71938,Preview stops updating after the code size warning on Run the Tests,CLOSED,2026-12-09T17:19:41Z,2026-12-09T19:19:27Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm1gamw,71936,README License Copyright: Add the Year Range?,CLOSED,2026-12-09T17:03:24Z,2026-12-09T19:11:37Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmhhJzQ,71922,"Challenge templates for video and theOdinProject types use ""# --question--"", which the parser rejects",CLOSED,2026-12-08T20:19:14Z,2026-12-08T22:48:58Z,,freeCodeCamp,freeCodeCamp
@@ -122,7 +123,7 @@ I_kwDOAbI7X88AAAABQ5r-qA,70006,Build a Flashcard Quiz App - test 9,CLOSED,2026-0
 I_kwDOAbI7X88AAAABajm9pQ,71428,Email simulator: tests reject valid solutions in steps 23–29,CLOSED,2026-10-28T10:30:19Z,2026-10-29T08:15:54Z,zicziczic,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUpxJeA,70580,Additional Quizzes/Quiz Revamp/Exam Prep,OPEN,2026-10-02T17:25:09Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaj0sQQ,71431,Python Basics Quiz: clarify built-in types and string return values,CLOSED,2026-10-28T10:45:18Z,2026-10-28T16:20:43Z,Pranitha06sri,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABYNOtnw,71083,Budget App solution excludes transfer withdrawals from spending chart,CLOSED,2026-10-19T07:07:11Z,2026-10-28T13:37:05Z,rustom-yadav,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABYNOtnw,71083,Budget App solution excludes transfer withdrawals from spending chart,CLOSED,2026-10-19T07:07:11Z,2026-10-28T13:37:05Z,vijay-yadav-code,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaiOxnA,71425,Salary Tracker: fix validation-removal tests and accept an equivalent salary comparison,CLOSED,2026-10-28T08:54:11Z,2026-10-28T11:37:53Z,1cbyc,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABakEtjA,71432,"Urgent: Bug / Test Runner Failure on ""Build a Page of Playing Cards"" Project",CLOSED,2026-10-28T11:02:47Z,2026-10-28T11:22:42Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaZVHew,71408,Encapsulation lesson presents name mangling as enforced access control,CLOSED,2026-10-27T19:38:02Z,2026-10-28T08:45:18Z,Supravisor,freeCodeCamp,freeCodeCamp
@@ -485,11 +486,10 @@ I_kwDOAbI7X88AAAABSk_upw,70283,Sync the Introduction to Python Basics superblock
 I_kwDOAbI7X88AAAABSlHGyg,70284,Remove broken Scrimba video links from Basic HTML and HTML5,CLOSED,2026-09-22T15:41:49Z,2026-09-22T20:21:55Z,abinash2553J,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSk_nTg,70282,Remove Device Loan Ledger from the JavaScript objects superblock,CLOSED,2026-09-22T15:30:40Z,2026-09-22T20:03:08Z,Supravisor,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRjL3QA,70083,Employee Profile Generator Step 5: fix comma splice,CLOSED,2026-09-16T09:30:49Z,2026-09-22T06:44:02Z,cidkagenou198,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87ea0MK,64627,Create a prototype for Python functions workshop,CLOSED,2025-12-15T17:22:08Z,2026-09-22T06:35:02Z,rustom-yadav,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X87ea0MK,64627,Create a prototype for Python functions workshop,CLOSED,2025-12-15T17:22:08Z,2026-09-22T06:35:02Z,vijay-yadav-code,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABR--3dg,70172,Movie Ticket Booking Calculator Step 16: hint typo and age range,CLOSED,2026-09-18T16:16:19Z,2026-09-22T06:33:17Z,abinash2553J,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABR--wYg,70170,Movie Ticket Booking Calculator Step 8: hint grammar and example indentation,CLOSED,2026-09-18T16:16:08Z,2026-09-22T06:28:59Z,jmes2build,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABMe6SNg,69505,Replace the REST API questions in the Introduction to Express quiz,CLOSED,2026-08-12T15:43:36Z,2026-09-21T18:26:24Z,laypatel13,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87q-Cf9,65887,Improve solution download format to ZIP project structure,OPEN,2026-02-14T19:37:50Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSRMIQA,70239,Wording for What are BDD and TDD lesson,CLOSED,2026-09-20T22:46:40Z,2026-09-21T17:54:03Z,yparshant610,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSUQzHA,70247,Crypto Module lecture uses singular wording for two methods,CLOSED,2026-09-21T07:45:08Z,2026-09-21T15:54:11Z,SabirAhmxd,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABR7yZZg,70155,Device Loan Ledger: Placed before Loops in the Curriculum,CLOSED,2026-09-18T10:28:18Z,2026-09-21T15:29:14Z,majestic-owl448,freeCodeCamp,freeCodeCamp
@@ -570,12 +570,3 @@ I_kwDOAbI7X88AAAABQySTBw,69980,"Add Section Headers to Lecture: What Is a Reposi
 I_kwDOAbI7X88AAAABRGXO-A,70031,Can't pass the 'Build JWT Protected Routes - Lesson 35',CLOSED,2026-09-13T20:09:43Z,2026-09-14T10:07:56Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQzC1uQ,69988,issues in Step 38 of Build a Shape Manager,CLOSED,2026-09-11T08:40:20Z,2026-09-14T09:56:01Z,Sidsmartz,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQyHPuA,69959,Replace regex-based test cases in Build a Range of Numbers Generator Lab,CLOSED,2026-09-11T06:43:58Z,2026-09-14T09:32:01Z,eva-lng,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQ8gLKA,70013,"Add missing ""with"" in sentence",CLOSED,2026-09-12T08:14:20Z,2026-09-12T10:46:07Z,rasadregmi,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQFztww,69918,Tree Traversal: Building a Binary Search Tree - Step 30,CLOSED,2026-09-07T12:39:42Z,2026-09-12T09:01:01Z,Rishiii57,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnC3vA,69288,Add Section Headers to Lecture: What Are Some Common ARIA States Used on Custom Control Elements?,CLOSED,2026-08-05T18:42:05Z,2026-09-12T08:56:01Z,Webmekanic,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQcjCew,69943,Add missing backticks to existing lecture section headings,CLOSED,2026-09-09T11:11:42Z,2026-09-12T08:48:30Z,laypatel13,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDNsA,69298,"Add Section Headers to Lecture: What Is Class Inheritance, and How Does It Work?",CLOSED,2026-08-05T18:42:48Z,2026-09-12T08:42:09Z,jaykumar14921,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDAAA,69292,"Add Section Headers to Lecture: What Is Recursion, and How Does It Work?",CLOSED,2026-08-05T18:42:22Z,2026-09-12T08:28:53Z,duygri,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABP0pSFQ,69897,Movie Ticket Booking Calculator tests reject valid print calls and an equivalent condition,CLOSED,2026-09-05T08:42:02Z,2026-09-12T08:15:59Z,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQ0wiOw,69993,issue with step 23 of workshop-greeting-card,CLOSED,2026-09-11T11:59:02Z,2026-09-12T07:55:24Z,zxlinw,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABP2w-bg,69902,CSRF plugin tests contain false-positives and routing bug on /signout,CLOSED,2026-09-05T15:41:04Z,2026-09-11T14:15:58Z,mariamanbar,freeCodeCamp,freeCodeCamp
