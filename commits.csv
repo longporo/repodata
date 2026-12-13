@@ -1,4 +1,6 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+1c80923ff5006e7a3612fce0345b376750db2460,fix(docker): match serve's map and woff types (#71975),2026-12-13T08:08:31Z,11,112,raisedadead,freeCodeCamp,freeCodeCamp
+702cd82b4a6ade50b67d31794eaf0d3338c14355,feat(ci): deploy the client stacks (#71972),2026-12-13T05:25:49Z,1,97,raisedadead,freeCodeCamp,freeCodeCamp
 0916ba0e7aefd329cffdbd90a541bd1c2529123e,chore(deps): update node.js to v26.14.0 (#71963),2026-12-12T13:52:57Z,2,8,renovate[bot],freeCodeCamp,freeCodeCamp
 295d0ea0b9001a80782bbce8f81232b9a74fd435,fix(ui): directly display output in output.tsx (#63817),2026-12-12T12:23:17Z,1,3,a2937,freeCodeCamp,freeCodeCamp
 9a9955fcf559523f53f8a50c22c529d8174b1673,test(e2e): verify mobile app modal behavior after reload (#71795),2026-12-12T12:19:36Z,1,43,Sembauke,freeCodeCamp,freeCodeCamp
