@@ -1,4 +1,14 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+103652aaedc37201f772902f8b9d333cdc13cf11,fix(curriculum): update DSA BFS and DFS lesson (#71984),2026-12-14T11:12:40Z,1,59,majestic-owl448,freeCodeCamp,freeCodeCamp
+d1a63fabc2210e3729d37b03cd786201a37e68be,chore(deps): update dependency js-yaml to v4.3.3 (#71983),2026-12-14T11:00:43Z,4,32,renovate[bot],freeCodeCamp,freeCodeCamp
+398041be33c3883652d2057f9fd458eabf943c59,chore(deps): update github actions (#71982),2026-12-14T10:58:29Z,10,154,renovate[bot],freeCodeCamp,freeCodeCamp
+b9977c202f4094f2726e1787326477fcae1de4f8,fix(curriculum): correct pluralization in trees lecture (#71978),2026-12-14T10:55:33Z,1,2,Kubojah-Dan,freeCodeCamp,freeCodeCamp
+d9e269c5365faec43f1a730bbc41e0dbbbac56ef,fix(curriculum): remove preposition from Football Player Card (#71979),2026-12-14T10:28:17Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
+433291167695f1fcf0afb0066ee8a092cf7a1e7c,fix(curriculum): move JS seed after HTML and CSS in registration form…,2026-12-14T10:24:16Z,1,12,Sidsmartz,freeCodeCamp,freeCodeCamp
+a47302dc6f60ed3d731df97cc8f720b515a04f71,chore(deps): update turbo monorepo to v2.11.14 (#71977),2026-12-14T01:12:12Z,3,75,renovate[bot],freeCodeCamp,freeCodeCamp
+78c56c81637d87ee3277a8322ca2688ad48d4c2e,fix(curriculum): correct punctuation and formatting in Python list le…,2026-12-14T01:11:35Z,2,4,majestic-owl448,freeCodeCamp,freeCodeCamp
+6d2e1b140f0cfbf8f15a34962cf47a113a03b5ed,fix(curriculum): correct RPG character hint grammar (#71966),2026-12-14T01:10:59Z,1,8,majestic-owl448,freeCodeCamp,freeCodeCamp
+772adc1289d66ed251df6e67b926c4a0fab82c43,fix(curriculum): clarify Python string case checks (#71964),2026-12-14T01:08:57Z,2,4,majestic-owl448,freeCodeCamp,freeCodeCamp
 1c80923ff5006e7a3612fce0345b376750db2460,fix(docker): match serve's map and woff types (#71975),2026-12-13T08:08:31Z,11,112,raisedadead,freeCodeCamp,freeCodeCamp
 702cd82b4a6ade50b67d31794eaf0d3338c14355,feat(ci): deploy the client stacks (#71972),2026-12-13T05:25:49Z,1,97,raisedadead,freeCodeCamp,freeCodeCamp
 0916ba0e7aefd329cffdbd90a541bd1c2529123e,chore(deps): update node.js to v26.14.0 (#71963),2026-12-12T13:52:57Z,2,8,renovate[bot],freeCodeCamp,freeCodeCamp
@@ -771,7 +781,7 @@ ba04abb1026c49eb39b3e47c5251df9f7fa980c9,fix(curriculum): use `const` whenever n
 e51bacde7c482deee6a993d3d8ddb58bb666cdf4,fix(curriculum): correct outdated SSL statement (#70551),2026-10-01T19:46:59Z,1,2,Lorevdh,freeCodeCamp,freeCodeCamp
 c4bbe0ce82ae2e79e864ea8d26b2b96a5a4ff4d3,fix(curriculum): clarify writeFile overwrite behavior in fs lesson (#…,2026-10-01T16:10:54Z,1,10,awss1i,freeCodeCamp,freeCodeCamp
 b7380a81a02043722547c36fbac1c944f4d3508b,fix(curriculum): comma usage and grammar in RPG character lab hints (…,2026-10-01T16:10:46Z,1,28,hussnainahmedd,freeCodeCamp,freeCodeCamp
-70293ac40cb5f9b8044c69548f5ace6564976fd0,fix(curriculum): use standard JavaScript MIME type (#70541),2026-10-01T16:03:23Z,1,2,BosenY,freeCodeCamp,freeCodeCamp
+70293ac40cb5f9b8044c69548f5ace6564976fd0,fix(curriculum): use standard JavaScript MIME type (#70541),2026-10-01T16:03:23Z,1,2,卡比,freeCodeCamp,freeCodeCamp
 694161c817165ebaf41f5e8b3bc0972c17e0e170,fix(curriculum): clarify medication tuple description (#70440),2026-10-01T14:16:49Z,2,4,aashish254,freeCodeCamp,freeCodeCamp
 bf159cfa1de901c16d89cca790b6a53f5dc2b86c,fix(curriculum): correct Python terminology in kitchen inventory trac…,2026-10-01T10:22:29Z,1,2,aryanpatil-07,freeCodeCamp,freeCodeCamp
 5d79b322d7b4ded8a4d98bee382023b2b7e55a7d,fix(curriculum): clarify 4xx and 404 response code descriptions (#70525),2026-09-30T23:36:47Z,1,4,sgk18,freeCodeCamp,freeCodeCamp
@@ -1020,11 +1030,3 @@ c4252c91203e3730e006c5016e055729b05b5915,test(e2e): isolate account settings (#7
 32978db914bad1d3244a2d3c892e29ee8907323e,fix(curriculum): add headers to javascript data types lecture (#70010),2026-09-14T13:38:33Z,1,10,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
 500a0fc5685e9dc9233a2e4347eb6fe13d73e1b5,fix(curriculum): replace regex-based test case in repeat a string lab…,2026-09-14T13:22:47Z,1,8,laypatel13,freeCodeCamp,freeCodeCamp
 e81912bfd7fb4e7815b288a130b9c5840e697a43,fix(curriculum): add section headers to dynamic arrays lecture (#70040),2026-09-14T13:19:24Z,1,8,Webmekanic,freeCodeCamp,freeCodeCamp
-54fc78cf60a2f816ca8ec0e650855462f4199297,fix(curriculum): add section headers to loop over dictionary lecture …,2026-09-14T11:50:14Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-e6d71c524ecddce843eb26150f9acb43558ab422,refactor(curriculum): add section headers common regular expression m…,2026-09-14T11:46:14Z,1,16,Aman739-code,freeCodeCamp,freeCodeCamp
-94c3ed6f268d48eac0483b39fcc819a63e357d4c,fix(curriculum): add section headers to capturing groups & backrefs (…,2026-09-14T11:45:32Z,1,10,jaykumar14921,freeCodeCamp,freeCodeCamp
-b782e64811a0f1d1edd118fad9b10ae4d437b16b,fix(curriculum): clarify requirements in symmetric difference lab (#7…,2026-09-14T11:22:22Z,1,22,Sembauke,freeCodeCamp,freeCodeCamp
-2691d8928bb130556f220c03c2fa1a3397582621,fix(curriculum): add section headers to repository creation lecture (…,2026-09-14T10:53:11Z,1,11,laypatel13,freeCodeCamp,freeCodeCamp
-7a20c1e1ce05164afa1be8b3d968a4b67ac235d9,fix(curriculum): correct Shape Manager falsy value tests (#70030),2026-09-14T09:55:59Z,1,6,Sidsmartz,freeCodeCamp,freeCodeCamp
-992210ded1cf993f87835a25a88f20cc3aebe95f,fix(curriculum): colour typo for body in Tailwind workshop (#70034),2026-09-14T09:50:39Z,1,2,Supravisor,freeCodeCamp,freeCodeCamp
-44c1550ceb2040f53f04aa3d6e955a344436323b,refactor(curriculum): replace regex for parameter count with AST help…,2026-09-14T09:31:58Z,1,4,eva-lng,freeCodeCamp,freeCodeCamp
