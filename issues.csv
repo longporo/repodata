@@ -1,6 +1,13 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
-I_kwDOAbI7X88AAAABoTL9Nw,71986,warning that wrong resource file is being loaded not visible on mobile app,OPEN,2026-12-14T11:34:24Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABomFVlw,72004,[JS v9] Searching and Sorting Review: standardize structure and clarify space complexities,OPEN,2026-12-15T05:49:44Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to-left keyboard selection,OPEN,2026-12-14T15:38:14Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABFblmlA,67944,Add keyboard shortcut hint to Check Code and Submit buttons,OPEN,2026-06-14T14:33:15Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull Request, and How Do You Create One?",CLOSED,2026-09-11T07:05:39Z,2026-09-14T15:03:10Z,JJ Otteson,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABoVjVcQ,71987,"Feature Request: Add a ""Try Again"" option when a learner fails a quiz",CLOSED,2026-12-14T13:38:36Z,2026-12-14T22:27:12Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABdCk3Ow,71606,English sentences are not translated in First Basics Questions - task 4 and 5,CLOSED,2026-11-06T13:49:11Z,2026-12-14T15:21:09Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X85nfOB9,50581,Analytics for /email-sign-up,CLOSED,2023-06-01T12:37:44Z,2026-12-14T14:41:52Z,Sembauke;raisedadead,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,CLOSED,2026-12-08T13:32:04Z,2026-12-14T10:24:19Z,Sidsmartz,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87q-Cf9,65887,Improve solution download format to ZIP project structure,OPEN,2026-02-14T19:37:50Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,CLOSED,2026-12-09T17:19:46Z,2026-12-12T04:05:28Z,,freeCodeCamp,freeCodeCamp
@@ -18,7 +25,6 @@ I_kwDOAbI7X88AAAABe9hJgQ,71692,"[JS v9] Dynamic Programming Review: add problem 
 I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdESUOA,71607,Break long closed captions into multiple lines in How to Clarify Misunderstandings,OPEN,2026-11-06T15:36:18Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbmWimA,71509,"Certification page layout is not responsive on mobile (frame, QR code, seal, long URL and exam table)",OPEN,2026-11-01T12:54:40Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86XrMuS,56267,Adding Education and Experience sections to user profile,CLOSED,2024-09-24T08:11:57Z,2026-12-05T17:02:29Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABkmP0vg,71856,Make colspan visible in the Book Catalog Table footer,CLOSED,2026-12-02T17:38:53Z,2026-12-05T17:00:05Z,jeethgame,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABibHVGA,71780,Failed challenge submissions navigate away and clear project links,OPEN,2026-11-25T13:03:02Z,,,freeCodeCamp,freeCodeCamp
@@ -82,7 +88,6 @@ I_kwDOAbI7X88AAAABdCZ1Jg,71605,Simplify definition formatting in First Question 
 I_kwDOAbI7X88AAAABdSaDZw,71612,Typo in Learn Basic Personal Information - task 35,CLOSED,2026-11-07T14:51:23Z,2026-11-10T08:26:05Z,Debomitra De,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABA4Q_Kw,67175,rdb local setup instructions don't say what to do to start a 2nd workshop,OPEN,2026-04-29T22:07:49Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87Ns2u6,62351,"Make the ""Build a Magazine"" workshop HTML more semantic and update structural hierarchy ",OPEN,2025-09-24T21:42:43Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABdCk3Ow,71606,English sentences are not translated in First Basics Questions - task 4 and 5,OPEN,2026-11-06T13:49:11Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcOWuvw,71565,Clarify standard-library module questions in the Dictionaries and Sets Quiz,CLOSED,2026-11-03T18:49:07Z,2026-11-05T12:34:04Z,Supravisor,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSb9QAw,70262,Design a Movie Review Page - Socrates fails to diagnose the issue,CLOSED,2026-09-21T20:42:13Z,2026-11-05T10:46:22Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABb1sBdA,71532,Data Structures Review contains inaccurate explanations and omits taught concepts,CLOSED,2026-11-02T13:10:00Z,2026-11-04T09:26:35Z,AnshBravo;majestic-owl448,freeCodeCamp,freeCodeCamp
@@ -136,7 +141,6 @@ I_kwDOAbI7X88AAAABaZW0hw,71409,Trees and tries lesson confuses trie search cost 
 I_kwDOAbI7X88AAAABaZN3HQ,71404,Encapsulation lecture: positive-amount validation accepts zero,CLOSED,2026-10-27T19:30:23Z,2026-10-27T20:17:16Z,Aryan Sachin,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaZLGNw,71403,Media Catalogue step 40 rejects equivalent condition and string concatenation,CLOSED,2026-10-27T19:27:15Z,2026-10-27T20:06:53Z,Sidsmartz,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABYf_zUw,71148,Correct explanations in the dynamic programming lecture,CLOSED,2026-10-20T09:15:14Z,2026-10-27T19:47:57Z,aliyasyeddd,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABFblmlA,67944,Add keyboard shortcut hint to Check Code and Submit buttons,OPEN,2026-06-14T14:33:15Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABXaVTnQ,70943,Title: Back End Development and APIs v9 certificate missing from public profile,CLOSED,2026-10-15T12:26:57Z,2026-10-27T13:52:03Z,majestic-owl448,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABZ584mg,71381,Root start script references undefined develop:server,CLOSED,2026-10-26T04:38:56Z,2026-10-27T07:19:21Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABZDoWsw,71275,Replace boilerplate introductions for two Python OOP lecture blocks,CLOSED,2026-10-22T09:14:23Z,2026-10-26T20:34:17Z,florianaltendorfer,freeCodeCamp,freeCodeCamp
@@ -372,7 +376,6 @@ I_kwDOAbI7X87P6-rG,62555,Make curriculum subject headings anchor linkable for di
 I_kwDOAbI7X88AAAABVWpd0A,70700,Build an Email Simulator - Step 45 - Unclear Validator Feedback,CLOSED,2026-10-06T12:01:25Z,2026-10-06T12:33:54Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87ZR0Ty,63988,Implement Structured JSON-LD Schema for Learn Curriculum,OPEN,2025-11-20T03:47:45Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABTVvTnA,70415,Step 12 Build a space mission roster is passing code with errors,CLOSED,2026-09-26T09:13:02Z,2026-10-06T08:43:24Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X85nfOB9,50581,Analytics for /email-sign-up,OPEN,2023-06-01T12:37:44Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABPaK1Ww,69847,'Continue Learning' Button Bug,OPEN,2026-09-02T20:46:05Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABTC7CQw,70358,A valid answer is not accepted,CLOSED,2026-09-24T18:56:26Z,2026-10-06T06:03:28Z,Rudra-RNC,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRvD13g,70114,Add images to the Explorer/Finder file management lesson,CLOSED,2026-09-17T08:53:44Z,2026-10-06T05:42:45Z,Rudra-RNC,freeCodeCamp,freeCodeCamp
@@ -416,7 +419,7 @@ I_kwDOAbI7X88AAAABTSrK6w,70412,fix(a11y): Python terminal: screen reader output 
 I_kwDOAbI7X88AAAABT5U86w,70481,"Outdated SSL protocol statement in ""What Is HTTPS and Why Is It Important?"" lesson",CLOSED,2026-09-29T11:58:08Z,2026-10-01T19:47:01Z,Lorevdh,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABTK3lEA,70390,Ambiguous phrasing in Node `fs` module second quiz question,CLOSED,2026-09-25T10:16:04Z,2026-10-01T16:10:58Z,awss1i,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT6GjSA,70482,Fix comma usage in RPG character lab hints,CLOSED,2026-09-29T13:00:16Z,2026-10-01T16:10:48Z,hussnainahmedd,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABT5EdbA,70480,Deprecated Content-Type specified for JavaScript in a lesson,CLOSED,2026-09-29T11:35:47Z,2026-10-01T16:03:25Z,新语,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABT5EdbA,70480,Deprecated Content-Type specified for JavaScript in a lesson,CLOSED,2026-09-29T11:35:47Z,2026-10-01T16:03:25Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUaiaQg,70548,basic HTML quiz being unfair,CLOSED,2026-10-01T15:45:40Z,2026-10-01T15:50:32Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT4L2FQ,70475,Correct Python terminology in Kitchen Inventory Tracker Step 2,CLOSED,2026-09-29T10:18:48Z,2026-10-01T10:22:31Z,aryanpatil-07,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUFO3Iw,70511,Clarification needed on 404 response code description in HTTP response codes lesson,CLOSED,2026-09-30T07:18:10Z,2026-09-30T23:36:49Z,sgk18,freeCodeCamp,freeCodeCamp
@@ -551,15 +554,3 @@ I_kwDOAbI7X88AAAABRemrGw,70074,First-person plural subject pronoun in difference
 I_kwDOAbI7X88AAAABQh1v8g,69945,Clarify Step 1 print instructions in Employee Profile Generator,CLOSED,2026-09-09T20:06:00Z,2026-09-16T06:55:29Z,jithendrabathala,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQySFNw,69975,Add Section Headers to Lecture: How Do You Push a Local Repository to GitHub?,CLOSED,2026-09-11T07:05:53Z,2026-09-16T06:51:40Z,Webmekanic,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRNdH9A,70048,Correct descriptions and formatting in the Python string methods lesson,CLOSED,2026-09-14T13:25:46Z,2026-09-16T06:49:05Z,JayKanara,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRNdD8g,70047,Correct punctuation and code formatting in the Python string slicing lesson,CLOSED,2026-09-14T13:25:41Z,2026-09-15T09:32:07Z,tem-ctrl,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyHSOw,69960,Replace regex-based test cases in Implement a Sorted Index Finder Lab,CLOSED,2026-09-11T06:44:03Z,2026-09-15T09:29:56Z,d4-dhiraj,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRLUpgA,70035,Report Card Printer: Fix punctuation in Step 5,CLOSED,2026-09-14T09:36:47Z,2026-09-15T00:17:23Z,pinreddysu,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRNc_wg,70046,Correct the error example and wording in the Python string concatenation lesson,CLOSED,2026-09-14T13:25:35Z,2026-09-15T00:09:51Z,huyenltnguyen;oforiwaasam,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABDokr4g,67636,rdb workshop unexplained test script failure,OPEN,2026-05-28T08:15:21Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyHMkw,69958,Replace regex-based test cases in Build a Voting System Lab,CLOSED,2026-09-11T06:43:53Z,2026-09-14T18:27:28Z,neetcodeprogress-lang,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyScJQ,69984,"Add Section Headers to Lecture: What Is the Value of Using a CSS Preprocessor, and What Are Some Disadvantages?",CLOSED,2026-09-11T07:06:33Z,2026-09-14T17:11:54Z,AliaOudjana,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQySNsA,69978,Add Section Headers to Lecture: How Do Priority Queues and Heaps Work?,CLOSED,2026-09-11T07:06:06Z,2026-09-14T17:11:51Z,Webmekanic,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull Request, and How Do You Create One?",CLOSED,2026-09-11T07:05:39Z,2026-09-14T15:03:10Z,jjotteson2,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLnDm2A,69310,"Add Section Headers to Lecture: What Is a Data Type, and What Are the Different Data Types in JavaScript?",CLOSED,2026-08-05T18:43:34Z,2026-09-14T13:38:35Z,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyHYEw,69962,Replace regex-based test cases in Build a String Repeating Function Lab,CLOSED,2026-09-11T06:44:14Z,2026-09-14T13:22:49Z,laypatel13,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQySe6Q,69985,Add Section Headers to Lecture: How Do Dynamic Arrays Differ From Static Arrays?,CLOSED,2026-09-11T07:06:38Z,2026-09-14T13:19:27Z,Webmekanic,freeCodeCamp,freeCodeCamp
