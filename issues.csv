@@ -1,7 +1,8 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
-I_kwDOAbI7X88AAAABomFVlw,72004,[JS v9] Searching and Sorting Review: standardize structure and clarify space complexities,OPEN,2026-12-15T05:49:44Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closing tags in the editor,OPEN,2026-09-13T02:14:19Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to-left keyboard selection,OPEN,2026-12-14T15:38:14Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABomFVlw,72004,[JS v9] Searching and Sorting Review: standardize structure and clarify space complexities,OPEN,2026-12-15T05:49:44Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABFblmlA,67944,Add keyboard shortcut hint to Check Code and Submit buttons,OPEN,2026-06-14T14:33:15Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull Request, and How Do You Create One?",CLOSED,2026-09-11T07:05:39Z,2026-09-14T15:03:10Z,JJ Otteson,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABoVjVcQ,71987,"Feature Request: Add a ""Try Again"" option when a learner fails a quiz",CLOSED,2026-12-14T13:38:36Z,2026-12-14T22:27:12Z,,freeCodeCamp,freeCodeCamp
@@ -41,7 +42,6 @@ I_kwDOAbI7X88AAAABbbzq7A,71494,Digital Pet Game lab: PetMood enum and Record tes
 I_kwDOAbI7X88AAAABjlTdCg,71822,Deprecated Power Mode extension recommended in Relational Databases curriculum,CLOSED,2026-11-29T19:08:10Z,2026-12-02T15:27:33Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjhIWog,71820,"Logical AND lecture: the 'hello' example says both operands are true, but 'hello' is not true",CLOSED,2026-11-29T12:08:32Z,2026-12-01T14:52:37Z,lolheheidk,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABe9Z8rw,71691,"[JS v9] Data Structures Review: clarify Big O bounds, sorting cases, and auxiliary space",CLOSED,2026-11-13T13:50:54Z,2026-12-01T14:36:02Z,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closing tags in the editor,OPEN,2026-09-13T02:14:19Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABGpWcdA,68228,add Number.isInteger to module review,CLOSED,2026-06-25T05:38:29Z,2026-11-30T21:08:08Z,EulenisT;Sembauke,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABF0oOmg,68028,Don't render same title twice in page title,CLOSED,2026-06-17T17:44:53Z,2026-11-30T20:54:26Z,NikolaKrtinic,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABZ1SJVA,71379,Campfire Mode Spontaneously Turning Off and Changing Volume,CLOSED,2026-10-25T19:48:59Z,2026-11-30T14:59:26Z,,freeCodeCamp,freeCodeCamp
@@ -547,10 +547,3 @@ I_kwDOAbI7X88AAAABRniMLw,70100,Add the Artifact Provenance Auditor workshop to I
 I_kwDOAbI7X88AAAABRnjEww,70103,Resolve repeated module and block names in Full-Stack Open structure,CLOSED,2026-09-16T16:39:07Z,2026-09-16T16:43:51Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQySQaA,69979,"Add Section Headers to Lecture: What Are Merge Conflicts, and How Can You Resolve Them?",CLOSED,2026-09-11T07:06:11Z,2026-09-16T15:21:59Z,Webmekanic,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRjJlgw,70082,Employee Profile Generator step 17 rejects a combined print call,CLOSED,2026-09-16T09:26:58Z,2026-09-16T15:18:49Z,Daniel,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87aPE14,64121,Workshop – Artifact Provenance Auditor,CLOSED,2025-11-25T03:44:42Z,2026-09-16T10:48:04Z,farchettiensis,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABIYmgqQ,68709,Replace regex-based test cases in Merge Sort Workshop,CLOSED,2026-07-10T18:24:58Z,2026-09-16T08:04:58Z,TEE0207,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABIYmeLg,68705,Replace regex-based test cases in Fruit Search App Workshop,CLOSED,2026-07-10T18:24:53Z,2026-09-16T08:00:38Z,Sembauke,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRemrGw,70074,First-person plural subject pronoun in difference between real and perceived performance lesson,CLOSED,2026-09-15T22:12:16Z,2026-09-16T06:47:36Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQh1v8g,69945,Clarify Step 1 print instructions in Employee Profile Generator,CLOSED,2026-09-09T20:06:00Z,2026-09-16T06:55:29Z,jithendrabathala,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQySFNw,69975,Add Section Headers to Lecture: How Do You Push a Local Repository to GitHub?,CLOSED,2026-09-11T07:05:53Z,2026-09-16T06:51:40Z,Webmekanic,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRNdH9A,70048,Correct descriptions and formatting in the Python string methods lesson,CLOSED,2026-09-14T13:25:46Z,2026-09-16T06:49:05Z,JayKanara,freeCodeCamp,freeCodeCamp
