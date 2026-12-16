@@ -1,4 +1,16 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+90f1e8aa302bbb7fcaa7fe33dcca5b4497ddeb84,feat(curriculum): add nonlinear dsa quiz (#71981),2026-12-16T09:14:24Z,3,910,jdwilkin4,freeCodeCamp,freeCodeCamp
+59fa222548466fc9a05b7ccbbdc35cd3cf5b41cd,fix(curriculum): complete dictionaries and sets review coverage (#72020),2026-12-16T08:48:32Z,2,76,majestic-owl448,freeCodeCamp,freeCodeCamp
+e1c461a5605a9c3133ba3406b8e4c4924253ef25,fix(deps): update babel monorepo to v7.29.18 (#72030),2026-12-16T05:45:12Z,3,24,renovate[bot],freeCodeCamp,freeCodeCamp
+cc0246e6e0be8070ce78d9e1a4a76c053d8d053e,fix(api): require verified email at sign-in,2026-12-16T05:41:06Z,7,263,raisedadead,freeCodeCamp,freeCodeCamp
+aabeae4ea145183a22fc72dd4786402eeed52b3f,feat(curriculum): new front end cert (#72003),2026-12-16T04:47:50Z,10,3272,moT01,freeCodeCamp,freeCodeCamp
+e43d840534dd653f98175a5df77afa330ab68aa1,fix(curriculum): use second person in nested copying lesson (#72022),2026-12-15T19:27:47Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
+9d9410f21e0980631064cc1ca3139a678a02e1e8,fix(curriculum): clarify Python raise lesson title and question (#72024),2026-12-15T19:27:17Z,2,6,majestic-owl448,freeCodeCamp,freeCodeCamp
+4cb910ccb56375ccad874778933793f9872e2061,fix(curriculum): correct medical data validator wording (#72023),2026-12-15T19:26:33Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
+87f34d95b531cbd9c01e6c20fd5f0a2aac9d90c2,fix(curriculum): correct error handling quiz distractor and formattin…,2026-12-15T19:25:47Z,1,6,majestic-owl448,freeCodeCamp,freeCodeCamp
+3b4e71c1ef535ed4a3a637c70fc0108290c39085,fix(curriculum): correct classes and objects lesson formatting (#72026),2026-12-15T19:25:02Z,2,78,majestic-owl448,freeCodeCamp,freeCodeCamp
+f3086b35bf96c61e7a133c9b29a9a66e602cf58f,fix(curriculum): correct email simulator description formatting (#72027),2026-12-15T19:24:02Z,2,4,majestic-owl448,freeCodeCamp,freeCodeCamp
+1d9264f23d747706f62091d12b98bc6418829298,feat(curriculum): add additional materials section to python fundamen…,2026-12-15T19:22:32Z,2,29,jdwilkin4,freeCodeCamp,freeCodeCamp
 9f486035de755ebe99327ca6033f3a8b36b355a9,fix(curriculum): correct set union quiz distractor (#72021),2026-12-15T13:30:12Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
 190ec689da79229f7a99660e8f320ad7a3c68259,fix(curriculum): correct Python sets lecture wording (#72019),2026-12-15T12:45:41Z,1,6,majestic-owl448,freeCodeCamp,freeCodeCamp
 a05f0c00c9deb4350520c1091f2233a079fa86b7,fix(curriculum): explain memo cache lifetime (#71900),2026-12-15T12:39:22Z,5,619,majestic-owl448,freeCodeCamp,freeCodeCamp
@@ -1030,10 +1042,3 @@ e1e4faa2b9960df593056d57b56c8238a4979cb6,fix(curriculum): add Artifact Provenanc
 ad0bd29beb67863afd6cba2f38e98ec786a40f84,fix(curriculum): add section headers to merge conflicts lecture (#70090),2026-09-16T15:21:57Z,1,10,Webmekanic,freeCodeCamp,freeCodeCamp
 35acb90d871fd6c5f6c69dcb2a442aeb30814d56,fix(curriculum): accept combined print call in employee profile gener…,2026-09-16T15:18:47Z,1,4,BaconMan1168,freeCodeCamp,freeCodeCamp
 4d287e5089355b29174199fc77ded2b589af53cd,test(e2e): isolate exam result submissions (#70072),2026-09-16T13:16:30Z,2,27,Sembauke,freeCodeCamp,freeCodeCamp
-e711197afb714cd9aa4932223f6d161f39e06d49,feat(curriculum): add Artifact Provenance Auditor workshop (#68860),2026-09-16T10:48:02Z,23,2203,farchettiensis,freeCodeCamp,freeCodeCamp
-aa18e67c82beff0cccb7aeaf4ca6a9e2d4029078,fix(curriculum): Replace regex-based test cases in Merge Sort Worksho…,2026-09-16T08:04:56Z,6,123,TEE0207,freeCodeCamp,freeCodeCamp
-7582a62e360af40ffd5961b9a0b62d5bbdebb928,fix(curriculum): replace regex test cases in Fruit Search App Worksho…,2026-09-16T08:00:36Z,20,212,Sembauke,freeCodeCamp,freeCodeCamp
-9805503fbf2913be213aa3558976867fa95b8b7e,test(e2e): isolate daily challenge progress (#70073),2026-09-16T07:42:19Z,1,11,Sembauke,freeCodeCamp,freeCodeCamp
-3889bf88d6b78902c96d2049e48a53c43684db52,fix(curriculum): update step 1 tests in employee profile generator wo…,2026-09-16T06:55:27Z,1,4,jithendrabathala,freeCodeCamp,freeCodeCamp
-7c415a71ca6c7721247357565448e5d068b4e13a,fix(curriculum): Add section headers to push local repository lecture…,2026-09-16T06:51:38Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-18596f2b3be643a7b693444cd9e0830f406565d5,fix(curriculum): correct string method descriptions and feedback spac…,2026-09-16T06:49:03Z,1,14,JayKanara,freeCodeCamp,freeCodeCamp
