@@ -1,10 +1,12 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
-I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closing tags in the editor,OPEN,2026-09-13T02:14:19Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABba4fpg,71486,Learning Flow and Certification Project Difficulty - Budget App & Polygon Calculator,OPEN,2026-10-31T13:02:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closing tags in the editor,OPEN,2026-09-13T02:14:19Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to-left keyboard selection,OPEN,2026-12-14T15:38:14Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABomFVlw,72004,[JS v9] Searching and Sorting Review: standardize structure and clarify space complexities,OPEN,2026-12-15T05:49:44Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABFblmlA,67944,Add keyboard shortcut hint to Check Code and Submit buttons,OPEN,2026-06-14T14:33:15Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull Request, and How Do You Create One?",CLOSED,2026-09-11T07:05:39Z,2026-09-14T15:03:10Z,JJ Otteson,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull Request, and How Do You Create One?",CLOSED,2026-09-11T07:05:39Z,2026-09-14T15:03:10Z,jjotteson3,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABoVjVcQ,71987,"Feature Request: Add a ""Try Again"" option when a learner fails a quiz",CLOSED,2026-12-14T13:38:36Z,2026-12-14T22:27:12Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdCk3Ow,71606,English sentences are not translated in First Basics Questions - task 4 and 5,CLOSED,2026-11-06T13:49:11Z,2026-12-14T15:21:09Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X85nfOB9,50581,Analytics for /email-sign-up,CLOSED,2023-06-01T12:37:44Z,2026-12-14T14:41:52Z,Sembauke;raisedadead,freeCodeCamp,freeCodeCamp
@@ -19,7 +21,6 @@ I_kwDOAbI7X88AAAABm10jIw,71938,Preview stops updating after the code size warnin
 I_kwDOAbI7X88AAAABm1gamw,71936,README License Copyright: Add the Year Range?,CLOSED,2026-12-09T17:03:24Z,2026-12-09T19:11:37Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmhhJzQ,71922,"Challenge templates for video and theOdinProject types use ""# --question--"", which the parser rejects",CLOSED,2026-12-08T20:19:14Z,2026-12-08T22:48:58Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaTjbfA,71399,Table on certification page doesn't look good.,CLOSED,2026-10-27T13:38:03Z,2026-12-08T14:57:23Z,JoshuaCaba,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,CLOSED,2026-11-05T09:19:37Z,2026-12-08T10:00:30Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaTpBaA,71400,Table on certification page for exams doesn't show a solution.,CLOSED,2026-10-27T13:43:32Z,2026-12-08T09:58:14Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABe9hJgQ,71692,"[JS v9] Dynamic Programming Review: add problem setup, recurrence complexity, and coin change algorithm",CLOSED,2026-11-13T13:57:29Z,2026-12-08T09:52:22Z,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
@@ -62,7 +63,6 @@ I_kwDOAbI7X88AAAABMAUtUg,69446,Clarify lack of support on archived course pages,
 I_kwDOAbI7X88AAAABTYxe7Q,70425,Bad German translations,CLOSED,2026-09-26T17:44:36Z,2026-11-24T09:22:20Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87X6o3A,63813,Workshop/Lab for exploring console?,CLOSED,2025-11-13T19:13:51Z,2026-11-23T23:09:32Z,Psst02;Sembauke;majestic-owl448,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABhkD-Dw,71761,Size mismatch between lecture headings,CLOSED,2026-11-22T20:27:22Z,2026-11-22T23:38:20Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABhILPKw,71751,Typo in block identifier: en-a2-quiz-giving-adivice-and-suggestions (adivice -> advice),CLOSED,2026-11-20T19:21:05Z,2026-11-20T22:20:46Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABfCQoMw,71698,fix(curriculum): clarify wording and fix grammar in Multi-Paragraph Quotes lesson,CLOSED,2026-11-13T18:39:57Z,2026-11-20T09:14:48Z,guru-bharadwaj20,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABULOOZA,70526,PR path-labeler can remove labels added by concurrent workflows,OPEN,2026-09-30T15:26:56Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86UO0yN,55941,Ambient camping sounds in freecodecamp website,CLOSED,2024-08-26T13:43:51Z,2026-11-19T14:26:47Z,,freeCodeCamp,freeCodeCamp
@@ -83,7 +83,6 @@ I_kwDOAbI7X88AAAABdveArA,71636,Fix typo and unicode en-dash in create-this-chall
 I_kwDOAbI7X88AAAABNRwnUw,69604,"Certification Project: Build a Digital Pet Game - Test #6 not allowing ""onChange"" handler for pet name",CLOSED,2026-08-18T20:28:00Z,2026-11-10T15:50:05Z,majestic-owl448,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABK_NtUQ,69158,"Digital Pet Game - Step for says form shouldn't be ""Visible"" but test looks at existence",CLOSED,2026-07-31T18:29:20Z,2026-11-10T15:50:05Z,majestic-owl448,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdh63mA,71624,Missing assertions to legacy Cafe Menu block tests,CLOSED,2026-11-08T22:59:58Z,2026-11-10T08:53:31Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABba4fpg,71486,Learning Flow and Certification Project Difficulty - Budget App & Polygon Calculator,OPEN,2026-10-31T13:02:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdCZ1Jg,71605,Simplify definition formatting in First Question Basics - task 4 and 5,CLOSED,2026-11-06T13:37:12Z,2026-11-10T08:26:50Z,dukee1,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdSaDZw,71612,Typo in Learn Basic Personal Information - task 35,CLOSED,2026-11-07T14:51:23Z,2026-11-10T08:26:05Z,Debomitra De,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABA4Q_Kw,67175,rdb local setup instructions don't say what to do to start a 2nd workshop,OPEN,2026-04-29T22:07:49Z,,,freeCodeCamp,freeCodeCamp
@@ -544,6 +543,3 @@ I_kwDOAbI7X88AAAABQyHi5g,69966,Replace regex-based test cases in Debug a Random 
 I_kwDOAbI7X88AAAABRnjABA,70101,Correct A1 Professional Chinese intro ordering and remove unused module intros,CLOSED,2026-09-16T16:39:01Z,2026-09-17T09:12:30Z,Daniel,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRnjCxA,70102,Correct A1 Professional Spanish intro ordering and remove unused module intros,CLOSED,2026-09-16T16:39:04Z,2026-09-17T09:06:30Z,Daniel,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRniMLw,70100,Add the Artifact Provenance Auditor workshop to Introduction to Objects in JavaScript,CLOSED,2026-09-16T16:37:42Z,2026-09-17T08:53:19Z,Supravisor;huyenltnguyen,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRnjEww,70103,Resolve repeated module and block names in Full-Stack Open structure,CLOSED,2026-09-16T16:39:07Z,2026-09-16T16:43:51Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQySQaA,69979,"Add Section Headers to Lecture: What Are Merge Conflicts, and How Can You Resolve Them?",CLOSED,2026-09-11T07:06:11Z,2026-09-16T15:21:59Z,Webmekanic,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRjJlgw,70082,Employee Profile Generator step 17 rejects a combined print call,CLOSED,2026-09-16T09:26:58Z,2026-09-16T15:18:49Z,Daniel,freeCodeCamp,freeCodeCamp
