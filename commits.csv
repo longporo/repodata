@@ -1,4 +1,27 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+cee00fc72e555e3202994cd80999c0a65d1d9287,fix(docker): keep SHOW_UPCOMING_CHANGES at runtime (#72050),2026-12-17T04:24:57Z,1,4,raisedadead,freeCodeCamp,freeCodeCamp
+686623949041e468755da27a119a9bf2e3161cdd,chore(client): drop unused serve-ci and serve (#72049),2026-12-17T04:24:20Z,3,270,raisedadead,freeCodeCamp,freeCodeCamp
+a012e0073d404d8ed510e2ef2e18034a9fff3129,feat(client/api): remove honesty policy (#71962),2026-12-16T21:14:42Z,30,442,moT01,freeCodeCamp,freeCodeCamp
+a6feac93323fa1794c241dcdfcaa9bce90b33739,fix(curriculum): correct grammar and inline code formatting in graph …,2026-12-16T19:14:23Z,4,24,majestic-owl448,freeCodeCamp,freeCodeCamp
+e74d6145f4e21d964579e10fdfe80208c081091e,test(e2e): verify block reset persistence (#71985),2026-12-16T18:57:23Z,1,75,Sembauke,freeCodeCamp,freeCodeCamp
+f358f3de0b69b3336e5c1ba3cae6f97e50e55a19,test(e2e): organize learning tests into user journeys (#72012),2026-12-16T18:48:03Z,14,813,Sembauke,freeCodeCamp,freeCodeCamp
+6c27486ae52e117553d41030884224cbc561b02c,chore: update challenge-editor submodule (#72040),2026-12-16T18:47:16Z,1,2,majestic-owl448,freeCodeCamp,freeCodeCamp
+80309ef4bea3f81acb36f8cc075a40530007dee9,fix(ci): gate client deploys after an ungated build (#72043),2026-12-16T17:58:18Z,3,328,raisedadead,freeCodeCamp,freeCodeCamp
+27674ee824977cdfea47b896fe87dc1e19d8d1e6,fix(gha): report deploy hook outcomes per service (#72042),2026-12-16T17:08:04Z,2,64,raisedadead,freeCodeCamp,freeCodeCamp
+52fce57dc645384d069f0c130b9769c37c496abc,fix(curriculum): correct grammar in maps and sets lecture (#72039),2026-12-16T16:13:36Z,1,12,majestic-owl448,freeCodeCamp,freeCodeCamp
+f06466b3bc2646b166229c7b50b7409d7a571ca1,fix(curriculum): correct backtracking lecture wording (#72038),2026-12-16T16:13:16Z,1,8,majestic-owl448,freeCodeCamp,freeCodeCamp
+19d376fdfaecae61cbaeea5916bf3e94d58d1afc,feat(curriculum): update DSA exam page to include extra resources sec…,2026-12-16T16:00:13Z,1,16,jdwilkin4,freeCodeCamp,freeCodeCamp
+0f767897d2928d8bd5ae9111597ff668fdda84e3,feat(curriculum): add extra resources list to frontend libraries exam…,2026-12-16T15:59:26Z,1,18,jdwilkin4,freeCodeCamp,freeCodeCamp
+d84c0338d493319b2625fe2b7c5d5826020ecbb8,feat(curriculum): add extra resources content to backend exam page (#…,2026-12-16T15:58:57Z,1,19,jdwilkin4,freeCodeCamp,freeCodeCamp
+f2cb51342bf8f539921b61d54ea4b87e70baa404,feat(curriculum): add extra resources section to relational db exam p…,2026-12-16T15:58:36Z,1,20,jdwilkin4,freeCodeCamp,freeCodeCamp
+735043f60082c12cab517b79164311db8fd74cdb,feat(curriculum): create non linear dsa review page (#71974),2026-12-16T15:58:09Z,3,320,jdwilkin4,freeCodeCamp,freeCodeCamp
+fc4e5f778cbc6d1bfa4d319c211f7d88150e65ff,fix(client): show an error when account deletion or progress reset fa…,2026-12-16T15:14:56Z,6,180,huyenltnguyen,freeCodeCamp,freeCodeCamp
+77a059ffc68626d501f1f863bb86df9967882ba2,feat(gha): deploy api and clients through the hook (#72037),2026-12-16T14:24:12Z,3,434,raisedadead,freeCodeCamp,freeCodeCamp
+388b3e96ce8c0d50e7bd2f761b34d80cd3f352ce,fix(curriculum): clarify Python encapsulation and decorators (#72032),2026-12-16T13:59:57Z,2,4,majestic-owl448,freeCodeCamp,freeCodeCamp
+d661c7bf5335a0c66dd2c038444fe69b9c2366cf,fix(curriculum): clarify linked lists and queues (#72036),2026-12-16T13:57:44Z,2,12,majestic-owl448,freeCodeCamp,freeCodeCamp
+3d4d0ccc77c6e00b994cf9c180ac5b4d5d43b857,fix(curriculum): clarify inheritance and name mangling lessons (#72033),2026-12-16T13:57:01Z,2,27,majestic-owl448,freeCodeCamp,freeCodeCamp
+2b1d16e3081252a998ef902c9c52bdeb9631f0ab,fix(curriculum): clarify Big O lecture wording and punctuation (#72035),2026-12-16T12:20:13Z,1,12,majestic-owl448,freeCodeCamp,freeCodeCamp
+98e4fbe87efda58fe8068aebc0990cb9f9e46882,fix(curriculum): correct abstraction lesson formatting (#72034),2026-12-16T12:01:16Z,1,46,majestic-owl448,freeCodeCamp,freeCodeCamp
 90f1e8aa302bbb7fcaa7fe33dcca5b4497ddeb84,feat(curriculum): add nonlinear dsa quiz (#71981),2026-12-16T09:14:24Z,3,910,jdwilkin4,freeCodeCamp,freeCodeCamp
 59fa222548466fc9a05b7ccbbdc35cd3cf5b41cd,fix(curriculum): complete dictionaries and sets review coverage (#72020),2026-12-16T08:48:32Z,2,76,majestic-owl448,freeCodeCamp,freeCodeCamp
 e1c461a5605a9c3133ba3406b8e4c4924253ef25,fix(deps): update babel monorepo to v7.29.18 (#72030),2026-12-16T05:45:12Z,3,24,renovate[bot],freeCodeCamp,freeCodeCamp
@@ -1039,6 +1062,3 @@ bb786d290f24c720bba1aa14de1174888993c141,fix(curriculum): correct A1 Professiona
 dbe809859e2a1c4a045c48e67e348b80c194334b,fix(curriculum): correct A1 Professional Spanish intro ordering (#70108),2026-09-17T09:06:28Z,1,106,BaconMan1168,freeCodeCamp,freeCodeCamp
 e1e4faa2b9960df593056d57b56c8238a4979cb6,fix(curriculum): add Artifact Provenance Auditor workshop (#70105),2026-09-17T08:53:17Z,2,7,Supravisor,freeCodeCamp,freeCodeCamp
 55b30f95db6dca600540075bc8d96273fc4592df,fix: align scientific Python intro block order (#70104),2026-09-17T08:50:34Z,1,72,majestic-owl448,freeCodeCamp,freeCodeCamp
-ad0bd29beb67863afd6cba2f38e98ec786a40f84,fix(curriculum): add section headers to merge conflicts lecture (#70090),2026-09-16T15:21:57Z,1,10,Webmekanic,freeCodeCamp,freeCodeCamp
-35acb90d871fd6c5f6c69dcb2a442aeb30814d56,fix(curriculum): accept combined print call in employee profile gener…,2026-09-16T15:18:47Z,1,4,BaconMan1168,freeCodeCamp,freeCodeCamp
-4d287e5089355b29174199fc77ded2b589af53cd,test(e2e): isolate exam result submissions (#70072),2026-09-16T13:16:30Z,2,27,Sembauke,freeCodeCamp,freeCodeCamp
