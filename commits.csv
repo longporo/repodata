@@ -1,4 +1,12 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+757aff2170e31516d5b4d75634b735a7bb64c45f,feat(curriculum): add Python recursion review (#71954),2026-12-18T02:17:32Z,3,200,majestic-owl448,freeCodeCamp,freeCodeCamp
+6e2baa6de967e7315f30fbfcec8a38062dd36c81,feat(curriculum): update new frontend exam page (#72045),2026-12-17T19:02:08Z,1,23,jdwilkin4,freeCodeCamp,freeCodeCamp
+4ece727b522f7adfc49f2bbca7f350f84512d3c1,fix(client): lint and duplicate sb title (#72059),2026-12-17T17:39:20Z,2,3,moT01,freeCodeCamp,freeCodeCamp
+d0bb774673f20ad51e58891faa22b97488609bb4,feat(client): save timestamp with local storage save + load newest co…,2026-12-17T16:50:09Z,2,115,moT01,freeCodeCamp,freeCodeCamp
+2d8b8038143e5c92efe46582fbc04bfdd866b60e,feat(curriculum): change challenge type for rbd + backend cert projec…,2026-12-17T16:49:29Z,16,70,moT01,freeCodeCamp,freeCodeCamp
+449f423a64ae1864cf3d68239e0a1dbc472bd079,feat(curriculum/client): turn cert projects into regular labs (#71945),2026-12-17T16:12:43Z,75,3901,moT01,freeCodeCamp,freeCodeCamp
+2572d0593fd9abf79fce933f1459e0a88cb3185b,test(api): drop set-cookie casts in cookie-update (#72052),2026-12-17T08:23:44Z,1,4,raisedadead,freeCodeCamp,freeCodeCamp
+ddc2d263c06bee037987aabeb9148766f87bc942,"chore: drop unread env names from sample, turbo (#72054)",2026-12-17T08:22:56Z,2,10,raisedadead,freeCodeCamp,freeCodeCamp
 cee00fc72e555e3202994cd80999c0a65d1d9287,fix(docker): keep SHOW_UPCOMING_CHANGES at runtime (#72050),2026-12-17T04:24:57Z,1,4,raisedadead,freeCodeCamp,freeCodeCamp
 686623949041e468755da27a119a9bf2e3161cdd,chore(client): drop unused serve-ci and serve (#72049),2026-12-17T04:24:20Z,3,270,raisedadead,freeCodeCamp,freeCodeCamp
 a012e0073d404d8ed510e2ef2e18034a9fff3129,feat(client/api): remove honesty policy (#71962),2026-12-16T21:14:42Z,30,442,moT01,freeCodeCamp,freeCodeCamp
@@ -1040,25 +1048,3 @@ fb43ef8f63e1ca5764632247a000cc62af0d4682,fix(curriculum): add section headers to
 9aaba6a069baa70644ba94957eb23c4600d1e601,fix(curriculum): clarify semantic HTML lecture intros (#70154),2026-09-18T12:00:43Z,1,8,raahu1l,freeCodeCamp,freeCodeCamp
 842561d5068acd7eb76a6ce6f48715ffc0a527a9,fix(curriculum): correct closing phrase in CSS intro (#70149),2026-09-18T11:56:01Z,1,4,Ankush-Garg887,freeCodeCamp,freeCodeCamp
 c5922fb4055bc0f6fca95ba2dc74128390b1942d,fix(curriculum): add missing comma in employee profile generator step…,2026-09-18T11:50:13Z,1,2,ssprasad-23,freeCodeCamp,freeCodeCamp
-7c89ecc3830d5b1cc127a95a4273fd8544143eab,test(e2e): wait for settings sidebar navigation (#70129),2026-09-17T20:01:00Z,1,21,Sembauke,freeCodeCamp,freeCodeCamp
-89dc4d20c438227d828b69ef06e65b79f6743ab5,fix(curriculum): Add section headers to sql normalization lecture (#7…,2026-09-17T19:19:57Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-5d05d28c972142804be85511ea6025b529d09b02,fix(curriculum): Add section headers to gitignore lecture (#70126),2026-09-17T19:13:20Z,1,16,Webmekanic,freeCodeCamp,freeCodeCamp
-8a95977e99be1aa099a79462465b5e7862518884,fix(curriculum): added headers in express lecture (#70142),2026-09-17T19:10:30Z,1,9,tem-ctrl,freeCodeCamp,freeCodeCamp
-08cfb547db39a4c7405b1e5da5f6f0d487c20826,fix(curriculum): added section headers on booleans lesson (#70135),2026-09-17T15:33:04Z,1,10,tem-ctrl,freeCodeCamp,freeCodeCamp
-f4ea8796c28dc417f8d4d43bace335ede27cd520,fix(curriculum): correct SPA intro grammar (#70140),2026-09-17T15:16:46Z,1,2,tan-nguyen-git,freeCodeCamp,freeCodeCamp
-8ce67c06f073e483824e59a0462edefd85d8026f,feat: add algorithms and data structures superblock (#69873),2026-09-17T15:10:38Z,9,322,majestic-owl448,freeCodeCamp,freeCodeCamp
-17a9d74d24af342d4a855af8edc7768dc677d78f,fix(curriculum): Add section headers to big o lecture (#70131),2026-09-17T15:08:42Z,1,14,tracemycodes,freeCodeCamp,freeCodeCamp
-ca2219e74883905616d24b8c696d0615ba7c6327,fix(curriculum): Add section headers to code review process lecture (…,2026-09-17T15:05:38Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-fe428f0b613c1bea53d8903615e0e33cc3d57010,fix(curriculum): replace regex-based test case in confirm the ending …,2026-09-17T15:03:26Z,1,11,laypatel13,freeCodeCamp,freeCodeCamp
-87dbf71f6ec866e64dff95e9fdb6872c67c3ffbd,fix(curriculum): add section headers to explorer and finder lecture (…,2026-09-17T15:00:23Z,1,20,Webmekanic,freeCodeCamp,freeCodeCamp
-73f16fa1e091969c41c39d7ff27b48eb09e89bba,fix(client): clarify the code editor intro (#70137),2026-09-17T14:56:31Z,1,2,sisodiaumang,freeCodeCamp,freeCodeCamp
-72e12f9581a5f1fff9dae64061e3167b2979615a,fix(curriculum): add section headers to problem-solving lecture (#70134),2026-09-17T14:52:13Z,1,12,TEE0207,freeCodeCamp,freeCodeCamp
-2650ef6135747062f240bdb5ae9a752e1433a45f,"fix(curriculum): add section headers to maps, hash maps, and sets lec…",2026-09-17T10:37:25Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-622c5e70f04ebf48495071af315c79138ec85c21,fix: render exam introduction until generated exams have been loaded …,2026-09-17T10:07:48Z,1,407,ojeytonwilliams,freeCodeCamp,freeCodeCamp
-b4ebed2e7e21b8307db9089ca838a95c225c409f,fix(curriculum): Add section headers to relational databases lecture …,2026-09-17T10:02:34Z,1,8,Webmekanic,freeCodeCamp,freeCodeCamp
-0693318b8df22dfb5c4075287984548504b47756,fix: correct Step 18 hint and solution order (#70111),2026-09-17T09:30:50Z,1,4,singhisha40,freeCodeCamp,freeCodeCamp
-1d7040fa6d17df5de4806a5b35559e086c62a2f8,fix(curriculum): replaced regexp tests with helpers in js lab (#70089),2026-09-17T09:25:22Z,1,36,tem-ctrl,freeCodeCamp,freeCodeCamp
-bb786d290f24c720bba1aa14de1174888993c141,fix(curriculum): correct A1 Professional Chinese intro ordering (#70109),2026-09-17T09:12:28Z,1,124,BaconMan1168,freeCodeCamp,freeCodeCamp
-dbe809859e2a1c4a045c48e67e348b80c194334b,fix(curriculum): correct A1 Professional Spanish intro ordering (#70108),2026-09-17T09:06:28Z,1,106,BaconMan1168,freeCodeCamp,freeCodeCamp
-e1e4faa2b9960df593056d57b56c8238a4979cb6,fix(curriculum): add Artifact Provenance Auditor workshop (#70105),2026-09-17T08:53:17Z,2,7,Supravisor,freeCodeCamp,freeCodeCamp
-55b30f95db6dca600540075bc8d96273fc4592df,fix: align scientific Python intro block order (#70104),2026-09-17T08:50:34Z,1,72,majestic-owl448,freeCodeCamp,freeCodeCamp
