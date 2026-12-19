@@ -1,4 +1,22 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+42f8298ce2c68f6273816f21d8bfe50685af5c9a,fix(deps): update dependency @paypal/react-paypal-js to v10.6.2 (#72088),2026-12-19T03:55:29Z,2,32,renovate[bot],freeCodeCamp,freeCodeCamp
+418cb9fa5ec4a40292d1b7661afc6fe052dd081e,ci(deploy): drop the Tailscale OAuth fallback (#72090),2026-12-19T03:53:08Z,2,6,raisedadead,freeCodeCamp,freeCodeCamp
+398ebf450ec100d73efbb77444e336f8fdf3a8e2,fix(curriculum): reuse the Python recursion quiz in Algorithms and Da…,2026-12-18T22:13:09Z,4,251,majestic-owl448,freeCodeCamp,freeCodeCamp
+44bca3c3c7a9f4b624b37b96845e67f4269addb5,fix(deps): update babel monorepo (#72086),2026-12-18T21:44:30Z,3,1030,renovate[bot],freeCodeCamp,freeCodeCamp
+b15ca4d7f0faa33d10c3aaedee3014af0d932ac9,feat(curriculum): add binary tree inverter lab (#71959),2026-12-18T21:42:28Z,4,178,majestic-owl448,freeCodeCamp,freeCodeCamp
+4d5e5faf6f64adafc17ec78243b026f103a99213,feat: update dynamic programming review page (#72031),2026-12-18T21:05:53Z,4,168,jdwilkin4,freeCodeCamp,freeCodeCamp
+dacdf2785b36e251bd06af21d7c156cd014960fe,feat(curriculum): add sorting lesson (#72069),2026-12-18T20:55:11Z,2,241,jdwilkin4,freeCodeCamp,freeCodeCamp
+5d504145841791d783dba9ea2536b72cdd2b5112,feat(curriculum): add content to chapter python DSA page (#72071),2026-12-18T19:58:24Z,1,820,jdwilkin4,freeCodeCamp,freeCodeCamp
+dcf17d8bea20d93c86e7db93e09bebed00a186d7,feat(curriculum): add Budget App v2 to Python Fundamentals (#71880),2026-12-18T16:50:45Z,4,571,majestic-owl448,freeCodeCamp,freeCodeCamp
+6fd0f4ca0044dff10f9c49cc5ae364b42941002f,chore(deps): update pnpm to v12.29.0 (#72081),2026-12-18T12:08:14Z,2,140,renovate[bot],freeCodeCamp,freeCodeCamp
+c4eb48408d2a62aa10350caa70609b67943fc0de,fix(curriculum): correct cell state in challenge 125 description (#72…,2026-12-18T12:05:05Z,2,4,karelplanken,freeCodeCamp,freeCodeCamp
+fe1a743e67767f000d3ae6165c914fd24bc57ace,chore(deps): update dependency i18next-fs-backend to v2.7.4 (#72080),2026-12-18T10:27:09Z,2,12,renovate[bot],freeCodeCamp,freeCodeCamp
+b34f31121a5b3915d072c2f541cce61c5228598a,chore(deps): update dependency @playwright/test to v1.66.0 (#72078),2026-12-18T08:52:33Z,2,28,renovate[bot],freeCodeCamp,freeCodeCamp
+4f0dbfdf57aae348a66cf31ccfd5c484392d2182,ci(deploy): join the tailnet by workload identity (#72070),2026-12-18T07:54:26Z,2,8,raisedadead,freeCodeCamp,freeCodeCamp
+10665d6707f0a7112825a3170b6e08af87e74a82,chore(deps): update dependency @testing-library/user-event to v14.6.1…,2026-12-18T07:31:47Z,2,12,renovate[bot],freeCodeCamp,freeCodeCamp
+a16a36d34541785ee8ada37d706f98cddc0e56c4,chore(i18n): remove the Crowdin leftovers (#72067),2026-12-18T07:10:19Z,7,565,raisedadead,freeCodeCamp,freeCodeCamp
+33cf6aa66095f0d72b4a59ed27b634535711c56a,chore(docker): retire the client parity harness (#72061),2026-12-18T07:10:14Z,29,938,raisedadead,freeCodeCamp,freeCodeCamp
+748d83715182c1582b6cf2f2a6fbef33eecf3210,chore(docker): update node to 26.15.1 (#72072),2026-12-18T05:43:49Z,2,8,raisedadead,freeCodeCamp,freeCodeCamp
 757aff2170e31516d5b4d75634b735a7bb64c45f,feat(curriculum): add Python recursion review (#71954),2026-12-18T02:17:32Z,3,200,majestic-owl448,freeCodeCamp,freeCodeCamp
 6e2baa6de967e7315f30fbfcec8a38062dd36c81,feat(curriculum): update new frontend exam page (#72045),2026-12-17T19:02:08Z,1,23,jdwilkin4,freeCodeCamp,freeCodeCamp
 4ece727b522f7adfc49f2bbca7f350f84512d3c1,fix(client): lint and duplicate sb title (#72059),2026-12-17T17:39:20Z,2,3,moT01,freeCodeCamp,freeCodeCamp
@@ -1037,14 +1055,3 @@ e1cb117b33c537eead0669c04431ddec24a48067,fix(curriculum): add section headers to
 b5138396cf92eae30e6d5097df572a7aa3fda6d3,fix(curriculum): add section headers to web services lesson (#70165),2026-09-19T09:36:25Z,1,13,tem-ctrl,freeCodeCamp,freeCodeCamp
 79fa46a70154c94ad9efc132fabf4b13da3ee47b,fix(curriculum): add section headers to dictionaries lecture (#70144),2026-09-19T09:34:28Z,1,10,TEE0207,freeCodeCamp,freeCodeCamp
 00e6663f6fd8fa1ca79c02c7f52d4c9088773a7c,fix(curriculum): Add section headers to problem-solving techniques le…,2026-09-19T09:28:15Z,1,8,Webmekanic,freeCodeCamp,freeCodeCamp
-08516c606dc047ccdf92bdd9d77402be1c07697f,fix(curriculum): correct hint grammar in movie ticket step 19 (#70181),2026-09-18T22:29:44Z,1,2,poojarishreyas,freeCodeCamp,freeCodeCamp
-15c8e19261e7750f58ea096f56e2b293ebd4a8ca,fix(curriculum): add missing period to bill splitter intro (#70178),2026-09-18T17:07:04Z,1,2,prabhu-omkar,freeCodeCamp,freeCodeCamp
-89c29a960d663456a817450380ce48a78ec7f6b9,fix(curriculum): validate complete bill splitter output amounts (#70177),2026-09-18T16:57:20Z,5,10,Venkat-Entropik,freeCodeCamp,freeCodeCamp
-aa76a9001116dbfc84028e0945db2d6eba037f0c,fix(socrates): harden the hint request path (#69967),2026-09-18T14:21:22Z,4,315,raisedadead,freeCodeCamp,freeCodeCamp
-7f38f6fe02ce52afe744b1bf4319f5792c2660c7,fix(curriculum): replace regex-based test cases in email masker lab (…,2026-09-18T13:50:08Z,1,4,gundavarapuindira25-max,freeCodeCamp,freeCodeCamp
-fb43ef8f63e1ca5764632247a000cc62af0d4682,fix(curriculum): add section headers to algorithm and how does big o …,2026-09-18T13:45:24Z,1,14,tracemycodes,freeCodeCamp,freeCodeCamp
-6ea0215bc492674c0a24cd060e69c5afe8509b52,fix(client): preserve settings scroll destination (#70153),2026-09-18T13:32:45Z,1,5,Sembauke,freeCodeCamp,freeCodeCamp
-571778218a4e14a591bd4f5c6164af6da0a77beb,fix(client): correct HTML element reference and missing period in rwd…,2026-09-18T12:43:13Z,1,4,xiaodu55,freeCodeCamp,freeCodeCamp
-9aaba6a069baa70644ba94957eb23c4600d1e601,fix(curriculum): clarify semantic HTML lecture intros (#70154),2026-09-18T12:00:43Z,1,8,raahu1l,freeCodeCamp,freeCodeCamp
-842561d5068acd7eb76a6ce6f48715ffc0a527a9,fix(curriculum): correct closing phrase in CSS intro (#70149),2026-09-18T11:56:01Z,1,4,Ankush-Garg887,freeCodeCamp,freeCodeCamp
-c5922fb4055bc0f6fca95ba2dc74128390b1942d,fix(curriculum): add missing comma in employee profile generator step…,2026-09-18T11:50:13Z,1,2,ssprasad-23,freeCodeCamp,freeCodeCamp
