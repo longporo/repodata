@@ -1,8 +1,9 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABqGn_Xg,72092,Build a Bank API - Lesson 30,OPEN,2026-12-19T11:15:27Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABUc3lqg,70552,Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABqCWLYw,72089,Build a Weather Service API - Lesson 14,OPEN,2026-12-19T03:27:59Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABp7oQqA,72084,"Pop-out preview crashes with ""Maximum call stack size exceeded"" in development mode",OPEN,2026-12-18T18:45:19Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABUc3lqg,70552,Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpsaRUA,72066,very serious issue,CLOSED,2026-12-18T02:34:59Z,2026-12-18T04:17:58Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpqke5A,72064,Build a Flashcard Quiz App - missing seed code,OPEN,2026-12-18T00:06:54Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcZ6SJA,71585,Bug: Settings sagas silently drop errors on failure,OPEN,2026-11-04T10:46:08Z,,,freeCodeCamp,freeCodeCamp
@@ -512,15 +513,3 @@ I_kwDOAbI7X88AAAABRnWE6A,70097,Add Section Headers to Lecture: How Do Dynamic Ar
 I_kwDOAbI7X88AAAABSHP0WQ,70199,"Typo: missing ""it"" in sentence",CLOSED,2026-09-19T13:31:44Z,2026-09-20T12:58:56Z,rr74w9zwdm-svg,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSNCgtg,70225,"Typo: missing ""to"" in sentence",CLOSED,2026-09-20T07:57:45Z,2026-09-20T12:51:22Z,hu-maeruf,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSBHtBg,70182,Missing unauthenticated-access test coverage for 3 protected settings routes,CLOSED,2026-09-18T19:53:00Z,2026-09-20T12:33:14Z,mariamanbar,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR--0VQ,70171,Movie Ticket Booking Calculator Step 12: missing articles,CLOSED,2026-09-18T16:16:14Z,2026-09-19T17:52:34Z,anandhuuh007,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR-_EJQ,70176,Movie Ticket Booking Calculator Step 20: hint grammar and example indentation,CLOSED,2026-09-18T16:16:42Z,2026-09-19T17:27:54Z,suraj,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR---Fg,70174,Movie Ticket Booking Calculator Step 18: hint grammar,CLOSED,2026-09-18T16:16:31Z,2026-09-19T13:16:15Z,KabileshwaranKabil,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR--DTw,70168,Movie Ticket Booking Calculator tests reject equivalent print expressions,CLOSED,2026-09-18T16:14:52Z,2026-09-19T12:39:41Z,prabhu-omkar,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR-1M8A,70166,Python conditionals lesson title and formatting,CLOSED,2026-09-18T15:59:41Z,2026-09-19T10:44:32Z,Momoru2002,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRjMAuQ,70086,Employee Profile Generator Step 16: remove inconsistent seed blank line,CLOSED,2026-09-16T09:31:05Z,2026-09-19T10:21:57Z,Nishmith121,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQySVbw,69981,Add Section Headers to Lecture: How Do Priority Queues and Heaps Work?,CLOSED,2026-09-11T07:06:20Z,2026-09-19T10:18:04Z,tracemycodes,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRnWIfg,70098,"Add Section Headers to Lecture: What Are Character Classes, and What Are Some Common Examples?",CLOSED,2026-09-16T16:17:58Z,2026-09-19T10:12:47Z,Webmekanic,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRnWBhA,70096,"Add Section Headers to Lecture: When Is the alt Attribute Needed, and What Are Some Examples of Good Alt Text?",CLOSED,2026-09-16T16:17:47Z,2026-09-19T10:09:29Z,TEE0207,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR--sng,70169,Movie Ticket Booking Calculator Step 6: verb form,CLOSED,2026-09-18T16:16:02Z,2026-09-19T09:47:53Z,cs22b047,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRnV91Q,70095,"Add Section Headers to Lecture: What Are Dictionaries, and How Do They Work?",CLOSED,2026-09-16T16:17:41Z,2026-09-19T09:34:29Z,TEE0207,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQySLAQ,69977,Add Section Headers to Lecture: What Are Good Problem-Solving Techniques and Ways to Approach Algorithmic Challenges?,CLOSED,2026-09-11T07:06:02Z,2026-09-19T09:28:16Z,Webmekanic,freeCodeCamp,freeCodeCamp
