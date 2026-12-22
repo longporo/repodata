@@ -1,10 +1,13 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
-I_kwDOAbI7X88AAAABqgjEkg,72097,wasd,OPEN,2026-12-21T03:54:08Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABqGn_Xg,72092,Build a Bank API - Lesson 30,OPEN,2026-12-19T11:15:27Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABqzNOkg,72108,Accessibility Problem with Questions and Quizes,OPEN,2026-12-21T21:34:36Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABp7oQqA,72084,"Pop-out preview crashes with ""Maximum call stack size exceeded"" in development mode",OPEN,2026-12-18T18:45:19Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABqgjEkg,72097,wasd,CLOSED,2026-12-21T03:54:08Z,2026-12-21T04:34:28Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABqGn_Xg,72092,Build a Bank API - Lesson 30,OPEN,2026-12-19T11:15:27Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUc3lqg,70552,Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABqCWLYw,72089,Build a Weather Service API - Lesson 14,OPEN,2026-12-19T03:27:59Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABp7oQqA,72084,"Pop-out preview crashes with ""Maximum call stack size exceeded"" in development mode",OPEN,2026-12-18T18:45:19Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpsaRUA,72066,very serious issue,CLOSED,2026-12-18T02:34:59Z,2026-12-18T04:17:58Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpqke5A,72064,Build a Flashcard Quiz App - missing seed code,OPEN,2026-12-18T00:06:54Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcZ6SJA,71585,Bug: Settings sagas silently drop errors on failure,OPEN,2026-11-04T10:46:08Z,,,freeCodeCamp,freeCodeCamp
@@ -14,14 +17,12 @@ I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to
 I_kwDOAbI7X88AAAABU5XK5A,70617,Python seed comments bypass dictionary validation and translation,OPEN,2026-10-04T07:43:06Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABomFVlw,72004,[JS v9] Searching and Sorting Review: standardize structure and clarify space complexities,OPEN,2026-12-15T05:49:44Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABba4fpg,71486,Learning Flow and Certification Project Difficulty - Budget App & Polygon Calculator,OPEN,2026-10-31T13:02:39Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRBjA9A,70025,Screen reader focus issue when editing HTML closing tags in the editor,OPEN,2026-09-13T02:14:19Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABFblmlA,67944,Add keyboard shortcut hint to Check Code and Submit buttons,OPEN,2026-06-14T14:33:15Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull Request, and How Do You Create One?",CLOSED,2026-09-11T07:05:39Z,2026-09-14T15:03:10Z,jjotteson3,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABoVjVcQ,71987,"Feature Request: Add a ""Try Again"" option when a learner fails a quiz",CLOSED,2026-12-14T13:38:36Z,2026-12-14T22:27:12Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdCk3Ow,71606,English sentences are not translated in First Basics Questions - task 4 and 5,CLOSED,2026-11-06T13:49:11Z,2026-12-14T15:21:09Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X85nfOB9,50581,Analytics for /email-sign-up,CLOSED,2023-06-01T12:37:44Z,2026-12-14T14:41:52Z,Sembauke;raisedadead,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,CLOSED,2026-12-08T13:32:04Z,2026-12-14T10:24:19Z,Sidsmartz,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87q-Cf9,65887,Improve solution download format to ZIP project structure,OPEN,2026-02-14T19:37:50Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,CLOSED,2026-12-09T17:19:46Z,2026-12-12T04:05:28Z,,freeCodeCamp,freeCodeCamp
@@ -501,10 +502,3 @@ I_kwDOAbI7X88AAAABRjL3QA,70083,Employee Profile Generator Step 5: fix comma spli
 I_kwDOAbI7X87ea0MK,64627,Create a prototype for Python functions workshop,CLOSED,2025-12-15T17:22:08Z,2026-09-22T06:35:02Z,vijay-yadav-code,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABR--3dg,70172,Movie Ticket Booking Calculator Step 16: hint typo and age range,CLOSED,2026-09-18T16:16:19Z,2026-09-22T06:33:17Z,abinash2553J,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABR--wYg,70170,Movie Ticket Booking Calculator Step 8: hint grammar and example indentation,CLOSED,2026-09-18T16:16:08Z,2026-09-22T06:28:59Z,jmes2build,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABMe6SNg,69505,Replace the REST API questions in the Introduction to Express quiz,CLOSED,2026-08-12T15:43:36Z,2026-09-21T18:26:24Z,laypatel13,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSRMIQA,70239,Wording for What are BDD and TDD lesson,CLOSED,2026-09-20T22:46:40Z,2026-09-21T17:54:03Z,yparshant610,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSUQzHA,70247,Crypto Module lecture uses singular wording for two methods,CLOSED,2026-09-21T07:45:08Z,2026-09-21T15:54:11Z,SabirAhmxd,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR7yZZg,70155,Device Loan Ledger: Placed before Loops in the Curriculum,CLOSED,2026-09-18T10:28:18Z,2026-09-21T15:29:14Z,majestic-owl448,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQyHgfg,69965,Replace regex-based test cases in Build a Book Organizer Lab,CLOSED,2026-09-11T06:44:29Z,2026-09-21T08:39:33Z,Aman739-code,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSGokLQ,70197,"Typo: Replace ""Map"" with ""WeakMap""",CLOSED,2026-09-19T11:44:28Z,2026-09-21T07:01:24Z,shobhit26-09,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABLhuhlA,69276,Indentation and seed continuity audit for workshop-plant-nursery-catalog,CLOSED,2026-08-05T07:34:17Z,2026-09-21T06:15:24Z,Webmekanic,freeCodeCamp,freeCodeCamp
