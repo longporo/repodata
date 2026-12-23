@@ -1,4 +1,9 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+802e9a47d655420fa2466502cc410ba5bcbf36f9,"chore(i18n,learn): update i18n-curriculum submodule (#72114)",2026-12-22T23:44:14Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
+78618b18ba534637e33d873bd02d16185af919cf,feat(curriculum): add Python heap sort lab (#71899),2026-12-22T17:37:10Z,4,279,majestic-owl448,freeCodeCamp,freeCodeCamp
+d1b2e277ec325883a47dae9f59f2c16819eeca69,fix(deps): update algolia (#72113),2026-12-22T13:17:40Z,2,62,renovate[bot],freeCodeCamp,freeCodeCamp
+52be7d56fedd3d53ef94f4655006c3393955e9ec,feat(curriculum): add priority queue lab (#71901),2026-12-22T12:21:43Z,4,449,majestic-owl448,freeCodeCamp,freeCodeCamp
+06265f1bdbce5a67dc718ed81c36df06151351af,chore(deps): update dependency @types/react to v18.3.33 (#72107),2026-12-22T06:16:25Z,2,190,renovate[bot],freeCodeCamp,freeCodeCamp
 93a9bcc97af7319fca293491986fef826ebbe4f6,feat(client): remove hours from exam certs (#72106),2026-12-21T21:36:27Z,2,51,moT01,freeCodeCamp,freeCodeCamp
 5c94c0d66179cf56f240917dd3990ecd95e3a44b,feat(curriculum/client): move former cert projects back to their own …,2026-12-21T21:36:12Z,14,397,moT01,freeCodeCamp,freeCodeCamp
 e47970098557ac2e7e89e075d797d96e678a6ceb,fix(curriculum): correct typo in bisection method step 20 description…,2026-12-21T21:27:55Z,1,2,SleepyMoz,freeCodeCamp,freeCodeCamp
@@ -1000,27 +1005,3 @@ bc0776ae3a6bcacbe2c7b4d4fae3c4cdae3ae2e4,fix(curriculum): add section headers to
 7ef80921b426765986bc936d47885721ce33827b,fix(curriculum): add section headers in submit event form lecture (#7…,2026-09-23T07:23:00Z,1,8,tracemycodes,freeCodeCamp,freeCodeCamp
 7cc67344f8942c0617b4d1901ecd0024abb16d9b,fix(curriculum): add section headers to conditional statements lectur…,2026-09-23T07:13:36Z,1,8,laypatel13,freeCodeCamp,freeCodeCamp
 d6e0fc795438c77867f1cd016d97ddb7c0391cf6,fix(curriculum): sync introduction-to-loops-in-javascript superblock …,2026-09-23T06:49:40Z,2,94,Sidsmartz,freeCodeCamp,freeCodeCamp
-d220f1834638e4fcb0013323a9e4ffd1026100e4,fix(curriculum): clarify employee card f-string hint (#70294),2026-09-23T01:30:27Z,1,2,K-kiron,freeCodeCamp,freeCodeCamp
-e9efc4927dc1be915c1cbc1f1d342e7bc10a1108,fix(curriculum): use arguments for array method inputs (#70276),2026-09-22T22:29:31Z,1,2,Rawal27,freeCodeCamp,freeCodeCamp
-470255fd7454a6680ae5a2a7b32e6d191b8dfc50,fix(curriculum): remove broken Scrimba video links from RWD principle…,2026-09-22T21:30:07Z,4,5,shobhit26-09,freeCodeCamp,freeCodeCamp
-64ca136825fae7e336575b7238a9958137c5a040,fix(curriculum): remove stray trailing 's' in morgan code snippet (#7…,2026-09-22T21:07:51Z,1,8,Damoness,freeCodeCamp,freeCodeCamp
-1f568516d6f1117c038f11ac2ac27829c06e539f,fix(curriculum): reorder JavaScript v9 blocks in English intro (#70288),2026-09-22T20:50:01Z,1,84,sh011,freeCodeCamp,freeCodeCamp
-ae0498e25b8cb7a02d567a95e2ddd62ccbff98e7,fix: correct punctuation in step 7 (#70291),2026-09-22T20:38:42Z,1,2,Ga1233,freeCodeCamp,freeCodeCamp
-3aa1cee6785ee192cfd49f26193507af9c6c3871,fix(curriculum): added missing Python Basics block (#70286),2026-09-22T20:26:19Z,2,7,zxlinw,freeCodeCamp,freeCodeCamp
-03b57d6ca9f39907b5799c8f9b732be8e19b1729,fix(curriculum): remove broken Scrimba video links (#70287),2026-09-22T20:21:53Z,23,23,abinash2553J,freeCodeCamp,freeCodeCamp
-2f592714468e36fa9156157db60ac7c3edae2bf1,chore(curriculum): remove Device Loan Ledger from the JavaScript obje…,2026-09-22T20:03:06Z,2,8,Supravisor,freeCodeCamp,freeCodeCamp
-47245b410d200361323b9556c7a95f7a7c556b7d,fix(curriculum): add section headers to servers lesson (#70274),2026-09-22T15:32:15Z,1,12,tem-ctrl,freeCodeCamp,freeCodeCamp
-b4307050e07718a818b2fcd83bfa0dcaa6fce1da,fix(e2e): update paypal donation flow (#70263),2026-09-22T15:11:44Z,1,44,huyenltnguyen,freeCodeCamp,freeCodeCamp
-6517745964cca0389e220bc233538fc15811d594,fix(curriculum): add section headers in Sets and WeakSets lecture in …,2026-09-22T14:47:05Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-8e953af19ebd2bd4fe00db9ea96a979f86dd1294,fix(curriculum): Add Section Headers to Computer Basics Lecture (#70278),2026-09-22T14:33:49Z,1,12,Webmekanic,freeCodeCamp,freeCodeCamp
-67842bd53ba14237b959ba40296a559428514a1e,fix(curriculum): add section headers to fs module lesson (#70271),2026-09-22T14:32:57Z,1,16,tem-ctrl,freeCodeCamp,freeCodeCamp
-644d8baea29d1d03f123dedc1717a3419b4c675d,fix(curriculum): add section headers to pub/sub lesson (#70275),2026-09-22T14:32:19Z,1,8,tem-ctrl,freeCodeCamp,freeCodeCamp
-21c47f4d3efa015c73ac935dbf58adce13fc734b,fix(curriculum): update section headers in web standards process  les…,2026-09-22T09:12:42Z,1,30,tem-ctrl,freeCodeCamp,freeCodeCamp
-eb03ae1e41885fb8cb650aec966870a2dadf7fbb,fix(curriculum): update section headers in web standards  lesson (#70…,2026-09-22T09:10:41Z,1,35,tem-ctrl,freeCodeCamp,freeCodeCamp
-0126c096c7720b66eadd33cd2e716d37714c6ffe,fix(curriculum): add section headers in cookies and how they work lec…,2026-09-22T09:00:49Z,1,6,tracemycodes,freeCodeCamp,freeCodeCamp
-8913f703137a00865afdfd7cbe45123e017d4fc7,fix(curriculum): add section headers to how do loops work lecture (#7…,2026-09-22T07:46:19Z,1,12,laypatel13,freeCodeCamp,freeCodeCamp
-b3d1924871b67cba6445ad301975ea8659a3add8,fix(curriculum): add section headers to http request-response lesson …,2026-09-22T07:10:08Z,1,6,tem-ctrl,freeCodeCamp,freeCodeCamp
-2affef1d2a3eb7745fb78fc56f542ee5292c0910,fix(curriculum): correct comma splice in employee profile workshop (#…,2026-09-22T06:44:00Z,1,2,cidkagenou198,freeCodeCamp,freeCodeCamp
-30658b8d57715ec8e47a8089addadafab04671e1,feat(curriculum): add workshop python functions (#68279),2026-09-22T06:35:00Z,20,1246,vijay-yadav-code,freeCodeCamp,freeCodeCamp
-a59c6df00a9328898884a9dea74f453203657aa1,fix(curriculum): clarify movie ticket booking hint (#70267),2026-09-22T06:33:15Z,1,4,abinash2553J,freeCodeCamp,freeCodeCamp
-a1a0e10102719abcb49f514271b4935f8e3f83d8,fix(curriculum): correct step 8 hint article and code indentation (#7…,2026-09-22T06:28:57Z,1,4,jmes2build,freeCodeCamp,freeCodeCamp
