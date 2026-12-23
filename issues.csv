@@ -1,6 +1,9 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
-I_kwDOAbI7X88AAAABqzNOkg,72108,Accessibility Problem with Questions and Quizes,OPEN,2026-12-21T21:34:36Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABrKQ0SA,72117,feat: propose Focus Mode for challenge pages,OPEN,2026-12-22T16:58:28Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABqzNOkg,72108,Accessibility Problem with Questions and Quizes,OPEN,2026-12-21T21:34:36Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABpqke5A,72064,Build a Flashcard Quiz App - missing seed code,OPEN,2026-12-18T00:06:54Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbObT4Q,71470,Don't show C# exam results on cert page,OPEN,2026-10-30T15:32:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABp7oQqA,72084,"Pop-out preview crashes with ""Maximum call stack size exceeded"" in development mode",OPEN,2026-12-18T18:45:19Z,,,freeCodeCamp,freeCodeCamp
@@ -9,7 +12,6 @@ I_kwDOAbI7X88AAAABqGn_Xg,72092,Build a Bank API - Lesson 30,OPEN,2026-12-19T11:1
 I_kwDOAbI7X88AAAABUc3lqg,70552,Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABqCWLYw,72089,Build a Weather Service API - Lesson 14,OPEN,2026-12-19T03:27:59Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpsaRUA,72066,very serious issue,CLOSED,2026-12-18T02:34:59Z,2026-12-18T04:17:58Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABpqke5A,72064,Build a Flashcard Quiz App - missing seed code,OPEN,2026-12-18T00:06:54Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABcZ6SJA,71585,Bug: Settings sagas silently drop errors on failure,OPEN,2026-11-04T10:46:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpqS7mA,72063,Match Motorcycle Shop dataset records to the 18 pictures,OPEN,2026-12-17T23:45:25Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpprkog,72062,Derive Motorcycle Shop lab test counts from the mock dataset,OPEN,2026-12-17T23:00:58Z,,,freeCodeCamp,freeCodeCamp
@@ -35,7 +37,6 @@ I_kwDOAbI7X88AAAABaTjbfA,71399,Table on certification page doesn't look good.,CL
 I_kwDOAbI7X88AAAABcsJLvg,71591,CSS Colors is outdated,CLOSED,2026-11-05T09:19:37Z,2026-12-08T10:00:30Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABaTpBaA,71400,Table on certification page for exams doesn't show a solution.,CLOSED,2026-10-27T13:43:32Z,2026-12-08T09:58:14Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABe9hJgQ,71692,"[JS v9] Dynamic Programming Review: add problem setup, recurrence complexity, and coin change algorithm",CLOSED,2026-11-13T13:57:29Z,2026-12-08T09:52:22Z,ShakilUrRehman21,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdESUOA,71607,Break long closed captions into multiple lines in How to Clarify Misunderstandings,OPEN,2026-11-06T15:36:18Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABbmWimA,71509,"Certification page layout is not responsive on mobile (frame, QR code, seal, long URL and exam table)",OPEN,2026-11-01T12:54:40Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86XrMuS,56267,Adding Education and Experience sections to user profile,CLOSED,2024-09-24T08:11:57Z,2026-12-05T17:02:29Z,,freeCodeCamp,freeCodeCamp
@@ -489,16 +490,3 @@ I_kwDOAbI7X88AAAABStEtSQ,70300,Remove broken Scrimba video links from Basic CSS,
 I_kwDOAbI7X88AAAABR-1N8A,70167,Python truthy and falsy values lesson examples and wording,CLOSED,2026-09-18T15:59:43Z,2026-09-23T08:03:15Z,5h4d0wn1k,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSUPsRA,70246,Vowel Balance reference solutions mishandle emoji and single vowels,CLOSED,2026-09-21T07:42:55Z,2026-09-23T07:38:46Z,jmes2build;majestic-owl448,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSk_fzA,70281,Sync the Introduction to Loops in JavaScript superblock,CLOSED,2026-09-22T15:30:30Z,2026-09-23T06:49:42Z,Sidsmartz,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRjL9gw,70085,Employee Profile Generator Step 13: clarify f-string assignment hint,CLOSED,2026-09-16T09:31:00Z,2026-09-23T01:30:29Z,K-kiron,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSadFAw,70260,Remove broken Scrimba video links from Responsive Web Design Principles,CLOSED,2026-09-21T18:03:55Z,2026-09-22T21:30:09Z,huyenltnguyen;shobhit26-09,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSk_W5A,70280,Reorder JavaScript v9 blocks in the English intro,CLOSED,2026-09-22T15:30:17Z,2026-09-22T20:50:04Z,sh011,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRLUvXA,70037,Report Card Printer: Correct Python data-type terminology in the catalog introduction,CLOSED,2026-09-14T09:36:58Z,2026-09-22T20:38:44Z,Ga1233,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABQkwtcw,69947,Filter in the catalog,CLOSED,2026-09-10T03:08:32Z,2026-09-22T20:38:03Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRk7lyw,70093,Pin Extractor - Step 2: error in Socrates feedback,CLOSED,2026-09-16T12:31:28Z,2026-09-22T20:36:38Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSk_upw,70283,Sync the Introduction to Python Basics superblock,CLOSED,2026-09-22T15:30:50Z,2026-09-22T20:26:21Z,zxlinw,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSlHGyg,70284,Remove broken Scrimba video links from Basic HTML and HTML5,CLOSED,2026-09-22T15:41:49Z,2026-09-22T20:21:55Z,abinash2553J,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSk_nTg,70282,Remove Device Loan Ledger from the JavaScript objects superblock,CLOSED,2026-09-22T15:30:40Z,2026-09-22T20:03:08Z,Supravisor,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRjL3QA,70083,Employee Profile Generator Step 5: fix comma splice,CLOSED,2026-09-16T09:30:49Z,2026-09-22T06:44:02Z,cidkagenou198,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87ea0MK,64627,Create a prototype for Python functions workshop,CLOSED,2025-12-15T17:22:08Z,2026-09-22T06:35:02Z,vijay-yadav-code,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR--3dg,70172,Movie Ticket Booking Calculator Step 16: hint typo and age range,CLOSED,2026-09-18T16:16:19Z,2026-09-22T06:33:17Z,abinash2553J,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR--wYg,70170,Movie Ticket Booking Calculator Step 8: hint grammar and example indentation,CLOSED,2026-09-18T16:16:08Z,2026-09-22T06:28:59Z,jmes2build,freeCodeCamp,freeCodeCamp
