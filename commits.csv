@@ -1,4 +1,13 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+e8e4bb8593b161f32202b0600651fdcbb50422fd,"feat(curriculum/client/api): release new superblocks, disable exams a…",2026-12-23T22:04:23Z,67,1056,moT01,freeCodeCamp,freeCodeCamp
+557bf6754359e801ab74ddd4cb306108508822dd,feat(client): xp system (#72109),2026-12-23T21:31:11Z,26,657,moT01,freeCodeCamp,freeCodeCamp
+68cb731a04b8a285008ece26294c152f866d4a92,fix(deps): pin dependencies (#72126),2026-12-23T17:21:27Z,5,414,renovate[bot],freeCodeCamp,freeCodeCamp
+b400033a5073771792d6e886eec13f21ac6b46f5,fix(deps): pin dependencies (#72123),2026-12-23T17:01:40Z,9,72,renovate[bot],freeCodeCamp,freeCodeCamp
+8df1be5631306b5e4fadce73092bd75f5525a23d,fix(ci): correct deploy cards and keep more image tags (#72119),2026-12-23T17:00:55Z,3,69,raisedadead,freeCodeCamp,freeCodeCamp
+c487b8a1cf10da5bd0ae9ae745fcb556235eed72,docs(github): align Copilot rules with PR checks (#72125),2026-12-23T16:58:58Z,1,9,raisedadead,freeCodeCamp,freeCodeCamp
+3a4347eeb4d9751115dc3dd2a2fbbaac58ffb081,fix(deps): update sentry-javascript monorepo to v10.78.1 (#72116),2026-12-23T16:41:58Z,3,132,renovate[bot],freeCodeCamp,freeCodeCamp
+6529c60acc55e512d011258f317354d74975c363,ci: run Renovate CI once on the PR (#72060),2026-12-23T08:44:27Z,2,4,raisedadead,freeCodeCamp,freeCodeCamp
+8111eed58bf9429d291916dbd730868101f392b7,chore(client): remove unused react-transition-group dependency (#72110),2026-12-23T07:13:50Z,2,40,Sembauke,freeCodeCamp,freeCodeCamp
 802e9a47d655420fa2466502cc410ba5bcbf36f9,"chore(i18n,learn): update i18n-curriculum submodule (#72114)",2026-12-22T23:44:14Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
 78618b18ba534637e33d873bd02d16185af919cf,feat(curriculum): add Python heap sort lab (#71899),2026-12-22T17:37:10Z,4,279,majestic-owl448,freeCodeCamp,freeCodeCamp
 d1b2e277ec325883a47dae9f59f2c16819eeca69,fix(deps): update algolia (#72113),2026-12-22T13:17:40Z,2,62,renovate[bot],freeCodeCamp,freeCodeCamp
@@ -987,21 +996,3 @@ ce9769fe2b21598e8cf9160b6a9e7981b245ab74,fix(curriculum): remove broken Scrimba 
 2c0d4f6a12a94c10054d7661ebccb3b4ab68e693,fix(curriculum): add section headers to contributing to other people'…,2026-09-24T08:05:29Z,1,10,tem-ctrl,freeCodeCamp,freeCodeCamp
 5db70719a24662488025d834ed815fe2ef603a25,fix(curriculum): add section headers to insert-view data (#70337),2026-09-24T08:02:46Z,1,4,tem-ctrl,freeCodeCamp,freeCodeCamp
 783e3efad11b38b70f4d26a560bf65b98abf6dc4,fix(curriculum): clarify Python string wording (#70341),2026-09-24T07:56:10Z,1,4,temp-usr22117,freeCodeCamp,freeCodeCamp
-416b4f236f6d036622a059eb115e2b4aaf3a5c3a,fix(curriculum): update inaccurate wording in the Working with Tables…,2026-09-23T21:28:37Z,1,4,xK1Zx,freeCodeCamp,freeCodeCamp
-f7e59a5299531567faa52196d819092680ed3d13,fix(curriculum): add spaces to business card hints (#70327),2026-09-23T18:13:25Z,1,6,temp-usr22117,freeCodeCamp,freeCodeCamp
-dfa7d5893cadf6323952a9dc334838101f1956e9,fix(curriculum): Add section headers to absolute and relative paths l…,2026-09-23T15:08:57Z,1,8,Webmekanic,freeCodeCamp,freeCodeCamp
-6839987ad46da60c41a87fd255a21e952b8d3247,fix(curriculum): Add section headers to font-face at-rule lecture (#7…,2026-09-23T15:07:26Z,1,10,Webmekanic,freeCodeCamp,freeCodeCamp
-b13eaa0c5c469e79e78da9801e432185913ad9f4,fix(curriculum): Add section headers to color theory lecture (#70316),2026-09-23T15:06:14Z,1,20,Webmekanic,freeCodeCamp,freeCodeCamp
-60bf94adf6219c3f156582f1b6aa2e140d563bc8,fix(curriculum): format business card lab (#70318),2026-09-23T13:08:03Z,1,102,MehulNegi,freeCodeCamp,freeCodeCamp
-b87f845a652026e8e5f3f5fa555b88ffbd983747,fix(curriculum): Add section headers to typography fundamentals lectu…,2026-09-23T12:56:53Z,1,8,Webmekanic,freeCodeCamp,freeCodeCamp
-0d1b875e500f93b915afbd57888e4e104ab32cdb,fix(curriculum): add section headers to binary search lecture (#70313),2026-09-23T12:54:30Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-cf14d3a0f172b8277859b6f5c9589816538fc4e6,fix(curriculum): add section headers to common file types lecture (#7…,2026-09-23T12:52:51Z,1,12,Webmekanic,freeCodeCamp,freeCodeCamp
-9743fec776a3801c80ac482f63720689eb6af797,fix(curriculum): add section headers in async JS lecture (#70312),2026-09-23T12:49:38Z,1,8,tracemycodes,freeCodeCamp,freeCodeCamp
-bc0776ae3a6bcacbe2c7b4d4fae3c4cdae3ae2e4,fix(curriculum): add section headers to math object lecture (#70314),2026-09-23T12:46:35Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-218cac816f7b790f5f632f8859427c0f3dd09979,fix(curriculum): Remove broken Scrimba video links from Basic CSS (#7…,2026-09-23T11:01:42Z,42,42,abinash2553J,freeCodeCamp,freeCodeCamp
-85681c5e6a010e2536f06f184daa4209e6bc016d,fix(curriculum): correct truthy/falsy lesson example and wording (#70…,2026-09-23T08:03:13Z,1,18,5h4d0wn1k,freeCodeCamp,freeCodeCamp
-040a109dd50f136a58f6a1986cc4b6dd557cc1ea,fix(curriculum): align Vowel Balance solutions across JavaScript and …,2026-09-23T07:38:44Z,2,48,jmes2build,freeCodeCamp,freeCodeCamp
-8010aa84b98d0602b58f51d26d0e7f0bef0a1451,fix(curriculum): add section headers in debugging techniques lecture …,2026-09-23T07:28:56Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-7ef80921b426765986bc936d47885721ce33827b,fix(curriculum): add section headers in submit event form lecture (#7…,2026-09-23T07:23:00Z,1,8,tracemycodes,freeCodeCamp,freeCodeCamp
-7cc67344f8942c0617b4d1901ecd0024abb16d9b,fix(curriculum): add section headers to conditional statements lectur…,2026-09-23T07:13:36Z,1,8,laypatel13,freeCodeCamp,freeCodeCamp
-d6e0fc795438c77867f1cd016d97ddb7c0391cf6,fix(curriculum): sync introduction-to-loops-in-javascript superblock …,2026-09-23T06:49:40Z,2,94,Sidsmartz,freeCodeCamp,freeCodeCamp
