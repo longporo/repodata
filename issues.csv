@@ -1,7 +1,22 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
+I_kwDOAbI7X88AAAABr2CqzA,72141,Add test suite for Build a Light-Bright App,OPEN,2026-12-24T05:08:23Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CnSg,72140,Add test suite for Build a Pong Game,OPEN,2026-12-24T05:08:20Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2Cj9w,72139,Add test suite for Map Data Across the Globe,OPEN,2026-12-24T05:08:17Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CgkA,72138,Add test suite for Show National Contiguity with a Force Directed Graph,OPEN,2026-12-24T05:08:14Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CdYw,72137,Add test suite for Build a Roguelike Dungeon Crawler Game,OPEN,2026-12-24T05:08:11Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CaAQ,72136,Add test suite for Build the Game of Life,OPEN,2026-12-24T05:08:08Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CWUw,72135,Add test suite for Build a Recipe Box,OPEN,2026-12-24T05:08:05Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CSjA,72134,Add test suite for Build a freeCodeCamp Forum Homepage,OPEN,2026-12-24T05:08:02Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CPMA,72133,Add test suite for Build a Memory Light Game,OPEN,2026-12-24T05:07:59Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CL5Q,72132,Add test suite for Build a Tic Tac Toe Game,OPEN,2026-12-24T05:07:56Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CIQw,72131,Add test suite for Use the Twitch JSON API,OPEN,2026-12-24T05:07:53Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CEcA,72130,Add test suite for Build a Wikipedia Viewer,OPEN,2026-12-24T05:07:50Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABr2CBBQ,72129,Add test suite for Show the Local Weather,OPEN,2026-12-24T05:07:47Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABrnl2uQ,72124,Fortune Teller step fails to check required echo line location in code,OPEN,2026-12-23T16:46:35Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,CLOSED,2026-12-08T13:32:04Z,2026-12-14T10:24:19Z,Sidsmartz,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABjgJBzA,71819,Daily Coding Challenge archive calendar hides challenge details from screen readers and lacks HTTP !response.ok check,OPEN,2026-11-29T10:11:37Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABrKQ0SA,72117,feat: propose Focus Mode for challenge pages,OPEN,2026-12-22T16:58:28Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABqzNOkg,72108,Accessibility Problem with Questions and Quizes,OPEN,2026-12-21T21:34:36Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpqke5A,72064,Build a Flashcard Quiz App - missing seed code,OPEN,2026-12-18T00:06:54Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT8y0KA,70497,fix(a11y): Quiz score is not announced to screen reader users after finishing a quiz,OPEN,2026-09-29T16:32:40Z,,,freeCodeCamp,freeCodeCamp
@@ -25,7 +40,6 @@ I_kwDOAbI7X88AAAABQyR8qw,69972,"Add Section Headers to Lecture: What Is a Pull R
 I_kwDOAbI7X88AAAABoVjVcQ,71987,"Feature Request: Add a ""Try Again"" option when a learner fails a quiz",CLOSED,2026-12-14T13:38:36Z,2026-12-14T22:27:12Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABdCk3Ow,71606,English sentences are not translated in First Basics Questions - task 4 and 5,CLOSED,2026-11-06T13:49:11Z,2026-12-14T15:21:09Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X85nfOB9,50581,Analytics for /email-sign-up,CLOSED,2023-06-01T12:37:44Z,2026-12-14T14:41:52Z,Sembauke;raisedadead,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABmZtpFQ,71918,Debugging a Registration Form Step 1 rejects a semicolonless final declaration,CLOSED,2026-12-08T13:32:04Z,2026-12-14T10:24:19Z,Sidsmartz,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87q-Cf9,65887,Improve solution download format to ZIP project structure,OPEN,2026-02-14T19:37:50Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABm10p9A,71939,Danger Zone shows success when account deletion or progress reset fails,CLOSED,2026-12-09T17:19:46Z,2026-12-12T04:05:28Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABVneFGQ,70728,Create 3 new illustrations for color theory concepts,CLOSED,2025-11-17T22:57:47Z,2026-12-10T15:34:06Z,,freeCodeCamp,freeCodeCamp
@@ -483,10 +497,3 @@ I_kwDOAbI7X88AAAABNutudA,69665,Sign in button on daily challenge archive page is
 I_kwDOAbI7X88AAAABQyR_zQ,69973,"Add Section Headers to Lecture: What Is the Python Standard Library, and How Do You Import a Module?",CLOSED,2026-09-11T07:05:44Z,2026-09-24T13:39:24Z,majestic-owl448;meemeealm,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABS7YIiw,70343,Remove broken Scrimba video links from Applied Visual Design,CLOSED,2026-09-24T08:00:46Z,2026-09-24T12:03:55Z,abinash2553J,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABRNc7yA,70045,Clarify multiline strings and immutability in the Python strings lesson,CLOSED,2026-09-14T13:25:29Z,2026-09-24T07:56:12Z,reetik-rana,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSuedOA,70304,Fix inaccurate wording in the Working with Tables lecture,CLOSED,2026-09-23T09:49:54Z,2026-09-23T21:28:39Z,xK1Zx,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSvBy2A,70311,Fix missing spaces in Design a Business Card hints,CLOSED,2026-09-23T10:44:40Z,2026-09-23T18:13:27Z,reetik-rana,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSuy_qA,70307,Business Card lab seed and solutions use incorrect formatting,CLOSED,2026-09-23T10:21:35Z,2026-09-23T13:08:05Z,MehulNegi;huyenltnguyen,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABStEtSQ,70300,Remove broken Scrimba video links from Basic CSS,CLOSED,2026-09-23T07:25:56Z,2026-09-23T11:01:44Z,abinash2553J,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR-1N8A,70167,Python truthy and falsy values lesson examples and wording,CLOSED,2026-09-18T15:59:43Z,2026-09-23T08:03:15Z,5h4d0wn1k,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSUPsRA,70246,Vowel Balance reference solutions mishandle emoji and single vowels,CLOSED,2026-09-21T07:42:55Z,2026-09-23T07:38:46Z,jmes2build;majestic-owl448,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSk_fzA,70281,Sync the Introduction to Loops in JavaScript superblock,CLOSED,2026-09-22T15:30:30Z,2026-09-23T06:49:42Z,Sidsmartz,freeCodeCamp,freeCodeCamp
