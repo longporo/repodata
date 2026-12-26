@@ -1,5 +1,6 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABsWv5Tw,72162,Report User navigates away on API error and silently drops network errors,OPEN,2026-12-25T13:28:52Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABr2CqzA,72141,Add test suite for Build a Light-Bright App,OPEN,2026-12-24T05:08:23Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABr2CnSg,72140,Add test suite for Build a Pong Game,OPEN,2026-12-24T05:08:20Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABr2Cj9w,72139,Add test suite for Map Data Across the Globe,OPEN,2026-12-24T05:08:17Z,,,freeCodeCamp,freeCodeCamp
@@ -494,15 +495,3 @@ I_kwDOAbI7X88AAAABS7gq0w,70344,Inaccurate statement about Buffer module requirin
 I_kwDOAbI7X88AAAABTKh2-A,70386,Caesar Cipher Step 2 hint has awkward wording,CLOSED,2026-09-25T09:44:06Z,2026-09-26T17:18:01Z,riya-sharma-01,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABS8xMtA,70346,"Clarification needed regarding Express 404 behavior in the lesson ""How Can You Serve Static Files in Express?""",CLOSED,2026-09-24T10:04:41Z,2026-09-26T17:13:12Z,adityataywade,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSJan2g,70215,"Tests for ""Build a Customer Complaint Form"" Should Dispatch Events When Setting `checked` Property",CLOSED,2026-09-19T18:54:22Z,2026-09-26T06:07:35Z,majestic-owl448,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABDtQBCQ,67661,RTL language prep umbrella issue. WIP,CLOSED,2026-05-28T20:53:34Z,2026-09-25T22:00:22Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABS8gtlA,70345,"Omission of ""run"" while describing npm run lint command in ""What Are npm Scripts?"" lesson",CLOSED,2026-09-24T09:41:45Z,2026-09-25T21:37:02Z,Abhi-05-git,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTKhoLA,70385,Caesar Cipher Step 1 has capitalization and wording issues,CLOSED,2026-09-25T09:43:47Z,2026-09-25T21:35:05Z,GregArc98;huyenltnguyen,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTKiBBA,70387,Caesar Cipher Step 3 has an ambiguous cipher definition,CLOSED,2026-09-25T09:44:18Z,2026-09-25T21:33:10Z,umair-hassan2,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRvRKFA,70119,Correct punctuation in the HTML lecture intros,CLOSED,2026-09-17T09:15:32Z,2026-09-25T21:17:00Z,aron-intframe,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTKiMlw,70388,Caesar Cipher Step 6 uses an incorrect preposition,CLOSED,2026-09-25T09:44:32Z,2026-09-25T17:49:26Z,Viswa1103,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTJ2lbg,70381,Remove broken Scrimba video links from CSS Grid,CLOSED,2026-09-25T08:33:15Z,2026-09-25T16:42:06Z,Sidsmartz,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTKBVBQ,70382,Remove the reintroduced encrypted_text variable from the Caesar cipher workshop,CLOSED,2026-09-25T08:51:14Z,2026-09-25T13:38:40Z,Sidsmartz,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR9bfCg,70160,Correct definitions and terminology in the Python integers and floats lesson,CLOSED,2026-09-18T13:38:21Z,2026-09-25T09:07:18Z,amandeavor,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSu9anQ,70310,Use keyboard key markup in the Node.js REPL workshop,CLOSED,2026-09-23T10:37:45Z,2026-09-25T08:47:36Z,c-bodram,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTI3Qzw,70374,Remove broken Scrimba video links from CSS Flexbox,CLOSED,2026-09-25T06:52:10Z,2026-09-25T08:27:34Z,tem-ctrl,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABS0MdcA,70335,"Data Structures Quiz Asks About Amortized Time Complexity, Which Was Not Taught in Preceding Section",CLOSED,2026-09-23T18:21:57Z,2026-09-25T07:02:43Z,manoj-karanam,freeCodeCamp,freeCodeCamp
