@@ -1,4 +1,8 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2,feat(client): remove claimable certs flash (#72160),2026-12-26T00:43:12Z,7,85,ShaunSHamilton,freeCodeCamp,freeCodeCamp
+fc95b2bdd686c9667ebf1261e890185c6d9bdf7f,fix(deps): pin dependencies (#72127),2026-12-25T08:56:32Z,2,61,renovate[bot],freeCodeCamp,freeCodeCamp
+f1f04da60a8ef9539d1961afd21b5735542b9935,fix(api): send request ID to Socrates and isolate metrics (#72118),2026-12-25T08:29:05Z,4,61,raisedadead,freeCodeCamp,freeCodeCamp
+ae9ede11eaba490597e2d585940c244a27c49c23,"fix(api,client): end the Auth0 session at sign-out (#72073)",2026-12-25T08:12:02Z,5,124,raisedadead,freeCodeCamp,freeCodeCamp
 e8e4bb8593b161f32202b0600651fdcbb50422fd,"feat(curriculum/client/api): release new superblocks, disable exams a…",2026-12-23T22:04:23Z,67,1056,moT01,freeCodeCamp,freeCodeCamp
 557bf6754359e801ab74ddd4cb306108508822dd,feat(client): xp system (#72109),2026-12-23T21:31:11Z,26,657,moT01,freeCodeCamp,freeCodeCamp
 68cb731a04b8a285008ece26294c152f866d4a92,fix(deps): pin dependencies (#72126),2026-12-23T17:21:27Z,5,414,renovate[bot],freeCodeCamp,freeCodeCamp
@@ -958,24 +962,3 @@ d07df46de52e2442b865dda7b2f97d49838e9740,"chore(i18n,learn): update i18n-curricu
 25f33c5a1edfd17d00c8cacacce988f84a7b1871,fix(curriculum): clarify Express static file 404 behavior (#70416),2026-09-26T17:13:10Z,1,4,adityataywade,freeCodeCamp,freeCodeCamp
 acfa87bfcf5b2c75078450bdd2d080f15e656871,perf(ci): cache .turbo between jobs (#70395),2026-09-26T16:06:40Z,1,48,ojeytonwilliams,freeCodeCamp,freeCodeCamp
 9723d3b1729d129f3b4547b4ae7e889554c3f955,fix(curriculum): correct customer complaint form test events (#70273),2026-09-26T06:07:34Z,1,121,majestic-owl448,freeCodeCamp,freeCodeCamp
-0b25b7d203ea13d60e5fb28aa5fa2fdc4f11bfc1,fix(curriculum): correct npm script commands (#70391),2026-09-25T21:37:00Z,1,4,Abhi-05-git,freeCodeCamp,freeCodeCamp
-a8c1589dab661c7583acbfc69dbcf91b8a49a110,fix(curriculum): improve wording in Caesar cipher step 1 (#70410),2026-09-25T21:35:02Z,1,5,GregArc98,freeCodeCamp,freeCodeCamp
-13da53c1abb2685581b4f6960bbda95a6310abea,fix(curriculum): Caesar Cipher Step 3 has an ambiguous cipher definit…,2026-09-25T21:33:08Z,1,2,umair-hassan2,freeCodeCamp,freeCodeCamp
-c2268130207403a09ba3c831f986fd4f299a0e32,fix(curriculum): correct punctuation in HTML lecture intros (#70406),2026-09-25T21:16:57Z,1,8,aron-intframe,freeCodeCamp,freeCodeCamp
-6401aaea3592588d1e1840ad762107f9908205f1,fix(curriculum): Caesar Cipher Step 6 uses an incorrect preposition (…,2026-09-25T17:49:24Z,1,2,Viswa1103,freeCodeCamp,freeCodeCamp
-de7fec56fa1d4c22165fadb1c6743ef375498aef,fix(curriculum): remove broken scrimba videoUrls from CSS Grid (#70398),2026-09-25T16:42:04Z,20,20,Sidsmartz,freeCodeCamp,freeCodeCamp
-7f95eadbb3ab66867ebbfb5fb32d827559caebbe,fix(curriculum): remove reintroduced variable from caesar cipher work…,2026-09-25T13:38:39Z,4,15,Sidsmartz,freeCodeCamp,freeCodeCamp
-ef58b732c4ba8310d99b1b805c395b3e30b62c7b,fix(curriculum): add headings to primary and foreign keys lesson (#70…,2026-09-25T09:39:07Z,1,6,tem-ctrl,freeCodeCamp,freeCodeCamp
-f88a973a98314ec6efd3826d50b2ca184addeb12,fix(curriculum): correct integers/floats lecture terminology (#70378),2026-09-25T09:07:16Z,1,24,amandeavor,freeCodeCamp,freeCodeCamp
-26e675864fe9ab5c8fb9f02777840f010cbfec80,fix(curriculum): add section headers to git best practices lesson (#7…,2026-09-25T08:33:28Z,1,8,tem-ctrl,freeCodeCamp,freeCodeCamp
-d4e6664ef596079f4984f72eecace1767348916a,fix(curriculum): add section headers to rel vs non-rel dbs lesson (#7…,2026-09-25T08:29:32Z,1,12,tem-ctrl,freeCodeCamp,freeCodeCamp
-1076bed531787f56505f5222e5632e01c285bea9,fix(curriculum): remove broken scrimba video urls from css flexbox (#…,2026-09-25T08:27:32Z,17,17,tem-ctrl,freeCodeCamp,freeCodeCamp
-4c14410c74a0f693dc97a209f3b028e368faac5a,fix(curriculum): add section headers to useactionstate hook lecture (…,2026-09-25T08:18:03Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-611f6d56de9fb35bc0062596fa2a565f2fa5ec6e,fix(curriculum): add section headers to security testing lecture (#70…,2026-09-25T08:10:23Z,1,8,Webmekanic,freeCodeCamp,freeCodeCamp
-a9b25a95961b06621f00ef9b3b06c7ccd2d50447,fix(curriculum): add section headers to css frameworks lecture (#70365),2026-09-25T08:04:33Z,1,10,Webmekanic,freeCodeCamp,freeCodeCamp
-8476cebcd2c752a4d34cd6d498302675c397caae,fix(curriculum): add section headers to sync remote lesson (#70370),2026-09-25T08:02:59Z,1,6,tem-ctrl,freeCodeCamp,freeCodeCamp
-2d90ece2c927063b43bbadeb3202d489a1677e2a,fix(curriculum): clarify dynamic array time complexity question (#70360),2026-09-25T07:02:41Z,1,4,manoj-karanam,freeCodeCamp,freeCodeCamp
-57adde35941819cd2ee911b4fd2fe5a8c057e629,fix(curriculum): add section headers to useoptimistic hook lecture (#…,2026-09-25T07:01:18Z,1,16,Webmekanic,freeCodeCamp,freeCodeCamp
-13ca5f4cfba66f82eb1cdc3cbc6a252e7450cd7d,fix(curriculum): add section headers to real vs perceived performance…,2026-09-25T07:00:52Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
-b0c9b899a913e46ac9a232ee1b9c7d6516c80fd5,fix(curriculum): add section headers to vite react setup lecture (#70…,2026-09-25T06:57:30Z,1,12,Webmekanic,freeCodeCamp,freeCodeCamp
-71ab8bde1de702bad12c33bdfede65593c7a5640,fix(curriculum): add section headers to sets lecture (#70356),2026-09-25T06:48:04Z,1,14,laypatel13,freeCodeCamp,freeCodeCamp
