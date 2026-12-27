@@ -952,13 +952,3 @@ e5ec1706b7e25ec4781ea624dd5f9c608873d5e2,fix(curriculum): add section headers to
 bdcb0ce3e711f8b0a385f9353cf853dd559237e4,fix(curriculum): add section headers to type narrowing lecture (#70363),2026-09-28T07:33:49Z,1,14,Webmekanic,freeCodeCamp,freeCodeCamp
 d07df46de52e2442b865dda7b2f97d49838e9740,"chore(i18n,learn): update i18n-curriculum submodule (#70441)",2026-09-28T03:10:28Z,1,2,camperbot,freeCodeCamp,freeCodeCamp
 738c847248ce4a9f97145d6396d9b7d8daeb4c66,fix(curriculum): clarify int() description in Python functions lectur…,2026-09-27T20:20:27Z,1,2,Srujankasturi,freeCodeCamp,freeCodeCamp
-8917c7c8c0be657661ed205b3ffdeb5b7798857e,fix(curriculum): correct explanations and examples in python augmente…,2026-09-26T20:45:01Z,1,27,ThisCode09,freeCodeCamp,freeCodeCamp
-312843b0d6eea4b5b37ff537e9b25fbaa2c357cf,fix(curriculum): use 'an array' in Rosetta challenge hints (#70428),2026-09-26T20:17:42Z,9,18,GhostCoder6969,freeCodeCamp,freeCodeCamp
-3c4d976dd18b7929de37f82ce2c78f4b49fa7ad0,fix(curriculum): correct objective text in discount calculator lab (#…,2026-09-26T19:39:10Z,1,8,bharat710,freeCodeCamp,freeCodeCamp
-15bb88a64ccfae9ad0f0167ef50ef25a64bce962,fix(curriculum): use textContent instead of innerText in business car…,2026-09-26T19:28:22Z,1,10,fastwithkamran,freeCodeCamp,freeCodeCamp
-9761b71f706919758c84a6c722d8555aec4706c6,fix(curriculum): clarify rm -f flag explanation (#70419),2026-09-26T19:26:27Z,1,2,bassem-krayem,freeCodeCamp,freeCodeCamp
-07475fb6c4ab14c2be2fd5e17e60683ecbcec8d1,fix(curriculum): correct Buffer import note in Node lesson (#70423),2026-09-26T19:24:49Z,1,8,ramen2020,freeCodeCamp,freeCodeCamp
-7302b33958cf20bdf7eb0a689edb3af24bf5ccea,fix(curriculum): improve Caesar Cipher Step 2 hint wording (#70417),2026-09-26T17:17:59Z,1,2,riya-sharma-01,freeCodeCamp,freeCodeCamp
-25f33c5a1edfd17d00c8cacacce988f84a7b1871,fix(curriculum): clarify Express static file 404 behavior (#70416),2026-09-26T17:13:10Z,1,4,adityataywade,freeCodeCamp,freeCodeCamp
-acfa87bfcf5b2c75078450bdd2d080f15e656871,perf(ci): cache .turbo between jobs (#70395),2026-09-26T16:06:40Z,1,48,ojeytonwilliams,freeCodeCamp,freeCodeCamp
-9723d3b1729d129f3b4547b4ae7e889554c3f955,fix(curriculum): correct customer complaint form test events (#70273),2026-09-26T06:07:34Z,1,121,majestic-owl448,freeCodeCamp,freeCodeCamp
