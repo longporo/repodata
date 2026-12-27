@@ -1,5 +1,7 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABssyE-g,72164,"BSD 3-Clause license year 2014 still, suggest update",CLOSED,2026-12-26T17:27:55Z,2026-12-26T19:43:40Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to-left keyboard selection,OPEN,2026-12-14T15:38:14Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABsWv5Tw,72162,Report User navigates away on API error and silently drops network errors,OPEN,2026-12-25T13:28:52Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABr2CqzA,72141,Add test suite for Build a Light-Bright App,OPEN,2026-12-24T05:08:23Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABr2CnSg,72140,Add test suite for Build a Pong Game,OPEN,2026-12-24T05:08:20Z,,,freeCodeCamp,freeCodeCamp
@@ -49,7 +51,6 @@ I_kwDOAbI7X88AAAABpsaRUA,72066,very serious issue,CLOSED,2026-12-18T02:34:59Z,20
 I_kwDOAbI7X88AAAABcZ6SJA,71585,Bug: Settings sagas silently drop errors on failure,OPEN,2026-11-04T10:46:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpqS7mA,72063,Match Motorcycle Shop dataset records to the 18 pictures,OPEN,2026-12-17T23:45:25Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpprkog,72062,Derive Motorcycle Shop lab test counts from the mock dataset,OPEN,2026-12-17T23:00:58Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to-left keyboard selection,OPEN,2026-12-14T15:38:14Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABU5XK5A,70617,Python seed comments bypass dictionary validation and translation,OPEN,2026-10-04T07:43:06Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABomFVlw,72004,[JS v9] Searching and Sorting Review: standardize structure and clarify space complexities,OPEN,2026-12-15T05:49:44Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABba4fpg,71486,Learning Flow and Certification Project Difficulty - Budget App & Polygon Calculator,OPEN,2026-10-31T13:02:39Z,,,freeCodeCamp,freeCodeCamp
@@ -487,11 +488,3 @@ I_kwDOAbI7X88AAAABTr5W7Q,70454,Issue with Build an Apply Discount Function Lab i
 I_kwDOAbI7X88AAAABSUSxeA,70248,Understanding Code Clarity lectures contain inaccurate explanations and wording problems,CLOSED,2026-09-21T07:48:51Z,2026-09-28T08:43:14Z,abinash2553J,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X86N2qYZ,55363,[api]: handling concurrent user record writes,OPEN,2024-06-28T08:46:00Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABSumjuA,70306,Clarify int() input description in Python functions lecture,CLOSED,2026-09-23T10:01:55Z,2026-09-27T20:20:29Z,Srujankasturi,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABR9boCg,70161,Correct explanations and examples in the Python augmented assignments lesson,CLOSED,2026-09-18T13:38:36Z,2026-09-26T20:45:03Z,ThisCode09;huyenltnguyen,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTJj12w,70379,Fix the Discount Calculator lab objective and punctuation,CLOSED,2026-09-25T08:03:53Z,2026-09-26T19:39:12Z,bharat710,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTAcBnA,70350,Business Card portfolio text test should use textContent,CLOSED,2026-09-24T15:15:29Z,2026-09-26T19:28:23Z,fastwithkamran,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSu1NoA,70308,Clarify the rm -f flag in the Bash commands lecture,CLOSED,2026-09-23T10:24:40Z,2026-09-26T19:26:29Z,bassem-krayem,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABS7gq0w,70344,Inaccurate statement about Buffer module requiring explicit import in Buffer module lesson,CLOSED,2026-09-24T08:12:31Z,2026-09-26T19:24:51Z,ramen2020,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABTKh2-A,70386,Caesar Cipher Step 2 hint has awkward wording,CLOSED,2026-09-25T09:44:06Z,2026-09-26T17:18:01Z,riya-sharma-01,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABS8xMtA,70346,"Clarification needed regarding Express 404 behavior in the lesson ""How Can You Serve Static Files in Express?""",CLOSED,2026-09-24T10:04:41Z,2026-09-26T17:13:12Z,adityataywade,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABSJan2g,70215,"Tests for ""Build a Customer Complaint Form"" Should Dispatch Events When Setting `checked` Property",CLOSED,2026-09-19T18:54:22Z,2026-09-26T06:07:35Z,majestic-owl448,freeCodeCamp,freeCodeCamp
