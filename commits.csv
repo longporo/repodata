@@ -1,4 +1,7 @@
 sha,message,created_date,number_of_files_updated,diff,author,repo_owner,repo_name
+faef4f740bbc5a27bac0d22f30e486e112c24b14,fix(client): show no error for hidden exam results,2026-12-30T04:42:57Z,2,12,raisedadead,freeCodeCamp,freeCodeCamp
+515b5108fe63b10746cbf79c38106c922fa9538c,test(api): cover private certs on public profile,2026-12-30T04:42:56Z,3,92,raisedadead,freeCodeCamp,freeCodeCamp
+30d00fb6fb749b3246f01b4feaf7c9392f0d8799,fix(api): dont send flags when showCerts is false,2026-12-30T04:42:56Z,2,124,akhmittra,freeCodeCamp,freeCodeCamp
 404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2,feat(client): remove claimable certs flash (#72160),2026-12-26T00:43:12Z,7,85,ShaunSHamilton,freeCodeCamp,freeCodeCamp
 fc95b2bdd686c9667ebf1261e890185c6d9bdf7f,fix(deps): pin dependencies (#72127),2026-12-25T08:56:32Z,2,61,renovate[bot],freeCodeCamp,freeCodeCamp
 f1f04da60a8ef9539d1961afd21b5735542b9935,fix(api): send request ID to Socrates and isolate metrics (#72118),2026-12-25T08:29:05Z,4,61,raisedadead,freeCodeCamp,freeCodeCamp
@@ -914,15 +917,3 @@ da35dce4bacd615668da4a7d3689d731a2dbb235,fix(curriculum): Add section headers to
 e2c2108786b13b501bc59b329a732a032a062590,fix(curriculum): add section headers to ci/cd lesson (#70508),2026-09-30T08:06:24Z,1,14,tem-ctrl,freeCodeCamp,freeCodeCamp
 2ea5303d534a3f20faf6f8e2a8383fcfc6f529c0,fix(curriculum): add section headers to bash lesson (#70507),2026-09-30T07:13:12Z,1,10,tem-ctrl,freeCodeCamp,freeCodeCamp
 43f260cde0550732db2ec72bbe68b289518de0bc,fix(curriculum): correct Acronym Builder FYI hint assertion (#70445),2026-09-30T06:56:06Z,1,2,aashish254,freeCodeCamp,freeCodeCamp
-ee45eb3fe2cf13ff2d870bcba78213465c6470e9,fix: Obsolete JavaScript media type in Back-End Development and APIs …,2026-09-29T18:35:50Z,1,2,prashant1177,freeCodeCamp,freeCodeCamp
-14d0065938db88d284d04129c10b8a8a3d4b96a3,fix(curriculum): update HTTP standards media type (#70494),2026-09-29T18:16:30Z,1,2,Amanthisside,freeCodeCamp,freeCodeCamp
-4a962fcaf1d6b0d351218a077e0f6e1cc22ff244,fix(curriculum): correct command line lesson facts (#70490),2026-09-29T15:23:25Z,4,56,aminajao,freeCodeCamp,freeCodeCamp
-ca17d3b633c4630ffabf06e0eb29eb0246100265,fix(curriculum): add section headers to Python binary search lecture …,2026-09-29T15:10:10Z,1,12,laypatel13,freeCodeCamp,freeCodeCamp
-b4942a3dac9ed05b81859c533747168311e7f2f9,fix(curriculum): add section headers to getters and setters lecture (…,2026-09-29T14:25:37Z,1,16,laypatel13,freeCodeCamp,freeCodeCamp
-68543976513c86d5c6c610db62d0f8e3cb555db5,fix(curriculum): dynamic attributes lecture section headers (#70487),2026-09-29T14:23:44Z,1,10,tracemycodes,freeCodeCamp,freeCodeCamp
-a8b8abd69d30e4e37937a88743fce60c3736011e,fix(curriculum): add section headers to abstraction lecture (#70489),2026-09-29T14:18:41Z,1,16,laypatel13,freeCodeCamp,freeCodeCamp
-0f5e79c4c8dea2aa95b884bf55f60a8ffa0fdeb6,"fix(curriculum): mega navbar workshop tests, formatting, and aria-exp…",2026-09-29T14:03:40Z,11,219,Sidsmartz,freeCodeCamp,freeCodeCamp
-1495315dcdf41841be9d70d25f1ce80138559cc9,fix(curriculum): add AST test to caesar step 15 (#70479),2026-09-29T12:03:44Z,1,10,aminajao,freeCodeCamp,freeCodeCamp
-870549e631611d2b623a6accfc04e6d785dd395d,perf(curriculum): use Chrome headless shell for tests (#70453),2026-09-29T07:48:13Z,2,4,Sembauke,freeCodeCamp,freeCodeCamp
-988c69526e497fb0822aab2295b29ac227099e2f,fix(curriculum): add IPv4 Validator high-octet and nonnumeric tests (…,2026-09-29T07:42:08Z,2,75,santhiprakash,freeCodeCamp,freeCodeCamp
-5c91eaaf225bc1d2f88309cdd079bf548b573473,fix(curriculum): add section headers to react data fetching lecture (…,2026-09-29T07:35:33Z,1,16,Webmekanic,freeCodeCamp,freeCodeCamp
