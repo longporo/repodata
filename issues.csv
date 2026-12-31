@@ -1,8 +1,15 @@
 issue_id,issue_number,title,state,created_date,closed_date,contributors,repo_owner,repo_name
+I_kwDOAbI7X88AAAABt77OEQ,72186,Video is not working,CLOSED,2026-12-30T05:24:22Z,2026-12-31T05:13:49Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABt8DAdg,72187,Update booleans lesson to explain why `bool(0)` returns `False` and `bool(1)` returns `True`,OPEN,2026-12-30T05:32:43Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABuJfcJw,72197,"Typo ""Your should"" in Football Player Card Builder hints (Steps 39, 42, 43, 45, 46, 47)",OPEN,2026-12-30T17:56:39Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABMsWUKQ,69534,Use of `const` vs `let` vs `var` in the Binary Search Workshop,CLOSED,2026-08-13T23:44:20Z,2026-10-02T09:20:47Z,tem-ctrl,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABuPxHcA,72199,Update the definition of floor division in the Integers and Floating Point Numbers lesson,OPEN,2026-12-30T23:54:46Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABt9viSA,72189,Unclear instruction in Music Instrucment Filter - Step 7,OPEN,2026-12-30T07:26:32Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABt71a2g,72185,Update code example to snake case in step 11 in employee profile validator workshop,CLOSED,2026-12-30T05:18:18Z,2026-12-30T19:15:05Z,hossamnemerr,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X87jCu44,65122,Dependency Dashboard,OPEN,2026-01-13T14:35:39Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABtphO5A,72181,Localization: course titles and lab project texts are not translated,OPEN,2026-12-29T12:25:23Z,,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABcZ6SJA,71585,Bug: Settings sagas silently drop errors on failure,OPEN,2026-11-04T10:46:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABt3Id1Q,72184,"Reset dialog offers ""Revert to Saved Code"" to signed-out learners, then deletes the code they saved",OPEN,2026-12-30T00:04:12Z,,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABtGm5Xw,72176,Looking for any work or contribution opportunity — grateful for guidance,CLOSED,2026-12-28T02:20:03Z,2026-12-28T05:01:10Z,,freeCodeCamp,freeCodeCamp
+I_kwDOAbI7X88AAAABtphO5A,72181,Localization: course titles and lab project texts are not translated,OPEN,2026-12-29T12:25:23Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABssyE-g,72164,"BSD 3-Clause license year 2014 still, suggest update",CLOSED,2026-12-26T17:27:55Z,2026-12-26T19:43:40Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABs5WJng,72168,fix(a11y): Check results are often not announced to screen reader users after pressing Ctrl+Enter,OPEN,2026-12-27T10:18:12Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABoYI5Xg,71992,Editor drops the first key typed after a right-to-left keyboard selection,OPEN,2026-12-14T15:38:14Z,,,freeCodeCamp,freeCodeCamp
@@ -52,7 +59,6 @@ I_kwDOAbI7X88AAAABqGn_Xg,72092,Build a Bank API - Lesson 30,OPEN,2026-12-19T11:1
 I_kwDOAbI7X88AAAABUc3lqg,70552,Socrates giving wrong hints,OPEN,2026-10-01T18:50:21Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABqCWLYw,72089,Build a Weather Service API - Lesson 14,OPEN,2026-12-19T03:27:59Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpsaRUA,72066,very serious issue,CLOSED,2026-12-18T02:34:59Z,2026-12-18T04:17:58Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABcZ6SJA,71585,Bug: Settings sagas silently drop errors on failure,OPEN,2026-11-04T10:46:08Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpqS7mA,72063,Match Motorcycle Shop dataset records to the 18 pictures,OPEN,2026-12-17T23:45:25Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABpprkog,72062,Derive Motorcycle Shop lab test counts from the mock dataset,OPEN,2026-12-17T23:00:58Z,,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABU5XK5A,70617,Python seed comments bypass dictionary validation and translation,OPEN,2026-10-04T07:43:06Z,,,freeCodeCamp,freeCodeCamp
@@ -461,7 +467,6 @@ I_kwDOAbI7X88AAAABT2VmDQ,70467,Caesar Cipher Step 23 has awkward instructions,CL
 I_kwDOAbI7X88AAAABT2a2tA,70469,Fix product names and grammar in the terminal lecture,CLOSED,2026-09-29T07:49:30Z,2026-10-02T10:01:17Z,fiodora-coursework,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT2Vp0Q,70468,Caesar Cipher Step 25 uses an incorrect possessive pronoun,CLOSED,2026-09-29T07:42:02Z,2026-10-02T09:42:08Z,mz27Dev,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT2cITg,70470,Business Card tests require unstated CSS selectors,CLOSED,2026-09-29T07:51:10Z,2026-10-02T09:31:01Z,aminajao,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABMsWUKQ,69534,Use of `const` vs `let` vs `var` in the Binary Search Workshop,CLOSED,2026-08-13T23:44:20Z,2026-10-02T09:20:47Z,tem-ctrl,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUJyiOQ,70522,Base Check challenge has description and Python solution issues,CLOSED,2026-09-30T13:41:43Z,2026-10-02T09:15:40Z,aminajao,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABTSrK6w,70412,fix(a11y): Python terminal: screen reader output only contains the last print statement,CLOSED,2026-09-25T23:26:01Z,2026-10-01T20:07:12Z,bassem-krayem,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT5U86w,70481,"Outdated SSL protocol statement in ""What Is HTTPS and Why Is It Important?"" lesson",CLOSED,2026-09-29T11:58:08Z,2026-10-01T19:47:01Z,Lorevdh,freeCodeCamp,freeCodeCamp
@@ -470,11 +475,3 @@ I_kwDOAbI7X88AAAABT6GjSA,70482,Fix comma usage in RPG character lab hints,CLOSED
 I_kwDOAbI7X88AAAABT5EdbA,70480,Deprecated Content-Type specified for JavaScript in a lesson,CLOSED,2026-09-29T11:35:47Z,2026-10-01T16:03:25Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABUaiaQg,70548,basic HTML quiz being unfair,CLOSED,2026-10-01T15:45:40Z,2026-10-01T15:50:32Z,,freeCodeCamp,freeCodeCamp
 I_kwDOAbI7X88AAAABT4L2FQ,70475,Correct Python terminology in Kitchen Inventory Tracker Step 2,CLOSED,2026-09-29T10:18:48Z,2026-10-01T10:22:31Z,aryanpatil-07,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABUFO3Iw,70511,Clarification needed on 404 response code description in HTTP response codes lesson,CLOSED,2026-09-30T07:18:10Z,2026-09-30T23:36:49Z,sgk18,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABUFR8gA,70512,Typo in a redirection statement in the HTTP response codes lesson,CLOSED,2026-09-30T07:22:21Z,2026-09-30T23:27:23Z,AyushShende2679,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X86mW4zg,58168,Build a House Painting,CLOSED,2025-01-15T21:55:34Z,2025-01-16T08:01:26Z,gagan-bhullar-tech,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABUFoARA,70513,Fix prose issues in the HTTP response codes lesson,CLOSED,2026-09-30T07:51:49Z,2026-09-30T13:32:23Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRvD-wA,70117,Add images to the effective web search lesson,CLOSED,2026-09-17T08:53:57Z,2026-09-30T13:06:48Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X88AAAABRu6jwA,70113,Add images to the DOM Inspector and DevTools lesson,CLOSED,2026-09-17T08:39:07Z,2026-09-30T12:42:11Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87aPEw0,64119,Workshop – Guild Loot Tracker,CLOSED,2025-11-25T03:44:25Z,2026-09-30T06:48:58Z,,freeCodeCamp,freeCodeCamp
-I_kwDOAbI7X87aPEQC,64114,Workshop – Sensor Burst Analyzer,CLOSED,2025-11-25T03:42:53Z,2026-09-30T06:47:13Z,,freeCodeCamp,freeCodeCamp
